@@ -3,7 +3,10 @@
 *.log
 *.pyc
 *.swp
+*~
 .DS_Store
+.AppleDouble
+.LSOverride
 .atom/
 .build/
 .buildlog/
@@ -11,6 +14,23 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# Cursor (ignore local caches; allow shared rules if you use them)
+.cursor/*
+!.cursor/rules/
 
 # IntelliJ related
 *.iml
@@ -23,19 +43,47 @@ migrate_working_dir/
 # is commented out by default.
 #.vscode/
 
+# Fleet / other IDEs
+.fleet/
+*.sublime-project
+*.sublime-workspace
+
 # Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/
 /coverage/
+/test/failures/
+
+# Local audit and browser-profile artifacts
+/null/
+/tmp_pdf_pages/
+/tmp_takhti3_crops/
+/supabase/.branches/
+/supabase/.temp/
+
+# FVM (https://fvm.app)
+.fvm/flutter_sdk
 
 # Local environment configuration
 .env
-.env.local
+.env.*
+!.env.example
+!.env.template
+
+# Web tooling (e.g. Flutter web experiments, scripts)
+node_modules/
+
+# Certificates / signing (beyond Android key.properties)
+*.p12
+*.pfx
+*.pem
 
 # Symbolication related
 app.*.symbols
@@ -44,6 +92,49 @@ app.*.symbols
 app.*.map.json
 
 # Android Studio will place build artifacts here
+/android/build/
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local review builds. GitHub rejects files over 100 MB.
+/output/apk/
+*.apk
+
+# Local scratch files and generated review artifacts
+/tmp/
+/output/
+/AI-QARI-Pitch-Deck*.pptx
+/AI-QARI-Pitch-Deck*.pptx.inspect.ndjson
+/aiqari_pitch_preview/
+/aiqari_cinematic.mjs
+/morph_aiqari.py
+/redesign_aiqari.mjs
+/.impeccable/review/
+/.impeccable/build/
+/.impeccable/mocks/
+__pycache__/
+
+# Local planning documents and developer preferences
+/Fyp-scope.md
+/AI_QARI_Sprint_Plan_v2.0.xlsx
+/AI_QARI_Summer_Sprint_Sheet.xlsx
+/devtools_options.yaml
+
+# Python virtual environments and tool caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Retired artwork exports retained locally
+*.aab
+/assets/images/courtyard-daylight-mint.webp
+/assets/images/courtyard-daylight.webp
+/assets/images/courtyard-lesson-art.webp
+/assets/images/courtyard-masthead.webp
+/assets/images/courtyard-practice-frame.webp
+/assets/images/family-welcome.webp
+/assets/images/streak-night-garden-mint.webp
+/assets/images/streak-night-garden.webp

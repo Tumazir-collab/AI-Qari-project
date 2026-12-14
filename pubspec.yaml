@@ -11,12 +11,27 @@ dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^1.0.8
   supabase_flutter: ^2.9.3
-  flutter_dotenv: ^5.2.1
   flutter_riverpod: ^3.3.1
   flutter_svg: ^2.0.10+1
-  google_fonts: ^6.2.1
+  lottie: ^3.6.1
+  record: ^6.2.1
+  permission_handler: ^12.0.3
+  audioplayers: ^6.7.1
+  uuid: ^4.5.3
+  crypto: 3.0.7
+  shared_preferences: 2.5.5
+  flutter_local_notifications: 19.5.0
+  timezone: 0.10.1
+  audio_service: ^0.18.19
+  audio_session: ^0.2.4
+  adhan_dart: ^2.0.1
+  geolocator: ^14.1.2
+  lat_lng_to_timezone: ^0.2.0
+  workmanager: ^0.10.10
+  path_provider: ^2.1.6
+  http: ^1.6.0
+  url_launcher: ^6.3.2
 
 dev_dependencies:
   flutter_test:
@@ -27,11 +42,99 @@ flutter:
   uses-material-design: true
 
   assets:
-    - .env
-    - assets/images/
+    - fonts/AmiriQuran-OFL.txt
+    - assets/explore/audio_segments.json
+    - assets/explore/devotions.json
+    - assets/explore/explore-beads.png
+    - assets/explore/explore-dua.png
+    - assets/explore/explore-mosque.png
+    - assets/explore/explore-qibla.png
+    - assets/explore/explore-quran.png
+    - assets/explore/explore-salah.png
+    - assets/explore/quran.json
+    - assets/explore/salah-postures.webp
+    - assets/explore/sources.json
+    - assets/explore/TANZIL-LICENSE.txt
+    - assets/explore/urdu_meanings.json
+    - assets/explore/duas/
+    - assets/explore/games/runner-backdrop.webp
+    - assets/explore/games/runner-duck.webp
+    - assets/explore/games/runner-gate.webp
+    - assets/explore/games/runner-imp.webp
+    - assets/explore/games/runner-preview.webp
+    - assets/explore/games/runner-run.webp
+    - assets/explore/games/runner-star.mp3
+    - assets/explore/games/runner-power.mp3
+    - assets/explore/games/runner-gate.mp3
+    - assets/explore/games/puzzles/
+    - assets/animations/tumazir_mini/idle.json
+    - assets/animations/tumazir_mini/happy.json
+    - assets/animations/tumazir_mini/excited.json
+    - assets/animations/tumazir_mini/celebration.json
+    - assets/animations/tumazir_mini/sad.json
+    - assets/animations/tumazir_mini/encouraging.json
+    - assets/animations/tumazir_mini/butterfly.json
+    - assets/animations/tumazir_mini/peek.json
+    - assets/animations/tumazir_mini/listening.json
+    - assets/animations/tumazir_mini/thinking.json
+    - assets/animations/tumazir_mini/greeting.json
+    - assets/audio/lesson_guide/
+    - assets/animations/tumazir_mini/posters/
+    - assets/audio_lossless/takhti_1/
+    - assets/audio_lossless/takhti_2/takhti2_page_1/
+    - assets/audio_lossless/takhti_2/takhti2_page_2/
+    - assets/audio_lossless/takhti_2/takhti2_page_3/
+    - assets/audio_lossless/takhti_3/takhti3_page_1/
+    - assets/audio_lossless/takhti_4/takhti4_page_1/
+    - assets/audio_lossless/takhti_4/takhti4_page_2/
+    - assets/audio_lossless/takhti_4/takhti4_page_3/
+    - assets/audio_lossless/takhti_5/takhti5_page_1/
+    - assets/audio_lossless/takhti_6/takhti6_page_1/
+    - assets/audio_lossless/takhti_6/takhti6_page_2/
+    - assets/audio_lossless/takhti_7/takhti7_page_1/
+    - assets/audio_lossless/takhti_7/takhti7_page_2/
+    - assets/audio_lossless/takhti_9/takhti9_page_1/
+    - assets/audio_lossless/takhti_9/takhti9_page_2/
+    - assets/audio_lossless/takhti_9/takhti9_page_3/
+    - assets/audio_lossless/takhti_9/takhti9_page_4/
+    - assets/audio_lossless/takhti_9/takhti9_page_5/
+    - assets/audio_lossless/takhti_10/takhti10_page_1/
+    - assets/audio_lossless/takhti_10/takhti10_page_2/
+    - assets/audio_lossless/takhti_8/takhti8_page_1/
+    - assets/audio_lossless/takhti_8/takhti8_page_2/
+    - assets/audio_lossless/takhti_8/takhti8_page_3/
+    - assets/audio_lossless/takhti_8/takhti8_page_4/
+    - assets/audio_lossless/takhti_8/takhti8_page_5/
+    - assets/audio_lossless/takhti_11/takhti11_page_1/
+    - assets/audio_lossless/takhti_11/takhti11_page_2/
+    - assets/audio_lossless/takhti_11/takhti11_page_3/
+    - assets/audio_lossless/takhti_11/takhti11_page_4/
+    - assets/audio_lossless/takhti_11/takhti11_page_5/
+    - assets/audio_lossless/takhti_11/takhti11_page_6/
+    - assets/audio_lossless/takhti_11/takhti11_page_7/
+    - assets/audio_lossless/takhti_12/takhti12_page_1/
+    - assets/audio_lossless/takhti_12/takhti12_page_2/
+    - assets/audio_lossless/takhti_12/takhti12_page_3/
+    - assets/audio_lossless/takhti_13/takhti13_page_1/
+    - assets/audio_lossless/takhti_13/takhti13_page_2/
+    - assets/audio_lossless/takhti_13/takhti13_page_3/
+    - assets/audio_lossless/takhti_14/takhti14_page_1/
+    - assets/audio_lossless/takhti_15/takhti15_page_1/
+    - assets/audio_lossless/takhti_16/takhti16_page_1/
+    - assets/images/courtyard-masthead-mint.webp
+    - assets/images/courtyard-practice-frame-mint.webp
+    - assets/images/courtyard-lesson-art-mint.webp
+    - assets/images/family-welcome-mint.webp
+    - assets/images/qaria-tumazir.webp
+    - assets/images/qari-mint-mark.webp
+    - assets/images/splash-mint-mark.webp
+    - assets/images/lesson-ready-mint.webp
     - assets/icons/
 
   fonts:
+    - family: Merienda
+      fonts:
+        - asset: fonts/Merienda.ttf
     - family: Roboto
       fonts:
         - asset: fonts/Roboto-Regular.ttf
@@ -41,3 +144,9 @@ flutter:
           weight: 700
         - asset: fonts/Roboto-Black.ttf
           weight: 900
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: fonts/NotoNaskhArabic-Regular.ttf
+    - family: AmiriQuran
+      fonts:
+        - asset: fonts/AmiriQuran-Regular.ttf

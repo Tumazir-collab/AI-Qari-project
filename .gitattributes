@@ -1,0 +1,5 @@
+# Source recordings and artwork are available in a clone for media tooling.
+# Flutter uses audio_lossless and the WebP files declared in pubspec.yaml.
+/assets/audio/takhti_* export-ignore
+/assets/images/*.png export-ignore
+/assets/images/takhti_2 export-ignore
