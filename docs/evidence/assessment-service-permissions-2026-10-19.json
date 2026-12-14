@@ -1,0 +1,71 @@
+{
+  "verified_at_utc": "2026-10-19T16:05:51.200814+00:00",
+  "status": "deployed_verified_on_phone",
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "device_model": "CPH2565",
+  "installed_apk_version": 10033,
+  "captured_http_status": 500,
+  "reproduced_sqlstate": "42501",
+  "reproduced_error": "permission denied for function account_active",
+  "root_cause": "Service-only claim RPC gained private account/review checks without the required service-role privileges.",
+  "migration": "20261019155827_restore_assessment_claim_service_permissions.sql",
+  "migration_sha256": "1882e2f9edd55b27223004fa7ed31c22e677b6b49418c3a054a7478ac42249f8",
+  "user_approved_server_change": true,
+  "deployed_source_matches_local": true,
+  "edge_functions_deployed": false,
+  "apk_rebuild_required": false,
+  "permissions_before": {
+    "account_active_execute": false,
+    "anonymous_claim_execute": false,
+    "claim_definition_md5": "3903c23a3b6a060494fed00a912629ba",
+    "migration_present": false,
+    "parent_claim_execute": false,
+    "parent_guard_execute": false,
+    "parent_review_select": false,
+    "review_attempt_id_select": false,
+    "review_reason_select": false,
+    "review_rls_enabled": true
+  },
+  "permissions_after": {
+    "account_active_execute": true,
+    "anonymous_claim_execute": false,
+    "claim_definition_md5": "3903c23a3b6a060494fed00a912629ba",
+    "migration_present": true,
+    "parent_claim_execute": false,
+    "parent_guard_execute": false,
+    "parent_review_select": false,
+    "review_attempt_id_select": true,
+    "review_reason_select": false,
+    "review_rls_enabled": true
+  },
+  "database_regression_tests": {
+    "failures": [],
+    "tap": [
+      "ok 1 - Service claim can check account state and existing reviews",
+      "ok 2 - Service claim permission does not expose private review notes",
+      "ok 3 - Viewer role comes from database",
+      "ok 4 - Viewer cannot read private review evidence",
+      "ok 5 - No direct review-table access",
+      "ok 6 - Viewer cannot review",
+      "ok 7 - Review response excludes storage path",
+      "ok 8 - Reviewer can accept an uncertain attempt",
+      "ok 9 - Duplicate request returns the same result",
+      "ok 10 - Stale review conflicts",
+      "ok 11 - Request ID cannot be reused for different values",
+      "ok 12 - Service cannot re-assess a reviewed recording"
+    ],
+    "test_count": 12
+  },
+  "final_check": {
+    "migration_recorded": true,
+    "phone_attempt_assessed": true,
+    "phone_result_saved": true,
+    "test_users_remaining": 0
+  },
+  "fresh_phone_result_saved": true,
+  "attempt_created_to_assessed_seconds": 27.331313,
+  "user_confirmed_foreground_result": true,
+  "user_confirmation": "yes fixed now",
+  "existing_user_recordings_replayed": false,
+  "diagnostic": "docs/evidence/assessment-interrupted-check.md"
+}

@@ -1,0 +1,50 @@
+# AI.QARI performance report · 10 December 2026
+
+Compared with commit `4b321c7`. Changes are local. The strongest verified user-facing gain is faster Quran search on Android. The largest remaining wait is hosted pronunciation assessment.
+
+The [follow-up lesson-entry benchmark](performance-lesson-entry-2026-12-10.md) uses this first pass as its baseline.
+
+## Production observations
+
+Read-only Supabase statistics show 4,768 dashboard summary calls averaging 37.67 ms of database execution and 5,434 rewards calls averaging 14.20 ms. Together they account for 257 seconds of accumulated SQL time. Published catalog reads averaged 31.14 ms over 230 calls. The statistics reset on 29 June 2026 and include test traffic. They do not identify unique families or measure mobile network latency.
+
+For 91 completed attempts with usable timestamps, submission to assessment was **3.75 s median and 27.34 s p95**. This interval excludes recording time and omits attempts that never completed. There were 96 attempts across eight learners, with a median of three and a maximum of 61 per learner. No post-change production timing or billing reduction has been measured.
+
+## Implemented and measured
+
+Times below are milliseconds. Paired figures are median / p95 unless otherwise stated. Benchmarks ran on Windows with a Core Ultra 9 275HX. Flutter used the checkout’s 3.44.1 SDK.
+
+| Flow and evidence level | Root cause and change | Before → after |
+|---|---|---|
+| **Continue lesson** · Flutter service through authenticated loopback HTTP | Choosing a plan fetched the child, full dashboard analytics, rewards and active sessions. A single parent-scoped SQL read now selects the plan and returns active-session and routine flags. Forecast regeneration still runs only when needed. | **193 / 195 → 64 / 66**. Four requests → one on the current-plan path. First run 195 → 65. |
+| **Open or refresh family home** · Flutter service through loopback HTTP | The profile read blocked the independent child-list read. Both now start together, then summaries load for the returned children. Parent name, child ordering and filters are preserved. | **195 / 196 → 132 / 134** for profile, learners and summaries. First run 234 → 159. Four requests in both runs. |
+| **Search the Quran** · controlled UI, input change to rendered result count | The first full-text query normalized text and built thousands of string cache keys after the debounce. Text is now normalized in batches per surah during the debounce and reused on that screen. Verse references bypass the index. | Android median **549 → 404** for first “mercy”, **316 → 284** for subsequent “الرحمن”, **283 → 273** for “2:255”. Median longest event-loop gap during the first search **234 → 36**. This gap is a responsiveness proxy. |
+| **Open a published lesson or load its assessment catalog** · PostgreSQL component | Both catalog readers hashed every item on every read. A stored generated column computes the version map when the manifest changes, including existing releases at migration time. | Mobile reader **2.47 / 2.82 → 1.03 / 1.12**. Service reader **2.38 / 2.65 → 1.12 / 1.30**. Same 226,858-byte serialized response. |
+| **Send a recording for assessment or download an admin export** · Deno component | The assessment gateway built a string one byte at a time. The export path built intermediate chunks. Both now encode the exact byte view through the runtime’s native Buffer. | Three-second recording **1.13 / 4.70 → 0.24 / 0.48**. Maximum recording **11.07 / 14.64 → 1.28 / 1.60**. A 4 MB export **72.62 / 77.79 → 2.07 / 4.61**. |
+| **Start a pronunciation worker** · Python initialization component | Every worker phonetized the bundled curriculum before serving its first recording. Both recognizers now share targets resolved on first use. Version-specific overrides retain their separate handling. | Five constructions, median **322.0 → 0.44** for the initialization harness with model loading stubbed. First lookup of a Takhti 13 target **0.04 → 0.60**. A second lookup took under 0.01 ms. |
+
+### Conditions and validation
+
+- **Lesson and home.** One signed-in synthetic family, one learner, one current plan, 60 ms per backend response, one caller, first call plus 20 warm calls per path. These timings stop at resolved service data. Auth startup and painting the destination screen are outside the interval. Separately, PostgreSQL 17.11 with a local authenticated session returned the same in-progress plan as the dashboard and hid it from another parent. Across 30 warm calls the old pair of SQL summaries used 3.37 / 4.05 ms combined versus 0.88 / 0.94 ms for the launch read. Missing-RPC fallback supports older backends.
+- **Search.** The complete bundled catalog contains 114 surahs and 6,236 ayahs. Before and after screens alternated in one build, eight fresh screens per version. Each ran all three queries in order, including the unchanged 250 ms debounce. Counts matched at 144, 48 and 1. Android used profile mode, an x86-64 API 36.1 emulator, 1080 × 1920 and software graphics. Release Chrome at 390 × 844 gave first-query medians of **302 → 280 ms**, or **591 → 427 ms** at 4× CPU throttling. Direct references differed by about 1 ms in Chrome. Eight samples support medians better than tail estimates. The first typed text search builds the whole normalized index even if the user clears the field. It is scoped to the screen; peak device memory was not measured. Reproduce with `flutter run --profile -t tool/profile_quran_search.dart`.
+- **Catalog.** The same 782-item local release and SQL connection were used for one warm-up and 40 serialized reads per reader. Both envelopes equalled the pre-migration JSON and a draft-content edit recomputed the hashes inside a rolled-back transaction. Extra stored data was 54,032 bytes for that release. Production had four releases, largest 1,100 items. Applying the migration rewrites the release table under a lock.
+- **Assessment and exports.** Deno 2.9.6, 40 warm iterations after one first call per size. Assessment exercised payload encoding, a local fetch stub that checked byte equality, and response parsing. Input sizes were 96,044 and 640,044 bytes. Export timing covered encoding 4,000,000 bytes, including a nonzero view offset. The model and external network were excluded. Python used the pinned 0.6.1 phonetizer. All 1,099 resolved targets had the same combined digest before and after. Resolving the *entire* catalog shifted work later, taking 323 → 372 ms median including construction. The actual cached Zipformer model processed the bundled Alif recording successfully, with 47 ms median warm CPU inference over ten runs.
+- **Regression checks.** All 116 tests in the six affected Flutter suites passed, including route selection, navigation, startup, search and catalog integrity. Further checks covered the older-backend fallback, 81 PostgreSQL assertions in the management suite, seven Deno tests and 127 Python tests. Static analysis passed for the changed Dart paths and benchmark. The normal Android x86-64 profile APK built successfully. The two SQL migrations were exercised locally. No production writes, model calls or deployments were used.
+
+### Changed sources
+
+| Area | Files |
+|---|---|
+| Home and lesson launch | [Family service](../lib/features/family/services/family_service.dart), [curriculum service](../lib/features/lessons/services/learner_curriculum_service.dart), [launch SQL](../supabase/migrations/20261210062009_lesson_launch_context.sql), [HTTP regressions](../test/reliable_learning_test.dart), [database regressions](../supabase/tests/management_console.sql) |
+| Search | [Quran screen](../lib/features/explore/screens/quran_screen.dart), [normalizer](../lib/features/explore/services/explore_catalog.dart), [widget checks](../test/explore_screen_test.dart), [profile entry point](../tool/profile_quran_search.dart) |
+| Catalog | [Version-map migration](../supabase/migrations/20261210063341_cache_catalog_target_versions.sql) |
+| Gateway and exports | [Encoder](../supabase/functions/_shared/base64.ts), [assessment runner](../supabase/functions/assess-recitation/runner.ts), [exports](../supabase/functions/admin-operation/exports.ts), [byte-view regression](../supabase/functions/admin-operation/exports_test.ts) |
+| Pronunciation worker | [Evaluator](../services/pronunciation/evaluator.py), [hosted startup](../services/pronunciation/modal_app.py), [local Zipformer setup](../services/pronunciation/zipformer.py), [target tests](../services/pronunciation/test_evaluator.py) |
+
+## Remaining work and stopping point
+
+| Owner | Evidence and next check |
+|---|---|
+| Hosted assessment | The 27.34 s tail dominates the millisecond-scale encoding gains. The gateway authenticates, claims the attempt, downloads and seals the recording, runs recognizers and noise advice, optionally scores a mismatch, then saves the result. Correlate queue, cold start, model, noise and scoring spans for the same attempts. Changing minimum GPU capacity needs both a cost budget and comparable hosted measurements. |
+| Mobile and family data | A physical low-end Android phone and a signed-in staging family would establish tap-to-interactive time, memory and multi-child behavior. The separate signed-out startup probe lost its emulator connection before a reliable login-frame measurement. The one-second greeting is covered by product behavior tests. The existing 390 × 844 host fixture measured lesson-scroll framework pump p95 at **3.38 ms** over 120 samples; device raster timing remains open. Whole-Takhti audio lookup took under 0.1 ms warm for each tested Takhti (1, 10, 16), giving little basis for an extra index. |
+| Database and release | Apply the migrations in staging, then compare RPC duration and bytes by family size and catalog version. Full dashboard analytics still evaluate past assessments. At the observed traffic and data sizes, a further change to grading or summary storage needs a representative long-history trace and equivalence checks. Deployments and production verification require owner authorization. |

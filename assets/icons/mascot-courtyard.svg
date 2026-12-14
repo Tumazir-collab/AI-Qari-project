@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+  <!-- Original flat courtyard stage. The character stands on the lower terrace. -->
+  <path d="M35 243V112C35 73 67 42 120 13C173 42 205 73 205 112V243Z" fill="#DCEEEF" stroke="#BEDADC" stroke-width="3"/>
+  <path d="M49 242V113C49 81 76 55 120 29C164 55 191 81 191 113V242Z" fill="#F7FBFA"/>
+  <path d="M57 161V120C57 94 73 73 97 56" stroke="#E5F1EF" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="120" cy="246" rx="115" ry="24" fill="#D8EBE7"/>
+  <ellipse cx="120" cy="244" rx="80" ry="14" fill="#E6F2EE"/>
+  <path d="M15 241L12 211H43L40 241Q28 249 15 241Z" fill="#B9D6CD"/>
+  <path d="M27 216V159M27 198L11 184M27 184L43 167" stroke="#39745B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M27 185C10 185 4 174 5 163C20 165 26 174 27 185Z" fill="#568D6B"/>
+  <path d="M27 170C26 151 34 141 43 137C47 152 41 164 27 170Z" fill="#80A685"/>
+  <path d="M28 204C38 187 49 186 58 187C53 200 41 205 28 204Z" fill="#80A685"/>
+  <path d="M27 214C10 211 5 201 7 191C22 194 28 203 27 214Z" fill="#568D6B"/>
+  <path d="M201 244L198 216H229L226 244Q213 251 201 244Z" fill="#B9D6CD"/>
+  <path d="M214 220V159" stroke="#39745B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 198C197 188 193 172 196 160C210 168 218 181 214 198Z" fill="#80A685"/>
+  <path d="M214 179C216 160 224 148 234 144C236 159 230 173 214 179Z" fill="#568D6B"/>
+  <path d="M214 217C220 199 231 190 238 191C238 206 229 216 214 217Z" fill="#568D6B"/>
+  <path d="M209 221C195 214 188 203 187 194C202 197 211 207 209 221Z" fill="#80A685"/>
+</svg>

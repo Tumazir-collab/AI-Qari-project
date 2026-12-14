@@ -1,0 +1,24 @@
+{
+  "verified_at": "2026-10-22T14:41:44.317616+00:00",
+  "project_ref": "gfqzpfcxjkvfubaauzvx",
+  "migration": "20261022125742_explore_personal_state.sql",
+  "migration_sha256_lf": "03064ada7ac51c640b5fdce0d68a590003b50806a88087986b422d554025e61c",
+  "applied_sql_matches_local_with_crlf": true,
+  "only_explore_migration_applied": true,
+  "verification": {
+    "applied_sql_md5": "7c1ea11aff12b0e3ae1906e7e7fb1c54",
+    "grants_verified": true,
+    "migration_version": "20261022125742",
+    "parent_policies_verified": true,
+    "row_level_security_verified": true,
+    "search_path_verified": true,
+    "security_invoker_verified": true,
+    "unauthenticated_rpc_rejected": true
+  },
+  "new_security_advisor_findings": [],
+  "preexisting_security_advisor_findings": [
+    "auth_leaked_password_protection"
+  ],
+  "real_two_device_sync_tested": false,
+  "physical_device_tested": false
+}

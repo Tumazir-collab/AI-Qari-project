@@ -7,6 +7,7 @@ class LessonLaunch {
     required this.takhtiNumber,
     required this.lessonDate,
     required this.status,
+    this.sessionMinutes = 30,
   });
 
   final String childId;
@@ -14,6 +15,7 @@ class LessonLaunch {
   final int takhtiNumber;
   final DateTime lessonDate;
   final StudyPlanItemStatus status;
+  final int sessionMinutes;
 
   factory LessonLaunch.fromPlanItem(StudyPlanItem item) {
     return LessonLaunch(
@@ -22,6 +24,7 @@ class LessonLaunch {
       takhtiNumber: item.takhtiNumber,
       lessonDate: item.lessonDate,
       status: item.status,
+      sessionMinutes: item.sessionMinutes,
     );
   }
 
@@ -37,7 +40,8 @@ class LessonLaunch {
         other.studyPlanItemId == studyPlanItemId &&
         other.takhtiNumber == takhtiNumber &&
         other.lessonDate == lessonDate &&
-        other.status == status;
+        other.status == status &&
+        other.sessionMinutes == sessionMinutes;
   }
 
   @override
@@ -48,6 +52,7 @@ class LessonLaunch {
       takhtiNumber,
       lessonDate,
       status,
+      sessionMinutes,
     );
   }
 }

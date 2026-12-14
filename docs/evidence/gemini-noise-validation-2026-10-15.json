@@ -1,0 +1,133 @@
+{
+  "verified_at_utc": "2026-10-15T10:32:08.220869+00:00",
+  "flutter_tests_passed": 588,
+  "python_tests_passed": 107,
+  "flutter_analysis": "no issues found",
+  "diff_check": "passed",
+  "deployment": {
+    "version": "v5",
+    "time_deployed": "2026-10-15 15:16:47+05:00",
+    "client": "1.6.1",
+    "deployed_by": "tumazir",
+    "commit": null,
+    "tag": "gemini-noise-20261015"
+  },
+  "health": {
+    "ready": true,
+    "model": "obadx/muaalem-model-v3_2",
+    "service_version": "local-model-comparison-v8",
+    "browser_origins": [],
+    "noise_method": "gemini-audio-v1",
+    "noise_model": "gemini-3.6-flash",
+    "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+    "policy_version": "takhti1-letter-names-v1",
+    "device": "cuda",
+    "item_count": 10,
+    "lesson_item_count": 716,
+    "lesson_takhtis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "zipformer": {
+      "ready": true,
+      "model": "Quran-Lab/zipformer_p-arabic-v3",
+      "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+      "device": "cpu"
+    }
+  },
+  "modal_smoke": "docs/evidence/gemini-noise-modal-smoke-2026-10-15.json",
+  "phone_evaluation": "docs/evidence/gemini-noise-evaluation-2026-10-15.json",
+  "hosted_phone_check": "docs/evidence/gemini-noise-modal-phone-check-2026-10-15.json",
+  "latest_provider_status": {
+    "synthetic_audio_only": true,
+    "http_status": 200,
+    "noise": {
+      "status": "ok",
+      "method": "gemini-audio-v1",
+      "model": "gemini-3.6-flash",
+      "noise_score": 22,
+      "noise_level": "low",
+      "has_background_noise": true,
+      "noise_types": [
+        "fan_or_hum",
+        "hiss"
+      ],
+      "description": "Faint background hiss and fan hum are audible throughout the recording."
+    }
+  },
+  "apk": {
+    "path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\apk\\AI-QARI-gemini-noise-arm64-v10027-2026-10-15.apk",
+    "version_code": 10027,
+    "flutter_build_number": 8027,
+    "bytes": 98694602,
+    "sha256": "ebe31d1ffa788f2001f9c8606da21fc009ed3cb4989ecb340d197210c4bd3d1e",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "zip_integrity": true,
+    "env_files_absent": true,
+    "private_credentials_absent": true,
+    "v2_signature_verified": true,
+    "zip_alignment_verified": true,
+    "same_signer_as_previous_apk": true
+  },
+  "ui": {
+    "percentage_and_description_only": true,
+    "ai_estimate_label": false,
+    "phone_width": 390,
+    "tablet_width": 800,
+    "large_text_width": 320,
+    "large_text_scale": 2,
+    "preview_folder": ".impeccable/review/gemini-noise"
+  },
+  "credential_location": "Modal secret ai-qari-gemini-noise / GEMINI_API_KEY",
+  "private_key_absent_from_changed_source_and_evidence": true,
+  "pronunciation_passing_changed": false,
+  "learning_records_changed": false,
+  "new_production_dependencies": [],
+  "unchanged_modal_declaration": {
+    "gpu": "L4",
+    "cpu": 4,
+    "memory_mb": 8192,
+    "min_containers": 0,
+    "buffer_containers": 0,
+    "max_containers": 4,
+    "scaledown_seconds": 60
+  },
+  "limits": [
+    "Four user-recalled presence labels; sound sources and numeric severity lack independent calibration.",
+    "Synthetic added-noise controls produced inconsistent numeric ordering.",
+    "Later batch checks encountered HTTP 429; subsequent text-only and synthetic-audio checks succeeded. The quota category was not confirmed.",
+    "A private-endpoint cache assertion failed once; the next paired check recovered correctly. Cache is per container; normal saved-learning idempotency is separate.",
+    "The optional internal live autoscaler query stalled and its read-only helper was stopped; runtime declaration remained unchanged.",
+    "No physical-phone installation or microphone validation.",
+    "Existing historical result payloads are preserved; new recordings receive Gemini advice."
+  ],
+  "source_sha256": {
+    "services/pronunciation/noise.py": "29bbb9840f189dbb32a6a8b1047801cdff446757e7c8ac241d42885adda80f2e",
+    "services/pronunciation/server.py": "1d338a2e2c673e3b2bb3c663b4abed090b97fa764e1a3ecaa270952b908ba95a",
+    "services/pronunciation/modal_app.py": "db9ba6ddb905fd7b7ba18cc9f5ab56e1681c2dc7bc37bf47229b2fc73ba6174e",
+    "services/pronunciation/requirements.txt": "627c5bcf897cee3d1dd8735803e4591864c8cec1e08dfadb8e697c27e0dfd966",
+    "services/pronunciation/requirements-windows.lock.txt": "62ffa043715bf0f2a33c9a7390c7fb71126186858429cb9d97a91ed072633107",
+    "services/pronunciation/test_noise.py": "bc36e7cce446ebed832a42bbd21cbe4f7c0fb3beec016b8c9a6b60c1101324d5",
+    "services/pronunciation/test_evaluator.py": "a9dc6ad58facdfa91201ca41e788d916843e78393335a6fa551798776c5ce188",
+    "services/pronunciation/smoke_modal.py": "561e05d5d5bd5d1d8558d9373294565fc306a28f1335dc112ea6678f50a7fc0f",
+    "lib/features/lessons/widgets/model_comparison_cards.dart": "0fa9a12aadcd8ce91d9b785cfe9f8cd551bf8e17cf39bed0ec2b1b5107ac46d1",
+    "test/openai_decision_scoring_test.dart": "b50b21e21bd0f858c7c216ce02ca05e3d04bcceb23bf4175658091baee941dd2",
+    "test/local_pronunciation_transport_test.dart": "6814941ad4a41dff8928c85e88480d24c609336e71c7c56b4277b774db50067e",
+    "test/pronunciation_check_test.dart": "33bec9c415231573a0215b7928310712e8b22634a824b061bef43b1ccfe909cd",
+    "test/account_word_skip_test.dart": "bcd3defe029800b42b49b12357667d5f71ca91bd357bb4e9dd6bfa7aaf31f1c2",
+    "docs/background-noise.md": "b02901ba819fe74d60d10f35057b32a519d2cc53d9e2406622dd1ebdf3637b52",
+    "docs/modal-model-hosting.md": "e6ea92076f1f9c67d3daf8b8de55d9e0ac706fa3f5156e4aef4e8442d874f8b6",
+    "Fyp-scope.md": "ae60e2e53f0eec894764790e2e7389ec5aabaf43a52df740ef0a2e5fd4461774",
+    "docs/evidence/gemini-noise-evaluation-2026-10-15.json": "73e52c50eb65d778624dcb3cdec995fcba4ca3422a6af3aa177bd2754c1d0f7f"
+  }
+}

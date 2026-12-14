@@ -1,0 +1,24 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "migration_sha256": "399baa65103214cb3cb1b5fb0f8a8dd8c79266be84b380a27936419129ed90cc",
+  "result": [
+    {
+      "applied_version": "20261013152830",
+      "preserved_counts": {
+        "attempts": 0,
+        "completions": 0,
+        "progress": 0,
+        "results": 0,
+        "rewards": 0,
+        "sessions": 2
+      }
+    }
+  ],
+  "previous_functions_backup": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\build\\reliability-deployment\\previous-functions.json",
+  "assessment_function_version": 13,
+  "assessment_verify_jwt": true,
+  "deployed_sources_match_local": true,
+  "active_makharij_rules": 28,
+  "client_can_finalize": false,
+  "service_can_finalize": true
+}

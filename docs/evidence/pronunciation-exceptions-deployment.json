@@ -1,0 +1,174 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "migration": "20261013184426",
+  "status": "deployed_verified",
+  "started_at_utc": "2026-10-13T18:57:30.022836+00:00",
+  "migration_sha256": "5dcf6dbf63408e53e01b2e25394ceebb1e95181804f75f49127e104fbba1850b",
+  "baseline_counts": {
+    "attempts": 11,
+    "completions": 0,
+    "progress": 3,
+    "results": 11,
+    "rewards": 1,
+    "sessions": 4
+  },
+  "functions_before": [
+    {
+      "slug": "assess-recitation",
+      "version": 15,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 4,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "security_advisors_before": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ],
+  "backup_folder": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\build\\pronunciation-exceptions-deployment",
+  "migration_result": [
+    {
+      "applied_version": "20261013184426",
+      "preserved_counts": {
+        "attempts": 11,
+        "completions": 0,
+        "progress": 3,
+        "results": 11,
+        "rewards": 1,
+        "sessions": 4
+      }
+    }
+  ],
+  "deployed_functions": [
+    "assess-recitation",
+    "model-pronunciation"
+  ],
+  "verified_at_utc": "2026-10-13T19:02:10.144973+00:00",
+  "functions_after": [
+    {
+      "slug": "assess-recitation",
+      "version": 16,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 5,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "security_advisors_after": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ],
+  "verification": {
+    "sql_source_matches": true,
+    "deployed_source_matches": [
+      "_shared/openai_decision.ts",
+      "assess-recitation/index.ts",
+      "assess-recitation/assessment.ts",
+      "model-pronunciation/index.ts",
+      "model-pronunciation/handler.ts"
+    ],
+    "service_only_finalization_and_exceptions": true,
+    "live_score_cases": [
+      {
+        "name": "thaa-seen",
+        "score": "70"
+      },
+      {
+        "name": "yeh-forms",
+        "score": "70"
+      },
+      {
+        "name": "reverse-yeh",
+        "score": "70"
+      },
+      {
+        "name": "arabic-yeh",
+        "score": "70"
+      },
+      {
+        "name": "secondary-thaa",
+        "score": "70"
+      },
+      {
+        "name": "wrong-consonant",
+        "score": null
+      },
+      {
+        "name": "wrong-vowel",
+        "score": null
+      },
+      {
+        "name": "wrong-length",
+        "score": null
+      },
+      {
+        "name": "wrong-item",
+        "score": null
+      },
+      {
+        "name": "foreign-secondary",
+        "score": null
+      },
+      {
+        "name": "inflated-score",
+        "score": null
+      }
+    ],
+    "authentication_gates": {
+      "assess-recitation": 401,
+      "model-pronunciation": 401
+    },
+    "history_preserved": true,
+    "learning_counts_after": {
+      "attempts": 11,
+      "completions": 0,
+      "progress": 3,
+      "results": 11,
+      "rewards": 1,
+      "sessions": 4
+    },
+    "new_security_findings": 0,
+    "read_only_checks": true,
+    "temporary_records_created": false,
+    "authenticated_audio_assessment_tested": false
+  }
+}

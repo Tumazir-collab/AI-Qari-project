@@ -1,0 +1,14 @@
+{
+  "clips": 1099,
+  "import_hashes_verified": 1069,
+  "format": "mono 24000 Hz PCM16 WAV",
+  "min_seconds": 0.373125,
+  "max_seconds": 11.64825,
+  "quietest_rms_dbfs": -36.81266677654916,
+  "loudest_rms_dbfs": -16.50056298302087,
+  "silent_clips": 0,
+  "clipped_samples": 0,
+  "duplicate_pcm": 0,
+  "raw_bytes": 88492086,
+  "estimated_deflate_bytes": 67018639
+}

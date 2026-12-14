@@ -1,0 +1,2 @@
+-- Hosted fix_supabase_advisors was applied under this timestamp. The canonical
+-- schema migration is 20260630010000_fix_supabase_advisors.sql.

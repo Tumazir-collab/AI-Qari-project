@@ -1,0 +1,496 @@
+<svg height="512" inkscape:export-xdpi="96" inkscape:export-ydpi="96" style="fill:none;stroke:none;" version="1.1" viewBox="0 0 512 512" width="512" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>AI.QARI / Tumazir Mini / encouraging</title>
+    <defs/>
+    <sodipodi:namedview bordercolor="#666666" borderlayer="true" inkscape:document-units="px" inkscape:pagecheckerboard="true" pagecolor="#ffffff"/>
+    <metadata>
+        <rdf:RDF>
+            <cc:Work>
+                <dc:format>image/svg+xml</dc:format>
+                <dc:type rdf:resource="http://purl.org/dc/dcmitype/MovingImage"/>
+                <dc:title>AI.QARI / Tumazir Mini / encouraging</dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
+    <g id="Composition_7062a4c4bb2c4abbbf8866bb8a0044ee" inkscape:groupmode="layer" inkscape:label="AI.QARI / Tumazir Mini / encouraging">
+        <g id="Layer_def7cf1164674758984be8680276ef91" inkscape:groupmode="layer" inkscape:label="Ground / soft contact" opacity="1" transform="matrix(1, 0, 0, 1, 256, 447)">
+            <g fill="#0b4e42" fill-opacity="1" id="Fill_4cf76ca04fa34364ad3d76f6b2df4652" inkscape:label="Ground" opacity="0.11999999731779099" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <ellipse cx="0" cy="0" rx="75" ry="8.5" style="stroke:none;"/>
+            </g>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Rig / whole character" opacity="1"/>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_5e79f4cb789441f1a4d50f04d0276cb8_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Feet / little emerald slippers (Rig / whole character)">
+                            <g id="Layer_5e79f4cb789441f1a4d50f04d0276cb8" inkscape:groupmode="layer" inkscape:label="Feet / little emerald slippers" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                <g fill="#0b4e42" fill-opacity="1" id="Fill_10ef2cf601274d27bebd4d528501a0a6" inkscape:label="Left slipper" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <ellipse cx="-24" cy="-2" rx="20" ry="11.5" style="stroke:none;"/>
+                                </g>
+                                <g fill="#0b4e42" fill-opacity="1" id="Fill_9d8ad0436e3b47549d8ab84fd7492c18" inkscape:label="Right slipper" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <ellipse cx="24" cy="-2" rx="20" ry="11.5" style="stroke:none;"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_c5563a554fda41308639f532f16f3a53_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Dress / mint tunic (Rig / whole character)">
+                            <g id="Layer_c5563a554fda41308639f532f16f3a53" inkscape:groupmode="layer" inkscape:label="Dress / mint tunic" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                <g fill="#edf7f8" fill-opacity="1" id="Fill_c2f426c26f454f5ab02d2fb165214a7b" inkscape:label="Tunic" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <path d="M -48,-155 C -23,-164 23,-164 48,-155 55,-135 65,-70 65,-37 65,-21 65,-10 53,-10 29,-10 -29,-10 -53,-10 -65,-10 -71,-21 -65,-37 -65,-70 -48,-155 -48,-155 Z" sodipodi:nodetypes="cccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                    <path d="M -48,-155 C -23,-164 23,-164 48,-155 55,-135 65,-70 65,-37 65,-21 65,-10 53,-10 29,-10 -29,-10 -53,-10 -65,-10 -71,-21 -65,-37 -65,-70 -48,-155 -48,-155 Z" sodipodi:nodetypes="cccccc" style="stroke:none;"/>
+                                </g>
+                                <g id="Stroke_2a59359317f247afbf950a8bf168c77a" inkscape:label="Left fabric fold" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="5" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <path d="M -35,-107 C -36,-72 -42,-55 -42,-35" sodipodi:nodetypes="cc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                </g>
+                                <g id="Stroke_b9bb1b49ebea4054a46de23f69cfa7f0" inkscape:label="Right fabric fold" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="4" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <path d="M 34,-109 C 34,-79 41,-57 41,-32" sodipodi:nodetypes="cc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                </g>
+                                <g id="Stroke_b1ab91c56de04f25929cf41a5757e30e" inkscape:label="Hem seam" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <path d="M -49,-23 C -19,-20 19,-20 49,-23" sodipodi:nodetypes="cc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_ad62d62b7ac64f5fa87898f5d23becf7_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Left arm / shoulder pivot (Rig / whole character)">
+                            <g id="Layer_ad62d62b7ac64f5fa87898f5d23becf7" inkscape:groupmode="layer" inkscape:label="Left arm / shoulder pivot" opacity="1" transform="matrix(0.97437, 0.224951, -0.224951, 0.97437, -58, -142)">
+                                <g fill="#edf7f8" fill-opacity="1" id="Fill_0a47fa29fb0b41ad83a0d8c9c47e36cb" inkscape:label="Left sleeve" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <path d="M -17,-5 C -9,-12 9,-12 17,-5 17,7 17,41 17,53 17,59 17,61 11,61 5,61 -5,61 -11,61 -17,61 -22,59 -17,53 -17,41 -17,-5 -17,-5 Z" sodipodi:nodetypes="cccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                    <path d="M -17,-5 C -9,-12 9,-12 17,-5 17,7 17,41 17,53 17,59 17,61 11,61 5,61 -5,61 -11,61 -17,61 -22,59 -17,53 -17,41 -17,-5 -17,-5 Z" sodipodi:nodetypes="cccccc" style="stroke:none;"/>
+                                </g>
+                                <g fill="#d3e9ea" fill-opacity="1" id="Fill_b4f478e4583b4d9bb7d1c913cbf50bb0" inkscape:label="Left cuff" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <rect height="10" ry="4" style="stroke:none;" width="30" x="-15" y="46"/>
+                                </g>
+                                <g fill="#f6bf96" fill-opacity="1" id="Fill_393da5d782884543a5690407c021efee" inkscape:label="Left palm" opacity="1" stroke="#eaa77f" stroke-opacity="1" stroke-width="2" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <ellipse cx="0" cy="70" rx="13" ry="15" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                    <ellipse cx="0" cy="70" rx="13" ry="15" style="stroke:none;"/>
+                                </g>
+                                <g fill="#f6bf96" fill-opacity="1" id="Fill_b25ffe330ac744cb92e6eebd33381fbd" inkscape:label="Left thumb" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <ellipse cx="12" cy="65" rx="6" ry="9.5" style="stroke:none;"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_0cfee64209544cdf98969295d9673e14_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Right arm / shoulder pivot (Rig / whole character)">
+                            <g transform="translate(58 -142)">
+                                <g transform="rotate(-13)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_0cfee64209544cdf98969295d9673e14" inkscape:groupmode="layer" inkscape:label="Right arm / shoulder pivot" opacity="1">
+                                                <g fill="#edf7f8" fill-opacity="1" id="Fill_60390169c72a4b26959288877a9837ac" inkscape:label="Right sleeve" opacity="1" stroke="#d3e9ea" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <path d="M -17,-5 C -9,-12 9,-12 17,-5 17,7 17,41 17,53 17,59 17,61 11,61 5,61 -5,61 -11,61 -17,61 -22,59 -17,53 -17,41 -17,-5 -17,-5 Z" sodipodi:nodetypes="cccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    <path d="M -17,-5 C -9,-12 9,-12 17,-5 17,7 17,41 17,53 17,59 17,61 11,61 5,61 -5,61 -11,61 -17,61 -22,59 -17,53 -17,41 -17,-5 -17,-5 Z" sodipodi:nodetypes="cccccc" style="stroke:none;"/>
+                                                </g>
+                                                <g fill="#d3e9ea" fill-opacity="1" id="Fill_0cc79b8c1f55442b8b29219c65f962ae" inkscape:label="Right cuff" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <rect height="10" ry="4" style="stroke:none;" width="30" x="-15" y="46"/>
+                                                </g>
+                                                <g fill="#f6bf96" fill-opacity="1" id="Fill_675f8dfb10524f56b9137dd241dd8584" inkscape:label="Right palm" opacity="1" stroke="#eaa77f" stroke-opacity="1" stroke-width="2" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <ellipse cx="0" cy="70" rx="13" ry="15" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    <ellipse cx="0" cy="70" rx="13" ry="15" style="stroke:none;"/>
+                                                </g>
+                                                <g fill="#f6bf96" fill-opacity="1" id="Fill_371948b453d94c45b3ffd64b296ed2a6" inkscape:label="Right thumb" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <ellipse cx="-12" cy="65" rx="6" ry="9.5" style="stroke:none;"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.222222; 0.355556; 0.488889; 0.622222; 0.800000; 1.000000" repeatCount="indefinite" type="rotate" values="-13; -134; -118; -145; -119; -13; -13"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_853b3066fae74a3289f045378d78fc04_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Book / little Qaida (Rig / whole character)">
+                            <g id="Layer_853b3066fae74a3289f045378d78fc04_Layer_ad62d62b7ac64f5fa87898f5d23becf7" inkscape:groupmode="layer" inkscape:label="Book / little Qaida (Left arm / shoulder pivot)" transform="matrix(0.97437, 0.224951, -0.224951, 0.97437, -58, -142)">
+                                <g id="Layer_853b3066fae74a3289f045378d78fc04" inkscape:groupmode="layer" inkscape:label="Book / little Qaida" opacity="1" transform="matrix(0.990268, -0.139173, 0.139173, 0.990268, 25, 62)">
+                                    <g fill="#ffe4a0" fill-opacity="1" id="Fill_caa2171607d74e38961ae3a1b4e1ce39" inkscape:label="Book pages" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <rect height="81" ry="8" style="stroke:none;" width="70" x="-33" y="-38.5"/>
+                                    </g>
+                                    <g fill="#126b5b" fill-opacity="1" id="Fill_2b63051d5efa4d3db7f064fe28e39430" inkscape:label="Book cover" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <rect height="80" ry="8" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;" width="70" x="-38" y="-43"/>
+                                        <rect height="80" ry="8" style="stroke:none;" width="70" x="-38" y="-43"/>
+                                    </g>
+                                    <g fill="#328f7b" fill-opacity="1" id="Fill_dd832d880d844ad9bd6ece3969d3027f" inkscape:label="Book spine" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <rect height="73" ry="2" style="stroke:none;" width="6" x="-32" y="-39.5"/>
+                                    </g>
+                                    <g id="Stroke_3af42388878b4c98a3ed6c1f443e7791" inkscape:label="Book inset" opacity="1" stroke="#d9a441" stroke-opacity="1" stroke-width="2" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <rect height="55" ry="4" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;" width="45" x="-22.5" y="-31.5"/>
+                                    </g>
+                                    <g fill="#d9a441" fill-opacity="1" id="Fill_39c0d7bf075f4ebb855ae8a9fb73cd94" inkscape:label="Book emblem" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <path d="M 0,-14 C 0,-14 8,-4 8,-4 8,-4 0,6 0,6 0,6 -8,-4 -8,-4 -8,-4 0,-14 0,-14 Z" sodipodi:nodetypes="cccc" style="stroke:none;"/>
+                                    </g>
+                                    <g fill="#ee8b83" fill-opacity="1" id="Fill_ed352b46b7144bd093be50fd47846f02" inkscape:label="Bookmark" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <path d="M 13,-40 C 13,-40 23,-40 23,-40 23,-40 23,-13 23,-13 23,-13 18,-18 18,-18 18,-18 13,-13 13,-13 13,-13 13,-40 13,-40 Z" sodipodi:nodetypes="ccccc" style="stroke:none;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_41acefc4aaa84184b9c5809f8aa15273_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Left hand / book grip (Rig / whole character)">
+                            <g id="Layer_41acefc4aaa84184b9c5809f8aa15273_Layer_ad62d62b7ac64f5fa87898f5d23becf7" inkscape:groupmode="layer" inkscape:label="Left hand / book grip (Left arm / shoulder pivot)" transform="matrix(0.97437, 0.224951, -0.224951, 0.97437, -58, -142)">
+                                <g id="Layer_41acefc4aaa84184b9c5809f8aa15273" inkscape:groupmode="layer" inkscape:label="Left hand / book grip" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                    <g fill="#f6bf96" fill-opacity="1" id="Fill_43ebe869f7774e3aa8fa95f4609430be" inkscape:label="Book-holding palm" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <ellipse cx="0" cy="72" rx="10" ry="13" style="stroke:none;"/>
+                                    </g>
+                                    <g fill="#ffd5b4" fill-opacity="1" id="Fill_63864546de864953a5f350dcc877c968" inkscape:label="Book-holding thumb" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                        <ellipse cx="12" cy="69" rx="6" ry="10" style="stroke:none;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_6a301094eed64a93b235e776a8a182b8_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Rig / head and scarf (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Rig / head and scarf" opacity="1"/>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_58de096b5f794c4a99439a33c7a59c37_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Hijab / emerald silhouette (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_58de096b5f794c4a99439a33c7a59c37_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Hijab / emerald silhouette (Rig / head and scarf)">
+                                                <g id="Layer_58de096b5f794c4a99439a33c7a59c37" inkscape:groupmode="layer" inkscape:label="Hijab / emerald silhouette" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <g fill="#126b5b" fill-opacity="1" id="Fill_ae77ad074f31457a9c08d79c14b68444" inkscape:label="Scarf silhouette" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="4" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M 0,-106 C 46,-106 75,-95 86,-69 96,-43 91,-7 91,25 91,58 97,77 102,107 65,113 40,125 0,125 -40,125 -67,113 -103,107 -97,77 -91,53 -91,22 -91,-9 -98,-42 -85,-68 -73,-96 -46,-106 0,-106 Z" sodipodi:nodetypes="cccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                        <path d="M 0,-106 C 46,-106 75,-95 86,-69 96,-43 91,-7 91,25 91,58 97,77 102,107 65,113 40,125 0,125 -40,125 -67,113 -103,107 -97,77 -91,53 -91,22 -91,-9 -98,-42 -85,-68 -73,-96 -46,-106 0,-106 Z" sodipodi:nodetypes="cccccccc" style="stroke:none;"/>
+                                                    </g>
+                                                    <g id="Stroke_c265e782d5304fcaba3ce716cfe3a730" inkscape:label="Scarf soft top fold" opacity="1" stroke="#328f7b" stroke-opacity="1" stroke-width="7" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -67,-64 C -50,-87 -34,-88 0,-88 34,-88 51,-81 68,-61" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                    <g id="Stroke_7d41349c6dfc4ea381cf9312b46dfb84" inkscape:label="Scarf lower drape" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="5" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -78,72 C -58,95 -36,105 0,105 36,105 57,96 77,73" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_632025258f754565a76a05e708f0c543_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Face / warm rounded oval (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_632025258f754565a76a05e708f0c543_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Face / warm rounded oval (Rig / head and scarf)">
+                                                <g id="Layer_632025258f754565a76a05e708f0c543" inkscape:groupmode="layer" inkscape:label="Face / warm rounded oval" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <g fill="#f6bf96" fill-opacity="1" id="Fill_8e4d0e94c3f440b3a83540f0577cef07" inkscape:label="Face outline" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="3" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="0" cy="-4" rx="71" ry="78" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                        <ellipse cx="0" cy="-4" rx="71" ry="78" style="stroke:none;"/>
+                                                    </g>
+                                                    <g fill="#ffd5b4" fill-opacity="1" id="Fill_3b98f98b95704902baf2c4795fa0d167" inkscape:label="Face light" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="1" cy="-7" rx="63" ry="70.5" style="stroke:none;"/>
+                                                    </g>
+                                                    <g fill="#ee8b83" fill-opacity="1" id="Fill_eb565e2cc822488fbd0c4d64b44c1ebb" inkscape:label="Left cheek" opacity="0.5199999809265137" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="-45" cy="27" rx="11" ry="6" style="stroke:none;"/>
+                                                    </g>
+                                                    <g fill="#ee8b83" fill-opacity="1" id="Fill_4263d96c8fc9448d838a58dca080e740" inkscape:label="Right cheek" opacity="0.5199999809265137" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="45" cy="27" rx="11" ry="6" style="stroke:none;"/>
+                                                    </g>
+                                                    <g fill="#eaa77f" fill-opacity="1" id="Fill_f5ade006c95a42e3906f68f0e174587f" inkscape:label="Nose" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="0" cy="25" rx="4" ry="2.5" style="stroke:none;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_8b3e9710518b4229a37870a1b6177a5b_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Hijab / forehead sweep (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_8b3e9710518b4229a37870a1b6177a5b_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Hijab / forehead sweep (Rig / head and scarf)">
+                                                <g id="Layer_8b3e9710518b4229a37870a1b6177a5b" inkscape:groupmode="layer" inkscape:label="Hijab / forehead sweep" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                    <g fill="#126b5b" fill-opacity="1" id="Fill_5866d38db93942cc837db8f4fa2fd909" inkscape:label="Forehead sweep" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -73,-19 C -73,-31 -70,-51 -63,-63 -43,-87 -21,-92 4,-82 32,-80 63,-60 68,-41 58,-49 52,-53 40,-54 18,-67 2,-67 -20,-56 -36,-49 -43,-45 -53,-34 -66,-17 -73,-19 -73,-19 Z" sodipodi:nodetypes="ccccccc" style="stroke:none;"/>
+                                                    </g>
+                                                    <g id="Stroke_83250a26d0b044168a531cd7831fe158" inkscape:label="Chin wrap" opacity="1" stroke="#328f7b" stroke-opacity="1" stroke-width="9" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -66,58 C -50,74 -29,86 0,86 29,86 50,74 66,58" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                    <g fill="#d9a441" fill-opacity="1" id="Fill_053b33dfb637411aa70ed8ff764858e7" inkscape:label="Gold scarf pin" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="56" cy="76" rx="5.5" ry="5.5" style="stroke:none;"/>
+                                                    </g>
+                                                    <g fill="#ffe4a0" fill-opacity="1" id="Fill_be4fcf1712b04ed1b81d220de7d60ddd" inkscape:label="Gold scarf pin shine" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <ellipse cx="54" cy="74" rx="1.5" ry="1.5" style="stroke:none;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_1db9c46b35c14c7bb4811bf4857996f8_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Left eye / blink (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_1db9c46b35c14c7bb4811bf4857996f8_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Left eye / blink (Rig / head and scarf)">
+                                                <g transform="translate(-29 7)">
+                                                    <g transform="rotate(0)">
+                                                        <g transform="scale(1 1)">
+                                                            <g transform="translate(0 0)">
+                                                                <g id="Layer_1db9c46b35c14c7bb4811bf4857996f8" inkscape:groupmode="layer" inkscape:label="Left eye / blink" opacity="1">
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_5974b3c66b344e5d94daa2e48eb2806d" inkscape:label="Left eye white" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="0" cy="0" rx="13.5" ry="16" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#203b35" fill-opacity="1" id="Fill_c5c104d0b3804a8396a2ea69121b4c02" inkscape:label="Left pupil" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="0" cy="0" rx="9" ry="12.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_054a5f81170342dca7e5751dab3ebb83" inkscape:label="Left eye gleam" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="-4" cy="-6" rx="3" ry="3.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_0908e3330a5b4e138064354929b10b13" inkscape:label="Left tiny gleam" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="4" cy="5" rx="1.5" ry="1.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                            <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.533333; 0.555556; 0.588889; 1.000000" repeatCount="indefinite" type="scale" values="1 1; 1 1; 1 0.08; 1 1; 1 1"/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_1efd1d93bb294042b13806eebae28bd9_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Left eyebrow (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_1efd1d93bb294042b13806eebae28bd9_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Left eyebrow (Rig / head and scarf)">
+                                                <g id="Layer_1efd1d93bb294042b13806eebae28bd9" inkscape:groupmode="layer" inkscape:label="Left eyebrow" opacity="1" transform="matrix(0.994522, -0.104528, 0.104528, 0.994522, -29, -14)">
+                                                    <g id="Stroke_e4f0772d5a0a4e0e9bc9ef4211915a58" inkscape:label="Left brow" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="4" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -10,2 C -4,-3 4,-3 10,2" sodipodi:nodetypes="cc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_91b7f6e4099e4ce4b91fd52d1dd883c9_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Right eye / blink (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_91b7f6e4099e4ce4b91fd52d1dd883c9_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Right eye / blink (Rig / head and scarf)">
+                                                <g transform="translate(29 7)">
+                                                    <g transform="rotate(0)">
+                                                        <g transform="scale(1 1)">
+                                                            <g transform="translate(0 0)">
+                                                                <g id="Layer_91b7f6e4099e4ce4b91fd52d1dd883c9" inkscape:groupmode="layer" inkscape:label="Right eye / blink" opacity="1">
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_331f79f63aec44e5b20c043e7a2e7ded" inkscape:label="Right eye white" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="0" cy="0" rx="13.5" ry="16" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#203b35" fill-opacity="1" id="Fill_5b26c74e5ebb4442aeef5ef15d111095" inkscape:label="Right pupil" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="0" cy="0" rx="9" ry="12.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_18dbef0de7a942929550c847bec73a8a" inkscape:label="Right eye gleam" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="-4" cy="-6" rx="3" ry="3.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                    <g fill="#ffffff" fill-opacity="1" id="Fill_055225f0f1104e6e8249a1abae9c349c" inkscape:label="Right tiny gleam" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                                        <ellipse cx="4" cy="5" rx="1.5" ry="1.5" style="stroke:none;"/>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                            <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.266667; 0.311111; 0.466667; 0.511111; 1.000000" repeatCount="indefinite" type="scale" values="1 1; 1 1; 1 0.06; 1 0.06; 1 1; 1 1"/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_d44e340d772f4c649581e351f78fd00a_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Right eyebrow (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_d44e340d772f4c649581e351f78fd00a_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Right eyebrow (Rig / head and scarf)">
+                                                <g id="Layer_d44e340d772f4c649581e351f78fd00a" inkscape:groupmode="layer" inkscape:label="Right eyebrow" opacity="1" transform="matrix(0.994522, 0.104528, -0.104528, 0.994522, 29, -14)">
+                                                    <g id="Stroke_01e1ae86be7b4826a0d47cd7bd1a835e" inkscape:label="Right brow" opacity="1" stroke="#0b4e42" stroke-opacity="1" stroke-width="4" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -10,2 C -4,-3 4,-3 10,2" sodipodi:nodetypes="cc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+        <g transform="translate(256 434)">
+            <g transform="rotate(0)">
+                <g transform="scale(1 1)">
+                    <g transform="translate(0 0)">
+                        <g id="Layer_01906aa807d145c6a18b0dfb3885a392_Layer_5b27015d4e36418d88e9fe914a6e70d8" inkscape:groupmode="layer" inkscape:label="Mouth / encouraging (Rig / whole character)">
+                            <g transform="translate(0 -254)">
+                                <g transform="rotate(-2)">
+                                    <g transform="scale(1 1)">
+                                        <g transform="translate(0 0)">
+                                            <g id="Layer_01906aa807d145c6a18b0dfb3885a392_Layer_6a301094eed64a93b235e776a8a182b8" inkscape:groupmode="layer" inkscape:label="Mouth / encouraging (Rig / head and scarf)">
+                                                <g id="Layer_01906aa807d145c6a18b0dfb3885a392" inkscape:groupmode="layer" inkscape:label="Mouth / encouraging" opacity="1" transform="matrix(1, 0, 0, 1, 0, 40)">
+                                                    <g id="Stroke_5edf501690fd47d982ae2c6e490da1fc" inkscape:label="Kind smile" opacity="1" stroke="#703f43" stroke-opacity="1" stroke-width="4" transform="matrix(1, 0, 0, 1, 0, 0)">
+                                                        <path d="M -16,1 C -12,6 -7,9 0,9 7,9 12,6 16,1" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;"/>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                    <animateTransform attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.233333; 0.444444; 0.688889; 1.000000" repeatCount="indefinite" type="rotate" values="-2; -8; 2; -5; -2"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <animateMotion attributeName="transform" begin="0.000000" calcMode="spline" dur="3.000000" keySplines="0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000; 0.350000 0.000000 0.650000 1.000000" keyTimes="0.000000; 0.244444; 0.533333; 0.777778; 1.000000" path="M 256,434 C 256,434 256,431 256,431 256,431 256,434 256,434 256,434 256,431 256,431 256,431 256,434 256,434" repeatCount="indefinite" values="; ; ; ; "/>
+        </g>
+    </g>
+</svg>

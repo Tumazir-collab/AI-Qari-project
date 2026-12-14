@@ -1,0 +1,3138 @@
+{
+  "sources": {
+    "t 2 part 1.m4a.mp4": {
+      "sha256": "be4ed207f73b954ab8eec371e09a224951f66981b0ffff6a55caf42bd9b54634",
+      "silence_seconds": 0.5
+    },
+    "t2 p2.m4a.mp4": {
+      "sha256": "a67b21d525f57b6bf62ce9866409bb81b08fd84f147fa5a766a27357f24746fb",
+      "silence_seconds": 0.5
+    },
+    "t2 p3.m4a.mp4": {
+      "sha256": "7576722d7516debae38c2864dc0a297ef68f1c8f1e734d582d9a5ad80767561d",
+      "silence_seconds": 0.8
+    },
+    "takhti 3.m4a.mp4": {
+      "sha256": "572db51fa04b3faf137f896045a6c280db06bd404845073ad8369e8cf99fee39",
+      "silence_seconds": 0.5
+    },
+    "T4 P1.m4a.mp4": {
+      "sha256": "debdd09b0f89633a6af0a59cb9428da50d58da829c352a76360c47b6257394e5",
+      "silence_seconds": 0.5
+    },
+    "T4 P2.m4a.mp4": {
+      "sha256": "10a864332e842eade7d1dd164aff60ff6674aa85fb1560b3176b9c42c9121a63",
+      "silence_seconds": 0.5
+    },
+    "T 5 P1.m4a.mp4": {
+      "sha256": "d5d679003a05fa9fb2c9d4911cff01699edfd70d728d0400db6fad1aab8f823a",
+      "silence_seconds": 0.5
+    },
+    "T5 P2.m4a.mp4": {
+      "sha256": "d645468728423713daf108e7bc2fcf3712cdfd27c767d3b189fc55abca364ece",
+      "silence_seconds": 0.5
+    }
+  },
+  "clips": [
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r01_c01",
+      "arabic": "ا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 1.727146,
+      "end": 2.369458,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r01_c01.wav",
+      "sha256": "9d0b1daa669dd6381bf119a749eb5d0c311226508c9844c11355d8858811a5b4"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r01_c02",
+      "arabic": "لا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 4.197063,
+      "end": 5.84325,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r01_c02.wav",
+      "sha256": "746ca53040dd69666a382aa8f546174fdaef96cb181b102e1f128feddb821efc"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r01_c03",
+      "arabic": "لا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 7.401792,
+      "end": 9.350021,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r01_c03.wav",
+      "sha256": "78402f625eed1b567c51f31e0cbd574adddd7c1f4640db65719d99db319c5bf3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r01_c04",
+      "arabic": "با",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 11.238437,
+      "end": 12.837062,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r01_c04.wav",
+      "sha256": "d8b50ae79d98b224f72398ca7bf98247d24cdee16c0b630952858083257861cc"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r01_c05",
+      "arabic": "لا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 15.400021,
+      "end": 17.187458,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r01_c05.wav",
+      "sha256": "d060178e11ad87561a87601f4efd179dfe3be72292bbb71bae979cd0dbcd80bb"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r02_c01",
+      "arabic": "ل",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 19.411417,
+      "end": 20.621313,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r02_c01.wav",
+      "sha256": "a107ebec890929ea7ef9044e744a1a27fabb1e841f1c57e7d9690d23a2645250"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r02_c02",
+      "arabic": "لا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 22.717958,
+      "end": 24.298646,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r02_c02.wav",
+      "sha256": "2761a4d975f52f322829e0887a8cb29f3c7a1f20df8991345f0d4398fbcf2801"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r02_c03",
+      "arabic": "لح",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 27.249083,
+      "end": 29.716896,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r02_c03.wav",
+      "sha256": "a65d129e4e7506407e343ab84040a18a8f011c7a933d18f3e18de10a6d788e7c"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r02_c04",
+      "arabic": "لا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 31.763937,
+      "end": 33.412792,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r02_c04.wav",
+      "sha256": "7f1e62a727b2290f35d8f05b2a0315744f4a20e2c222b5b9a5a1d83f268846c9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r02_c05",
+      "arabic": "بلب",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 35.716604,
+      "end": 38.832896,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r02_c05.wav",
+      "sha256": "a5dfc056bd7bc6c35728e2224fa7f3d59675f6874b1cf73437b559f48b32b11d"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r03_c01",
+      "arabic": "ک",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 40.850562,
+      "end": 41.835125,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r03_c01.wav",
+      "sha256": "b7b4d1851a7fdddff6d75cbb4427cfa1b88721d996339ac4c472b3e96ffd3951"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r03_c02",
+      "arabic": "ك",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 44.170333,
+      "end": 45.272563,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r03_c02.wav",
+      "sha256": "68be46ea43fd9b62efbb0c2e5d656a30a921a8e808cae2fc2e73ef938588e31e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r03_c03",
+      "arabic": "كب",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 46.796042,
+      "end": 48.646771,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r03_c03.wav",
+      "sha256": "369edc16213fc048e65c4f1651a6f50cb15a67ee00f2150a186a53f0866697c8"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r03_c04",
+      "arabic": "كب",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 50.879813,
+      "end": 52.918146,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r03_c04.wav",
+      "sha256": "5c873e263757a8b463eb4ef67d9c582a30ae54872296446e13239e1e3e33ea21"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r03_c05",
+      "arabic": "كا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 54.624187,
+      "end": 56.250917,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r03_c05.wav",
+      "sha256": "616acb80bcb81aa55d3bc7a74a34a5f076091390851d29fca8802419a50b4251"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r04_c01",
+      "arabic": "كا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 58.49575,
+      "end": 60.238292,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r04_c01.wav",
+      "sha256": "56015e6e152d26d615bb0108baaf78fdc4bcf6989c176e975989590c55f0692b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r04_c02",
+      "arabic": "بكت",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 62.703771,
+      "end": 65.585229,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r04_c02.wav",
+      "sha256": "15325a9ccb0d8fdd98fa6088acf4d48b6f503f8550d62a2d2fd3ad90a3f618d9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r04_c03",
+      "arabic": "تكث",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 68.401,
+      "end": 71.497042,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r04_c03.wav",
+      "sha256": "9e931fff674c13e9ffd7aca355fdb6776870c1400d1e34c6650dc5abc8f96aaf"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r04_c04",
+      "arabic": "ب",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 73.405604,
+      "end": 74.458479,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r04_c04.wav",
+      "sha256": "3d5702f1439d6d51320d114492e6c8b9ec0b3c16292091736c37df268a9c7e58"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r04_c05",
+      "arabic": "ت",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 75.838833,
+      "end": 76.970125,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r04_c05.wav",
+      "sha256": "8d4434ab310f25a7d3c3c874af10a06dc390c9e8aab7816a19774d90cb33650b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r05_c01",
+      "arabic": "ث",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 78.029354,
+      "end": 79.450521,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r05_c01.wav",
+      "sha256": "fb84fd1ce59fe9af7b764ec2b51e705373ef9b7203cd1a50ce0692aee429f5e6"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r05_c02",
+      "arabic": "ن",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 80.896792,
+      "end": 82.098167,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r05_c02.wav",
+      "sha256": "df847001f1145bf4ff77e4c4083b0baec03e2b9e2a35a7da653e759cae744cd3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r05_c03",
+      "arabic": "ی",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 84.051396,
+      "end": 85.174021,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r05_c03.wav",
+      "sha256": "6a17bc9db5510ab2bcf18e61b03a26136b369fca5e50b841ee1374d9dfd3ac72"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r05_c04",
+      "arabic": "با",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 86.722979,
+      "end": 88.175229,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r05_c04.wav",
+      "sha256": "30f985a50c9926518766d88660495e15990946ebbdf8d17590c0978faabe9406"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r05_c05",
+      "arabic": "نا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 90.144875,
+      "end": 91.909604,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r05_c05.wav",
+      "sha256": "1e1e248c1233ff491a0aa9f82d72f3afd7aec2e8fd5fe5ed14f2751725c0f19a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r06_c01",
+      "arabic": "تا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 94.099792,
+      "end": 95.582146,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r06_c01.wav",
+      "sha256": "55ee593fd5cfa2d2809a50a0017f682d23c5c3b893ecfa7e38ebb43c4945da47"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r06_c02",
+      "arabic": "یا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 97.971625,
+      "end": 99.487063,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r06_c02.wav",
+      "sha256": "3f6f2641076f62d62e3a9bee11d1bc708a4b92523d24e44a7a7d8153b04d814d"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r06_c03",
+      "arabic": "ثا",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 102.134687,
+      "end": 103.853583,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r06_c03.wav",
+      "sha256": "74f6e2bec15e21ef8b1c6090f12afea321fca4149c9101e00d43c6b919f3c018"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r06_c04",
+      "arabic": "بس",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 106.195312,
+      "end": 108.606437,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r06_c04.wav",
+      "sha256": "763536a3c5a3193540ff9123ca6d0264d9e23bc694dd2528db104b46fed031a3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r06_c05",
+      "arabic": "یس",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 110.250417,
+      "end": 112.794,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r06_c05.wav",
+      "sha256": "a3dd6eed4b93325f4cdbf9790a308a00cf23b0f85403236c8d39506feaf7f822"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r07_c01",
+      "arabic": "نس",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 116.784854,
+      "end": 119.239917,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r07_c01.wav",
+      "sha256": "e0a380524abb42cc03a633f88339b1ce0534ae79caa0797bfe0f568451764fbc"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r07_c02",
+      "arabic": "تس",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 121.751417,
+      "end": 124.104938,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r07_c02.wav",
+      "sha256": "16bf5bc7562fbac07bc334343ca35b6fd407f2ca7b239c0efa4e08632cb7f47c"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r07_c03",
+      "arabic": "ثس",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 126.903,
+      "end": 129.403896,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r07_c03.wav",
+      "sha256": "0052dc4dea4f196b34ab38bb6f156def03865bf1582a0cb84073c789c0da92e9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r07_c04",
+      "arabic": "ثج",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 132.168417,
+      "end": 134.524063,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r07_c04.wav",
+      "sha256": "f224bcda63a6476e9ca1684990bba91c7fd799a942a35cec0bb60ee9f53dae8f"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_1/r07_c05",
+      "arabic": "تح",
+      "source": "t 2 part 1.m4a.mp4",
+      "start": 136.467437,
+      "end": 139.117146,
+      "asset": "assets/audio/takhti_2/takhti2_page_1/r07_c05.wav",
+      "sha256": "df30f8e7226c77d6a0fa11a13cbe2cf8793336168ce3afab4d655bccbb86875e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r01_c01",
+      "arabic": "نخ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 1.963021,
+      "end": 4.402188,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r01_c01.wav",
+      "sha256": "70a7bfc3d14917fba5bb319f2301431e22555981974707ec65e71f11536b0bcf"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r01_c02",
+      "arabic": "یح",
+      "source": "t2 p2.m4a.mp4",
+      "start": 7.370042,
+      "end": 9.896479,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r01_c02.wav",
+      "sha256": "22fbe1cd56412ca5e6218f2dbf8093134a4a7b72abe62914e675ca8a9521ef6e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r01_c03",
+      "arabic": "بج",
+      "source": "t2 p2.m4a.mp4",
+      "start": 12.530167,
+      "end": 14.930437,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r01_c03.wav",
+      "sha256": "c53ee75f088bb03961dfefaf60a59f23311fce8e033eb851e13f20ca856cd91f"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r01_c04",
+      "arabic": "یم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 17.645333,
+      "end": 20.009563,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r01_c04.wav",
+      "sha256": "8e4b9571b3619ae1d5e1c27151981a88ab4795e1e3d0d33eda3630baecac534d"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r01_c05",
+      "arabic": "بم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 22.257396,
+      "end": 24.443354,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r01_c05.wav",
+      "sha256": "d74d083d2d54f873936928087613356c54d1434765b1b1077bfb184ddc2cec4e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r02_c01",
+      "arabic": "نم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 26.942542,
+      "end": 29.423458,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r02_c01.wav",
+      "sha256": "4129ddeb46ac71d4dbbc6586f801ea01694ec96e4c3e0527ac22321de88da920"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r02_c02",
+      "arabic": "تم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 31.684958,
+      "end": 33.911271,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r02_c02.wav",
+      "sha256": "44b248475cb2d025ffa8612f882e355bb9a3f82aede4925bdfd5d948694f82ed"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r02_c03",
+      "arabic": "ثم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 36.551292,
+      "end": 39.022458,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r02_c03.wav",
+      "sha256": "c348eca4f7dd02d0e30cfa4e8862c1c7287f9c74d3f7510cfb2029f41ae2d3da"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r02_c04",
+      "arabic": "بى",
+      "source": "t2 p2.m4a.mp4",
+      "start": 41.6235,
+      "end": 43.799625,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r02_c04.wav",
+      "sha256": "f8abd82dbdda89d01efd3ddb645389dc4615319ca9e3dca54e02a36fa13a4d25"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r02_c05",
+      "arabic": "يى",
+      "source": "t2 p2.m4a.mp4",
+      "start": 45.818042,
+      "end": 47.867958,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r02_c05.wav",
+      "sha256": "5036ea9aa0eb20e5c0e34057984fd47163571d8292a102ab1891960904a2cd5b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r03_c01",
+      "arabic": "نى",
+      "source": "t2 p2.m4a.mp4",
+      "start": 49.894729,
+      "end": 52.0095,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r03_c01.wav",
+      "sha256": "7677e774ef3757ca5b165e24be81a16e49d5f7d2f54eacdc1be6c964e0e9c8ae"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r03_c02",
+      "arabic": "تى",
+      "source": "t2 p2.m4a.mp4",
+      "start": 54.407687,
+      "end": 56.305,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r03_c02.wav",
+      "sha256": "195a4903b8d791e2b24633ea2f95784e98f9e7d6ca4bd87259e42ec18aafeb9a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r03_c03",
+      "arabic": "ثى",
+      "source": "t2 p2.m4a.mp4",
+      "start": 58.624625,
+      "end": 60.906479,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r03_c03.wav",
+      "sha256": "8b64f9dfe21686bc42396e78b02c9b654d4764f413fcbda5ec709c9d3517fc4a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r03_c04",
+      "arabic": "نبل",
+      "source": "t2 p2.m4a.mp4",
+      "start": 62.651979,
+      "end": 65.933937,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r03_c04.wav",
+      "sha256": "6bd1535dd2d5faf6ab437ecf8dd854c21a8bdf28c0e8c7977a5319c7f0f154b6"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r03_c05",
+      "arabic": "تنل",
+      "source": "t2 p2.m4a.mp4",
+      "start": 68.975625,
+      "end": 72.163958,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r03_c05.wav",
+      "sha256": "a716aa262f261eee59ba35e3e4d826766073d13c90ebf89dd3783126c5de328b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r04_c01",
+      "arabic": "بیل",
+      "source": "t2 p2.m4a.mp4",
+      "start": 74.962562,
+      "end": 78.009229,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r04_c01.wav",
+      "sha256": "4db831722540b6198eac81032ca06f72712b901963670047aa3b757715af0a02"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r04_c02",
+      "arabic": "یتل",
+      "source": "t2 p2.m4a.mp4",
+      "start": 81.103271,
+      "end": 84.228688,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r04_c02.wav",
+      "sha256": "323e3eb759714090b4f1c3113c69c6ff487b119ab04fd77c34bb2ec55f611d6b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r04_c03",
+      "arabic": "ثثل",
+      "source": "t2 p2.m4a.mp4",
+      "start": 86.488271,
+      "end": 89.820917,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r04_c03.wav",
+      "sha256": "b8790bfac483d058b02ce6cd42fe6f1cd06c925e55fa94fe372283d23dffb2d3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r04_c04",
+      "arabic": "نبن",
+      "source": "t2 p2.m4a.mp4",
+      "start": 91.906729,
+      "end": 95.253667,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r04_c04.wav",
+      "sha256": "04da3c75e4a99280f4a138032e86e867965b1c942e1f4f2a43bc441a1381da8d"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r04_c05",
+      "arabic": "بنن",
+      "source": "t2 p2.m4a.mp4",
+      "start": 97.824896,
+      "end": 101.129458,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r04_c05.wav",
+      "sha256": "b9c9c58139e539212055d2d721890239a202c1ed27d49a80952fc4da87ba78c0"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r05_c01",
+      "arabic": "تین",
+      "source": "t2 p2.m4a.mp4",
+      "start": 104.225542,
+      "end": 107.247833,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r05_c01.wav",
+      "sha256": "ccb85d033b6783199adfc796923a51031de27522a4fc0fd59e487259ea00c7f5"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r05_c02",
+      "arabic": "یتن",
+      "source": "t2 p2.m4a.mp4",
+      "start": 113.794375,
+      "end": 117.116896,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r05_c02.wav",
+      "sha256": "7435267266f809908360d70e8d4d74e09db4272a7c2138d15ade615d8d70ed5b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r05_c03",
+      "arabic": "ثثن",
+      "source": "t2 p2.m4a.mp4",
+      "start": 118.558937,
+      "end": 122.035396,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r05_c03.wav",
+      "sha256": "1a8f35df65839109c54d1a349a78e16320174fe527a59b85619a1590bd568060"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r05_c04",
+      "arabic": "ج",
+      "source": "t2 p2.m4a.mp4",
+      "start": 123.417417,
+      "end": 124.943542,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r05_c04.wav",
+      "sha256": "b67eec443938b9704e04e44740e7b8b1825b792e5ace11170723df8da6ca66df"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r05_c05",
+      "arabic": "ح",
+      "source": "t2 p2.m4a.mp4",
+      "start": 126.424312,
+      "end": 128.274792,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r05_c05.wav",
+      "sha256": "40ee283c26a45127cc720159d4230d0c442f305edfd1e6bb0c75dab7fc58c07e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r06_c01",
+      "arabic": "خ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 130.151729,
+      "end": 131.553667,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r06_c01.wav",
+      "sha256": "1212ffa490c537806a18c8d926bc37a4475ae7fe2a5c13fdb8a914e4c2a63d3f"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r06_c02",
+      "arabic": "حث",
+      "source": "t2 p2.m4a.mp4",
+      "start": 133.040312,
+      "end": 135.554625,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r06_c02.wav",
+      "sha256": "a99daac7a59efcbb94fd76f285646b0f9307fcb388b4802ed9c7aaf2c01b05a2"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r06_c03",
+      "arabic": "خب",
+      "source": "t2 p2.m4a.mp4",
+      "start": 137.916812,
+      "end": 140.172146,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r06_c03.wav",
+      "sha256": "be23e54845a601f9ce5764efb5dbe3d7e133222e29d096a6dcaa353a62ca12ea"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r06_c04",
+      "arabic": "جت",
+      "source": "t2 p2.m4a.mp4",
+      "start": 142.877,
+      "end": 145.376417,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r06_c04.wav",
+      "sha256": "3f0880d979489381fe3696ed09369711a76349c364a0a2d7ffa76746be547b5d"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r06_c05",
+      "arabic": "تحت",
+      "source": "t2 p2.m4a.mp4",
+      "start": 147.875437,
+      "end": 151.143292,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r06_c05.wav",
+      "sha256": "e41a003d8a4bbc8dd2894d1537a2fae6ea67f8de1501c8770910469cb1883eec"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r07_c01",
+      "arabic": "یجب",
+      "source": "t2 p2.m4a.mp4",
+      "start": 154.387292,
+      "end": 157.551125,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r07_c01.wav",
+      "sha256": "ce48534a92f690d1e67327605ab29dc14a57b6ca83a56986fde3bdc5d2f63c65"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r07_c02",
+      "arabic": "بخت",
+      "source": "t2 p2.m4a.mp4",
+      "start": 159.764479,
+      "end": 162.952646,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r07_c02.wav",
+      "sha256": "4e9d5d237705cd69d8ce7622dc06ffe74302703db39eee2e476f3c6ddf821963"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r07_c03",
+      "arabic": "ة",
+      "source": "t2 p2.m4a.mp4",
+      "start": 165.088,
+      "end": 166.203271,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r07_c03.wav",
+      "sha256": "8e9d98d110984a25284c5fa1a8969809ef8f697d5c06aaae4ff98f2f0af24d52"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r07_c04",
+      "arabic": "ه",
+      "source": "t2 p2.m4a.mp4",
+      "start": 167.427729,
+      "end": 168.749063,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r07_c04.wav",
+      "sha256": "82ecb9651a3cb6d2c7727fb68c61c79db22243b8cf03e5d93832532206668949"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r07_c05",
+      "arabic": "بة",
+      "source": "t2 p2.m4a.mp4",
+      "start": 171.138563,
+      "end": 173.148583,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r07_c05.wav",
+      "sha256": "2a1874570dc367e7ec1014b01568b0bd1d404617eb6f09dbdd2bc36a961b642c"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r08_c01",
+      "arabic": "یہ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 174.466667,
+      "end": 176.498583,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r08_c01.wav",
+      "sha256": "5bffd0e17ca01a707827ad5f1dff37afb24ae760737a2182bcc7d0af79b798fb"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r08_c02",
+      "arabic": "تہ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 178.795292,
+      "end": 180.775479,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r08_c02.wav",
+      "sha256": "9e1b8a62476ff4158fdae106bb8fa00c4dc10fe8e05927a47a0d0cb6c76c6463"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r08_c03",
+      "arabic": "نته",
+      "source": "t2 p2.m4a.mp4",
+      "start": 182.64075,
+      "end": 184.858479,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r08_c03.wav",
+      "sha256": "b527381b2800fad4c0bc93827dc6c33fcfe501659647bbbc63301eed00638c73"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r08_c04",
+      "arabic": "ہ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 186.643875,
+      "end": 187.820917,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r08_c04.wav",
+      "sha256": "e022434b9fa078a54ddd6fe35550a281b9f9a247f29bf1588e4ca6d2ad497564"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r08_c05",
+      "arabic": "یہب",
+      "source": "t2 p2.m4a.mp4",
+      "start": 189.245042,
+      "end": 192.210896,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r08_c05.wav",
+      "sha256": "33fa87beecf5bca2aa4ba90735a331119846fa0134b852a3e9ae6504e289f7dc"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r09_c01",
+      "arabic": "بہا",
+      "source": "t2 p2.m4a.mp4",
+      "start": 193.838458,
+      "end": 196.407854,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r09_c01.wav",
+      "sha256": "77bcd7cf8b44f87c970eb33701dbdbec33f417d5999fdcb581ef9c6d2674f8ea"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r09_c02",
+      "arabic": "بہم",
+      "source": "t2 p2.m4a.mp4",
+      "start": 198.863146,
+      "end": 201.896104,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r09_c02.wav",
+      "sha256": "94d37f2da365e45ea5d545b4c80c12c1dbb6b8acced4b88e9fb3b1912486cd79"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r09_c03",
+      "arabic": "د",
+      "source": "t2 p2.m4a.mp4",
+      "start": 203.276604,
+      "end": 204.391208,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r09_c03.wav",
+      "sha256": "2b3394d31abaf4e7f75973fd1db57456ae897da00d05cd997e955804d149c88f"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r09_c04",
+      "arabic": "ذ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 205.813292,
+      "end": 207.132563,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r09_c04.wav",
+      "sha256": "9d60e77ed33e630a531b6dc0a563293c41cead6a558b3f3f32ad90104d60a6d9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r09_c05",
+      "arabic": "جد",
+      "source": "t2 p2.m4a.mp4",
+      "start": 208.912729,
+      "end": 210.476208,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r09_c05.wav",
+      "sha256": "b05f677bd1dcb2b696e8a0b541b85113dd0f4572244e2eba3936925b224135e3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r10_c01",
+      "arabic": "خذ",
+      "source": "t2 p2.m4a.mp4",
+      "start": 212.866292,
+      "end": 214.87925,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r10_c01.wav",
+      "sha256": "b79bffae7e14e76b69de2bf68464c64f863c8f9fccece833cbf37da14c35e7fe"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r10_c02",
+      "arabic": "ر",
+      "source": "t2 p2.m4a.mp4",
+      "start": 216.936312,
+      "end": 218.199146,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r10_c02.wav",
+      "sha256": "6636e18bc3da267acdfba844fbe10bc258e0602519587dfdbac57aa1c6f7fa23"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r10_c03",
+      "arabic": "ز",
+      "source": "t2 p2.m4a.mp4",
+      "start": 220.030125,
+      "end": 221.539354,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r10_c03.wav",
+      "sha256": "1bcf02da2dd8d5c8c052b6a1396c7fa2d350f1a15816a41b99eb367302a31f58"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r10_c04",
+      "arabic": "جر",
+      "source": "t2 p2.m4a.mp4",
+      "start": 223.452437,
+      "end": 225.613792,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r10_c04.wav",
+      "sha256": "08668ef6c4010f89e495b6510bd106b94c83b67c28e7a89259caee939a713feb"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_2/r10_c05",
+      "arabic": "خز",
+      "source": "t2 p2.m4a.mp4",
+      "start": 227.365542,
+      "end": 230.276979,
+      "asset": "assets/audio/takhti_2/takhti2_page_2/r10_c05.wav",
+      "sha256": "6a41177da17cece76d6bdfc242ab035ccdd8d9738819c62b56511fb5c2489cbf"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r01_c01",
+      "arabic": "ر",
+      "source": "t2 p3.m4a.mp4",
+      "start": 1.507333,
+      "end": 2.739958,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r01_c01.wav",
+      "sha256": "ec31aef45cb412026415b2796ac6e58b0239aca2fc788e8cee11f3cb347f7a38"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r01_c02",
+      "arabic": "ز",
+      "source": "t2 p3.m4a.mp4",
+      "start": 5.532271,
+      "end": 7.098312,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r01_c02.wav",
+      "sha256": "f0bdcd90247044dfa20f894bfc68962eb1a892469e6c98f3a097d6cf49190f10"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r01_c03",
+      "arabic": "یر",
+      "source": "t2 p3.m4a.mp4",
+      "start": 8.751104,
+      "end": 11.055417,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r01_c03.wav",
+      "sha256": "f27c74b1b71cd4bbdf3b17286874984e48ecd45926891607a74798a8852625b9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r01_c04",
+      "arabic": "تز",
+      "source": "t2 p3.m4a.mp4",
+      "start": 13.514417,
+      "end": 15.696354,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r01_c04.wav",
+      "sha256": "ab3e57bb97348432beb8339ca38e1cad67e219eb043bc47ea27fbeaeb27a397a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r01_c05",
+      "arabic": "س",
+      "source": "t2 p3.m4a.mp4",
+      "start": 18.08275,
+      "end": 19.918667,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r01_c05.wav",
+      "sha256": "655541c855102c5e4be96b2459b6117d41243cf1ba9690d1fec423a15b631f73"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r02_c01",
+      "arabic": "ش",
+      "source": "t2 p3.m4a.mp4",
+      "start": 26.222292,
+      "end": 27.759021,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r02_c01.wav",
+      "sha256": "9e7edacccb0c045ee07d676dd5de0e5b42071cd95827b7685eefca661cd90f71"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r02_c02",
+      "arabic": "سل",
+      "source": "t2 p3.m4a.mp4",
+      "start": 31.483396,
+      "end": 33.727292,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r02_c02.wav",
+      "sha256": "03d6aee316ccf58cd5478433d95d9353290f9d27f916c9fb5a19c03008353b7c"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r02_c03",
+      "arabic": "شل",
+      "source": "t2 p3.m4a.mp4",
+      "start": 36.717583,
+      "end": 39.227229,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r02_c03.wav",
+      "sha256": "511fc01196e09c1b9efede8836f80d183766b43bb1eed5098fe6e0f862738da0"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r02_c04",
+      "arabic": "ص",
+      "source": "t2 p3.m4a.mp4",
+      "start": 42.024562,
+      "end": 43.472312,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r02_c04.wav",
+      "sha256": "4c324eab88f542ae97ec80f53731d8e0e544cac0a97a5c498e7f305b2d0ab3c7"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r02_c05",
+      "arabic": "ض",
+      "source": "t2 p3.m4a.mp4",
+      "start": 46.300042,
+      "end": 47.656271,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r02_c05.wav",
+      "sha256": "e368d4739fe4255e57af9f997e51e61b4b99cd5aaebddfbc12a9913093cd6675"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r03_c01",
+      "arabic": "ط",
+      "source": "t2 p3.m4a.mp4",
+      "start": 49.223729,
+      "end": 50.48475,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r03_c01.wav",
+      "sha256": "1af942a1f394f057157d4d08ac02ecb094491c7b43bf434c3b016b7c994982df"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r03_c02",
+      "arabic": "ظ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 52.249229,
+      "end": 53.625458,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r03_c02.wav",
+      "sha256": "19bec1f5b11a7499ec9d42d2162bc917fb58ed765c4fe93afe0b13122816cf21"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r03_c03",
+      "arabic": "صب",
+      "source": "t2 p3.m4a.mp4",
+      "start": 56.275521,
+      "end": 58.654354,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r03_c03.wav",
+      "sha256": "6b154ee133aad8934c0fe265136b87e1495489a08a0c8d4b8330464fb9d7f636"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r03_c04",
+      "arabic": "طب",
+      "source": "t2 p3.m4a.mp4",
+      "start": 60.633,
+      "end": 63.184708,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r03_c04.wav",
+      "sha256": "4c8526ab8cc7fd08c8e152a688c72afeb57f44f581f7a46c080e994403f86c74"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r03_c05",
+      "arabic": "ضا",
+      "source": "t2 p3.m4a.mp4",
+      "start": 65.307104,
+      "end": 67.223792,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r03_c05.wav",
+      "sha256": "d2d45de76ba8d791dc3202b601f5af96747e704da19996cbbdef841735fca47a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r04_c01",
+      "arabic": "ظا",
+      "source": "t2 p3.m4a.mp4",
+      "start": 70.499917,
+      "end": 72.358917,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r04_c01.wav",
+      "sha256": "cc2c4e9f34af14f4835ff13397ebfbae7eef012f8384b80f66de79136e4d58e7"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r04_c02",
+      "arabic": "ع",
+      "source": "t2 p3.m4a.mp4",
+      "start": 74.795792,
+      "end": 76.172,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r04_c02.wav",
+      "sha256": "cbf141afef081339c0af4b761d6388241a24cb2791e80594bff397be2fc8279f"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r04_c03",
+      "arabic": "غ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 77.165875,
+      "end": 78.591104,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r04_c03.wav",
+      "sha256": "d1d101afd96018a805d106113dc4b2b2d46354632898251a41eb1fd4313919d5"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r04_c04",
+      "arabic": "ء",
+      "source": "t2 p3.m4a.mp4",
+      "start": 80.440792,
+      "end": 81.327333,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r04_c04.wav",
+      "sha256": "2b0162bef213b30f02ba89abfbca7532a412179cb9523124f71546354b0cb394"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r04_c05",
+      "arabic": "عز",
+      "source": "t2 p3.m4a.mp4",
+      "start": 83.237125,
+      "end": 85.860458,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r04_c05.wav",
+      "sha256": "4137728ff7f8ebb68f553eff9a5ddea3ecd0b751af2d46338ea23ff9487c0b43"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r05_c01",
+      "arabic": "غر",
+      "source": "t2 p3.m4a.mp4",
+      "start": 88.227479,
+      "end": 90.811833,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r05_c01.wav",
+      "sha256": "bada55913dd3a084e892cf2050bfa8799c75f956eb1dc98917f7e30148621f0e"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r05_c02",
+      "arabic": "صع",
+      "source": "t2 p3.m4a.mp4",
+      "start": 94.377312,
+      "end": 97.212771,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r05_c02.wav",
+      "sha256": "f360ad93c0b3cb29626278075a549360a40189b9cf2f0bed6c1d54ae955f8973"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r05_c03",
+      "arabic": "ضغ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 100.007396,
+      "end": 102.562625,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r05_c03.wav",
+      "sha256": "a04b70d313758b90633db9c5ea273256c725fec31bcb9fee574c59a84b23a3b9"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r05_c04",
+      "arabic": "بعد",
+      "source": "t2 p3.m4a.mp4",
+      "start": 105.229771,
+      "end": 108.490688,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r05_c04.wav",
+      "sha256": "dc647fc30db4c85722680409913973caebdb610e1aa6b8e8cecdd46950fbd0f4"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r05_c05",
+      "arabic": "تغذ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 112.145479,
+      "end": 115.449646,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r05_c05.wav",
+      "sha256": "e722e68534ad832d58e421119ec0d717bcb0751637c80ed1d6fdcfc6c6f4f995"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r06_c01",
+      "arabic": "أ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 118.188396,
+      "end": 119.558542,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r06_c01.wav",
+      "sha256": "b1d429426ad0420b6f6038613ba240f488f26be1ec2bc6f29534a6f47de4e468"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r06_c02",
+      "arabic": "ؤ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 120.405792,
+      "end": 122.314333,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r06_c02.wav",
+      "sha256": "158a9710cceb47de2fa4be1f92bbc4d54ec4037064d8b56cf73209fb8d42d1a3"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r06_c03",
+      "arabic": "ئ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 123.5015,
+      "end": 125.228125,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r06_c03.wav",
+      "sha256": "16112a66a2e12bbe25633834ebc830035f0207bec00c42a52f2ba597ae0e3bcc"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r06_c04",
+      "arabic": "ف",
+      "source": "t2 p3.m4a.mp4",
+      "start": 128.062479,
+      "end": 129.287208,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r06_c04.wav",
+      "sha256": "e70ebf132ebe19081aff5376aaa8c1f3c89e35e9c1d6ebc5ab3a4be7cf251ef5"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r06_c05",
+      "arabic": "ق",
+      "source": "t2 p3.m4a.mp4",
+      "start": 131.30175,
+      "end": 132.703875,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r06_c05.wav",
+      "sha256": "aea2e152bfc68019167ef5343f41bc8a767369b4764253e6b71a86158750f62a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r07_c01",
+      "arabic": "و",
+      "source": "t2 p3.m4a.mp4",
+      "start": 134.519125,
+      "end": 135.285979,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r07_c01.wav",
+      "sha256": "d72650c2ac7825bab98359a28b39b3782a1364556cf75358c9381283b16e9bbf"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r07_c02",
+      "arabic": "قو",
+      "source": "t2 p3.m4a.mp4",
+      "start": 136.862604,
+      "end": 138.837125,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r07_c02.wav",
+      "sha256": "13d3f14aad031f4fb505c4cf7bd4aeaa1745bedec8e7c222be2d5f1f0d4fd276"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r07_c03",
+      "arabic": "فو",
+      "source": "t2 p3.m4a.mp4",
+      "start": 140.463562,
+      "end": 142.811125,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r07_c03.wav",
+      "sha256": "3d4af721aca9ec95920c12a86ed5964e58e46b5bb2e8c5aa375ef50082a9601b"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r07_c04",
+      "arabic": "فقل",
+      "source": "t2 p3.m4a.mp4",
+      "start": 145.247521,
+      "end": 148.511833,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r07_c04.wav",
+      "sha256": "756c0edb124500a9f8db4423b30c90f74788e544423a49eec7b6826571e8be33"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r07_c05",
+      "arabic": "قفل",
+      "source": "t2 p3.m4a.mp4",
+      "start": 150.954062,
+      "end": 154.660063,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r07_c05.wav",
+      "sha256": "a1e9b9afa98941ed985c6c5d230248aa9bbcfdf668b33d7f14f33be470de7dbb"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r08_c01",
+      "arabic": "یف",
+      "source": "t2 p3.m4a.mp4",
+      "start": 156.836333,
+      "end": 159.178188,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r08_c01.wav",
+      "sha256": "9ada0da65de4af89e1826f936b6f7d2503be5a0c92751a044b0a52005c0da4f1"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r08_c02",
+      "arabic": "م",
+      "source": "t2 p3.m4a.mp4",
+      "start": 161.268687,
+      "end": 162.540167,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r08_c02.wav",
+      "sha256": "eb6da07ac429ca286389a010d31ec47887e1e348ef5ab190d3acadb353ec9fe7"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r08_c03",
+      "arabic": "مـ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 163.944792,
+      "end": 165.439021,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r08_c03.wav",
+      "sha256": "31bbd73e8f2bd0c45f5f61e99b5f63fe5eea89663959f24be912f1782e584bf8"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r08_c04",
+      "arabic": "حم",
+      "source": "t2 p3.m4a.mp4",
+      "start": 166.300833,
+      "end": 168.84675,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r08_c04.wav",
+      "sha256": "d2d5c3fb0d6c6807d36fa7158f7fef2add12ff159fbe465e77a8034e0b7ecc9a"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r08_c05",
+      "arabic": "لم",
+      "source": "t2 p3.m4a.mp4",
+      "start": 170.437688,
+      "end": 172.883688,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r08_c05.wav",
+      "sha256": "84cd06f4aa428e4e646932fdfad568609ee3a1bcb8f30e57dbaa5f1e7d0ee291"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r09_c01",
+      "arabic": "تمـ",
+      "source": "t2 p3.m4a.mp4",
+      "start": 175.351,
+      "end": 177.984146,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r09_c01.wav",
+      "sha256": "29f65bd48bbd847ff234ef70573f15c25994a7733786b2f8ce8a5cc71df577a4"
+    },
+    {
+      "takhti": 2,
+      "item_id": "takhti_2/takhti2_page_3/r09_c03",
+      "arabic": "تمت",
+      "source": "t2 p3.m4a.mp4",
+      "start": 179.822687,
+      "end": 183.418208,
+      "asset": "assets/audio/takhti_2/takhti2_page_3/r09_c03.wav",
+      "sha256": "1ad226ce3a79cb709a11d6f632b6c813d783d062379bffe94b58ea7a432140a7"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r01_c01",
+      "arabic": "الٓمّٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 3.205708,
+      "end": 11.004,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r01_c01.wav",
+      "sha256": "d3fb21b82e11984c6ddb5e25bbef11ee93956c56835c8ac31b7fee6965c55dba"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r01_c02",
+      "arabic": "الٓمّٓصٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 16.232708,
+      "end": 27.880938,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r01_c02.wav",
+      "sha256": "38f3fcf9c09d91a85113bda91de4354fa096badd6a8b045c0e5d77090628d010"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r01_c03",
+      "arabic": "الٓرٰ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 32.321729,
+      "end": 38.867563,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r01_c03.wav",
+      "sha256": "0d774bdac170b685eaba59b1385b85d812bb33c4d14b5078fd872c727562111b"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r01_c04",
+      "arabic": "الٓمّٓرٰ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 43.5735,
+      "end": 53.330792,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r01_c04.wav",
+      "sha256": "992e210907db0575baa75f9f34bb581ccf90b50f861056e0b359bd6cfec8d81c"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r02_c01",
+      "arabic": "كٓهٰيٰعٓصٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 58.026667,
+      "end": 69.523917,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r02_c01.wav",
+      "sha256": "6c442c65e41d6b76ae16bdad40a9b7112b2fc4505c243a09dd77fe5cf6244ae7"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r02_c02",
+      "arabic": "طٰهٰ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 73.802271,
+      "end": 76.716646,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r02_c02.wav",
+      "sha256": "7020f859a21905aae526ccc34be3492dbdb52e733048c1c38f27ac5c958bca96"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r02_c03",
+      "arabic": "طٰسٓمّٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 77.051979,
+      "end": 86.750771,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r02_c03.wav",
+      "sha256": "c0cdf0db75e6f1442234b448e6fdbbaf6fd92e11d7809ffba613992854597f14"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r03_c01",
+      "arabic": "طٰسٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 89.861083,
+      "end": 94.129875,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r03_c01.wav",
+      "sha256": "abb32ba7367a9658b85a7092aeb8aade539c95d3e18b99fd3e6f2d2fc59cd3c9"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r03_c02",
+      "arabic": "يٰسٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 96.736271,
+      "end": 101.736458,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r03_c02.wav",
+      "sha256": "e12ff6d3f803c27094e28dad426af14033ba0518c0002f6fa87f57cf75d83924"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r03_c03",
+      "arabic": "صٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 103.467979,
+      "end": 106.580542,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r03_c03.wav",
+      "sha256": "7216a3674feb21a708663665d086dcd06393c8a1547a551ddd210af15bf313b7"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r03_c04",
+      "arabic": "حٰمٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 107.450396,
+      "end": 112.005354,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r03_c04.wav",
+      "sha256": "88909e82cfea83f1a2b56bb3d4976112a0068bc79643dec06b9905e561bff048"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r04_c01",
+      "arabic": "حٰمٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 114.089833,
+      "end": 118.0,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r04_c01.wav",
+      "sha256": "9602b7af1ec8f1085c50deb88dd011b9980acf06e0bffeb27dbf06ca1dd11fff"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r04_c02",
+      "arabic": "عٓسٓقٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 118.0,
+      "end": 126.937312,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r04_c02.wav",
+      "sha256": "009a7202789fc867fdc34f6ec82d38ad7f83cf1183be1dbebbc142572cf32ff1"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r04_c03",
+      "arabic": "قٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 129.771875,
+      "end": 132.230062,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r04_c03.wav",
+      "sha256": "c6fc3fe0eed5dfe8f4ecbe990f93606c03749ec9d39048341163e7f3a373fa7d"
+    },
+    {
+      "takhti": 3,
+      "item_id": "takhti_3/takhti3_page_1/r04_c04",
+      "arabic": "نٓ",
+      "source": "takhti 3.m4a.mp4",
+      "start": 134.024354,
+      "end": 136.756396,
+      "asset": "assets/audio/takhti_3/takhti3_page_1/r04_c04.wav",
+      "sha256": "a10d9c9d7fef3bbf7eceda6318c0aa6ec82b2935570c6401e716ed86993ba48a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c01",
+      "arabic": "اَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 4.856875,
+      "end": 6.54125,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c01.wav",
+      "sha256": "7383ab61a2350c7d54a78630135eea98dc90283fdb840ecfe758a6440b184109"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c02",
+      "arabic": "اِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 9.221583,
+      "end": 11.014979,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c02.wav",
+      "sha256": "8a6ecd9ef1112eec5521ff1288759afce3b9ad51b823b9bb2d7a0f36c230636d"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c03",
+      "arabic": "اُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 14.074667,
+      "end": 16.157937,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c03.wav",
+      "sha256": "197986c3d58b01a9f4b47395804daa08be4500afcc7ab43ef88e6599fe2f51c3"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c04",
+      "arabic": "هَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 19.115417,
+      "end": 21.032208,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c04.wav",
+      "sha256": "c5c5711ab17bb180c0a24d75747571c2d3bea8d2d6a54214be1f92d3177a6d68"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c05",
+      "arabic": "هِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 24.05075,
+      "end": 26.121,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c05.wav",
+      "sha256": "b7df37b81360707e108f8897a531056e2cd7dccc660aa3bc4082f4a2b8035455"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r01_c06",
+      "arabic": "هُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 29.832396,
+      "end": 31.903417,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r01_c06.wav",
+      "sha256": "8356fd767428d64a8f0ce5017fe33bb3aebc664da364f444033ec88de62720ab"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c01",
+      "arabic": "عَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 35.130042,
+      "end": 36.960417,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c01.wav",
+      "sha256": "7dd417b01d9034103b34915d2d2a8f8cdd6c92caabb23f7d3f64c92c9478185d"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c02",
+      "arabic": "عِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 39.799625,
+      "end": 41.85675,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c02.wav",
+      "sha256": "4583fc1ef6ab7e4a2d4a4d66808285f68992ace97d8629b5a31616876a8542d6"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c03",
+      "arabic": "عُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 45.096021,
+      "end": 47.094354,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c03.wav",
+      "sha256": "491efc1e7d1cb8663f3dd421b67b84656c35e8f39f92976f98b48349a6e89878"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c04",
+      "arabic": "حَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 51.890167,
+      "end": 54.179917,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c04.wav",
+      "sha256": "b125bdab7f875d11f46ca4dbe9b7c48cf4aea4f4002d22b21d7efa56be246775"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c05",
+      "arabic": "حِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 57.558687,
+      "end": 60.108125,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c05.wav",
+      "sha256": "f7e6576847ed82fa39fc6718e7f636e54dd9a478d42aaff68fda91fe9bdc0215"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r02_c06",
+      "arabic": "حُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 64.34975,
+      "end": 66.849146,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r02_c06.wav",
+      "sha256": "16cee74e3c2528f7b42f3ad96c7ce416e835fdc24fb01ac0cc56e1c7acb9a8c5"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c01",
+      "arabic": "غَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 72.605104,
+      "end": 74.423417,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c01.wav",
+      "sha256": "ee4058b26e2a188f42ba013c02359acd55842d43acd97d0bde2f916479f38fbf"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c02",
+      "arabic": "غِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 78.698187,
+      "end": 80.508792,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c02.wav",
+      "sha256": "ebdb19ded542596e9929ff628cd036297485519a4a6c5cf3edf9fcbeb7a2da3f"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c03",
+      "arabic": "غُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 84.286896,
+      "end": 86.253917,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c03.wav",
+      "sha256": "f886f55c003f0ed9f0b5e6b20ae4c6ac09aa5b1e7a262dbc502ba4af27ecf0a2"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c04",
+      "arabic": "خَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 90.042854,
+      "end": 92.195937,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c04.wav",
+      "sha256": "14b52a5de8ea407f5a807568eb9ee5d35628a59f9265a1ced23f7d36a24a0825"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c05",
+      "arabic": "خِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 96.018125,
+      "end": 98.357812,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c05.wav",
+      "sha256": "7233fa7f7b98651473d49d4af84f5d6bd6a3435aa362acbf97b2de418a6c8a97"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r03_c06",
+      "arabic": "خُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 101.997062,
+      "end": 104.338708,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r03_c06.wav",
+      "sha256": "22381b86961d539143a6fe9cef3310cd3d4199abf32de80fb65ea8a6153c5c9a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c01",
+      "arabic": "قَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 108.552854,
+      "end": 110.6125,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c01.wav",
+      "sha256": "d283241275d5bd2e8e48a5fd18c3acf8b8b82a8c1684ae1ae7f5a5130c1c8c6b"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c02",
+      "arabic": "قِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 113.816833,
+      "end": 115.853792,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c02.wav",
+      "sha256": "12d02be1f3e79ff79351e0d4245b8ab5589e93d4445df64953a30911d534c28c"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c03",
+      "arabic": "قُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 119.510312,
+      "end": 121.621562,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c03.wav",
+      "sha256": "894ab52f957f9a36a101b10c4c855476314f115e20178fd0686d744a5a5c9f7d"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c04",
+      "arabic": "كَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 125.936396,
+      "end": 127.590521,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c04.wav",
+      "sha256": "b1365f04b66943134291728e1b1aedb7813d669ab9aeb5d9fddb1ec995ac2e45"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c05",
+      "arabic": "كِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 131.161375,
+      "end": 133.025333,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c05.wav",
+      "sha256": "219528db97f0e7b446147806fa73b729c75daf8458f0e7d545826fc0fe2c6a0d"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r04_c06",
+      "arabic": "كُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 136.658042,
+      "end": 138.627042,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r04_c06.wav",
+      "sha256": "1d5345777271cf0f8b7f42e8d4a85af8e83748a9f4c01d46714f782226fd5937"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c01",
+      "arabic": "جَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 142.942729,
+      "end": 144.616625,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c01.wav",
+      "sha256": "dc3e3ea6760529b096ae5e1a5d923c9a21a174be211c532505e4a5b9ca91ab05"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c02",
+      "arabic": "جِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 147.618583,
+      "end": 149.523437,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c02.wav",
+      "sha256": "7db59e4004a2d6789d55e1e59c924613253ac76374543cc54a236a9fe91c6215"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c03",
+      "arabic": "جُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 153.037062,
+      "end": 155.0815,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c03.wav",
+      "sha256": "196b08ec8aeed7712762faa34b7d4a474fe77d9ecfafc25c32a551e1d45bcdcf"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c04",
+      "arabic": "شَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 159.244771,
+      "end": 161.231854,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c04.wav",
+      "sha256": "f15251d0bc17fc61eec7dd0598386c10998350c1ca8f02b66badd071a3028906"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c05",
+      "arabic": "شِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 164.549021,
+      "end": 166.779354,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c05.wav",
+      "sha256": "41684dcf393574f2b67a6aaa98a5b01bed6fe37de70a2f904d329db2aa23c8de"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r05_c06",
+      "arabic": "شُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 169.935188,
+      "end": 172.309292,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r05_c06.wav",
+      "sha256": "8711e0213841d94c741d3270e2735b402e0cd77b5fbfbfc6aae2ed294d4ee83e"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c01",
+      "arabic": "ىَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 174.854833,
+      "end": 176.573917,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c01.wav",
+      "sha256": "63570716f4de000d570b9d23b5c52078a74e0cb7321649e0c56e0cf4aad71cb9"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c02",
+      "arabic": "ىِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 180.243771,
+      "end": 182.083583,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c02.wav",
+      "sha256": "47dc29246a374a2a17a837716b75132d5204b47cbe2b2d4afd5c3cedeb72f535"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c03",
+      "arabic": "ىُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 184.711437,
+      "end": 186.691,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c03.wav",
+      "sha256": "286e65e734719b5b04aaea6a355a1fbae9327e563d230560e086b21f2b5459fb"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c04",
+      "arabic": "ضَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 189.640354,
+      "end": 191.408354,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c04.wav",
+      "sha256": "1067ce7d3e92d224b2335dfda6daf0a46eea633ad6b24e9a1afc6610b054d809"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c05",
+      "arabic": "ضِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 193.136875,
+      "end": 195.375562,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c05.wav",
+      "sha256": "a793225b405efd352bbea850179feec7ef6515c42176f4ec59f588f8e88888b9"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r06_c06",
+      "arabic": "ضُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 198.39325,
+      "end": 200.468208,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r06_c06.wav",
+      "sha256": "736426cb40deaae4c380e943f37fcc694d50a7bd86e0d9e7d2f9d00c7862baaa"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c01",
+      "arabic": "لَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 204.420833,
+      "end": 206.290146,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c01.wav",
+      "sha256": "baa7c589c4bdd595c10aa7b7524e6014368995dc86340cb3bfa662f87f926925"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c02",
+      "arabic": "لِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 210.081167,
+      "end": 211.965167,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c02.wav",
+      "sha256": "26265c64411255b67c63e473307f5268c503797dfa6e590d8a13bdb37a842fd7"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c03",
+      "arabic": "لُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 215.482396,
+      "end": 217.525708,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c03.wav",
+      "sha256": "9f583a37b1ac2cd8b90f549362f7e2cadafded8cf9877fcd57c8a132ee0b5437"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c04",
+      "arabic": "نَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 221.964875,
+      "end": 223.9,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c04.wav",
+      "sha256": "27ef2ac22a775b0729d42840e66a8a0afde791db40d472652a647acd631159e8"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c05",
+      "arabic": "نِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 228.612708,
+      "end": 230.71125,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c05.wav",
+      "sha256": "a32468d7b76ad101d2387b0f2640629155fb165da37859507f2b8b31c00fb8b8"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_1/r07_c06",
+      "arabic": "نُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 234.458792,
+      "end": 236.526062,
+      "asset": "assets/audio/takhti_4/takhti4_page_1/r07_c06.wav",
+      "sha256": "4d9acd5b5aac0da1a2bb464c945d0145604792245ccadfd6b09ddb17bb1903b4"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_raa_fatha",
+      "arabic": "رَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 239.329354,
+      "end": 241.243167,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_raa_fatha.wav",
+      "sha256": "57d695bc9293cf4456948ca8bd1109431ecf727a14de794531243b1ffb1de60c"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_raa_kasra",
+      "arabic": "رِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 244.453104,
+      "end": 246.554125,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_raa_kasra.wav",
+      "sha256": "640b972050e9068fa5976a560168d66c8612592da036e0bfbc99dfd5281a8511"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_raa_damma",
+      "arabic": "رُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 250.310021,
+      "end": 252.477146,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_raa_damma.wav",
+      "sha256": "647a1b009d14aeafec6e92316e50e2315f21843087ba55bf5d3ce23c71defd8b"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_emphatic_fatha",
+      "arabic": "طَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 255.979458,
+      "end": 257.989062,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_emphatic_fatha.wav",
+      "sha256": "3321bf55d87cb6daa77c175e53e6f6e8d0cda2098d418b01abdaf90736ec235a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_emphatic_kasra",
+      "arabic": "طِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 260.492104,
+      "end": 262.542917,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_emphatic_kasra.wav",
+      "sha256": "1a301a9ea0ed4eb9145585e933b9e89387336660c8eb30888afb08449dc18137"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_emphatic_damma",
+      "arabic": "طُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 265.674333,
+      "end": 267.702854,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_emphatic_damma.wav",
+      "sha256": "4a14437340ba9097ca463455334f3ba0273deb3fc15a3c54faa0991d619373a3"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_daal_fatha",
+      "arabic": "دَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 270.951729,
+      "end": 272.838458,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_daal_fatha.wav",
+      "sha256": "2f8362c63024b14e36aab03bb18f10bb707d20743ff76ad37fd953da83608297"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_daal_kasra",
+      "arabic": "دِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 274.683125,
+      "end": 276.702229,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_daal_kasra.wav",
+      "sha256": "6de6baef74a85c27721db11ddb88009b9f432634d16e7c44c42ddb96359423e5"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_daal_damma",
+      "arabic": "دُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 278.69875,
+      "end": 280.743583,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_daal_damma.wav",
+      "sha256": "e823d0c62b8090fb001e8962df5dd217cf9f7822853b8ea0b32ce708f087124e"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_fatha",
+      "arabic": "تَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 285.305292,
+      "end": 287.066354,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_fatha.wav",
+      "sha256": "4374a8e201b0c4f47dd6c3b1390a7086822ee3414e21dab98d17d77a9f375d9f"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_kasra",
+      "arabic": "تِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 289.206417,
+      "end": 291.149167,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_kasra.wav",
+      "sha256": "f62334e3061c19353fe109d543db2a4417e103d37df1f8062446ef517c1f4eae"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_taa_damma",
+      "arabic": "تُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 292.948812,
+      "end": 295.035979,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_taa_damma.wav",
+      "sha256": "4c693a50564fde98c08cdd04eb1ff540072e1b28f60932c54967f6be6ccba86e"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_saad_fatha",
+      "arabic": "صَ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 297.995687,
+      "end": 300.249521,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_saad_fatha.wav",
+      "sha256": "9e3bf6299434dc8d7763a0f0c50209c197c61017d59dc375c1b5e39baabebcc0"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_saad_kasra",
+      "arabic": "صِ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 303.219021,
+      "end": 305.173437,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_saad_kasra.wav",
+      "sha256": "d9dd9380d7c30037192855b9f1204783ca02a129f8828d1305e0d6b29dfe8acc"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_saad_damma",
+      "arabic": "صُ",
+      "source": "T4 P1.m4a.mp4",
+      "start": 306.963979,
+      "end": 308.951896,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_saad_damma.wav",
+      "sha256": "a7b5558a2af6833d9f71cd775dcaae9888fbb13c8e0f6cecadc573a6f67f1f1e"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_seen_fatha",
+      "arabic": "سَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 4.114333,
+      "end": 6.341062,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_seen_fatha.wav",
+      "sha256": "e056e401e37b10cbed33a8d89634c7aa43bb14a7b5c421c20b901cb3bb442b7a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_seen_kasra",
+      "arabic": "سِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 10.340167,
+      "end": 12.654875,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_seen_kasra.wav",
+      "sha256": "34827bec34e2a80a810a3e822ed7509578d8482f5931e4a921b8e06bcd6f7d12"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_seen_damma",
+      "arabic": "سُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 15.398167,
+      "end": 17.897958,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_seen_damma.wav",
+      "sha256": "10d5e34dafde155eabaa0c4cd9bd25654f7faa7f9bc93f8754e2d74e0ee065d9"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_fatha",
+      "arabic": "زَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 20.794979,
+      "end": 22.854667,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_fatha.wav",
+      "sha256": "35283fd0f0e268ec5c5587852e1c763b3059d6ef76d63ca2c261b21c040b9b81"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_kasra",
+      "arabic": "زِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 25.352854,
+      "end": 27.481875,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_kasra.wav",
+      "sha256": "02df7a5ab300840ac161375886f479169f25f2d62534aea29d0f4a6bca7353cd"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_damma",
+      "arabic": "زُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 30.241562,
+      "end": 32.579958,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_damma.wav",
+      "sha256": "3264f99ec8d7e2bcfd538b69bf1ceeeb8d12bea2efaa273c7490a0d51289f1ed"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_emphatic_fatha",
+      "arabic": "ظَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 35.288375,
+      "end": 37.184708,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_emphatic_fatha.wav",
+      "sha256": "fde7f02ad3af3afb0013f1dc980a95d5e9cff319431d5785ca201306b11fa630"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_emphatic_kasra",
+      "arabic": "ظِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 39.781646,
+      "end": 41.913125,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_emphatic_kasra.wav",
+      "sha256": "ecac38c3f7ce10081984bdfdcbaaca38fb72be2d7cd32c4b593599f0beae7c47"
+    },
+    {
+      "takhti": 4,
+      "item_id": "t4_p2_zaa_emphatic_damma",
+      "arabic": "ظُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 44.298187,
+      "end": 46.415687,
+      "asset": "assets/audio/takhti_4/takhti4_page_2/t4_p2_zaa_emphatic_damma.wav",
+      "sha256": "277f7d5e97fa52e6a2ce11cc617f93cecc2a186a59212b49a0c98ded7acec535"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c01",
+      "arabic": "ذَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 48.572958,
+      "end": 50.705313,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c01.wav",
+      "sha256": "c97eff1d6bda1feca06b664e09d861af33ff7e78a903c6167f0b474e44a21cb7"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c02",
+      "arabic": "ذِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 53.034875,
+      "end": 55.2885,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c02.wav",
+      "sha256": "e3365d40ff6d444cf1bfcbaa41af534657db4a4254c237a0f20f480fd3e534b7"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c03",
+      "arabic": "ذُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 57.593958,
+      "end": 59.837167,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c03.wav",
+      "sha256": "09283a0730a64fe19b8eb41e4a4e23ef816bda543ce485963234f8a0da04a1ce"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c04",
+      "arabic": "ثَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 62.886542,
+      "end": 64.952104,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c04.wav",
+      "sha256": "88db9c3d7683d9e181ef337f737bd5183a8dbc1020bbe045ce39757b59cd8a88"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c05",
+      "arabic": "ثِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 67.603396,
+      "end": 69.982625,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c05.wav",
+      "sha256": "35663a8de60ff7f3efd6eb3a200212607f1bdfeba43e76904608a87f2105ce7a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r01_c06",
+      "arabic": "ثُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 72.845188,
+      "end": 75.119958,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r01_c06.wav",
+      "sha256": "af2142fd83e859bef82a86def84e1a55018e461ab02cd3b0b3de677eb8cd2954"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c01",
+      "arabic": "فَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 78.892271,
+      "end": 80.918021,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c01.wav",
+      "sha256": "1546a05dc0fe9e98dd7b0b1cd4666d73fdfd7b7ccf727a9e70e63c06739fa3d0"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c02",
+      "arabic": "فِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 82.900354,
+      "end": 84.936083,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c02.wav",
+      "sha256": "37c627954eba70d82e74d2bf53114603789619f3537a2f067f117228023eb4b5"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c03",
+      "arabic": "فُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 86.890417,
+      "end": 89.059667,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c03.wav",
+      "sha256": "b10b529b7b8825d629a2f0e7af464adaf0971c91532c1f521cc6f6f702424f2a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c04",
+      "arabic": "وَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 92.071479,
+      "end": 93.997042,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c04.wav",
+      "sha256": "ddcf623f1125bfec276680ad7c772eaf3dfe5a0e22cdf329cf95f8496e58102b"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c05",
+      "arabic": "وِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 96.739458,
+      "end": 98.761417,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c05.wav",
+      "sha256": "980c14a1f2b150e800ced6847fc41b7cc4c1d2122e71a468fefd1e79a59b9a86"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r02_c06",
+      "arabic": "وُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 101.176229,
+      "end": 103.315312,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r02_c06.wav",
+      "sha256": "f75b88c0cc29bfcdf04df5a5c3dc3b9a4f44b725795224cc195d03409c616bfa"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c01",
+      "arabic": "بَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 106.864833,
+      "end": 108.734125,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c01.wav",
+      "sha256": "d01864d71f783e782029909a36fca384cf99208db307bb2c46c6d8190c459191"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c02",
+      "arabic": "بِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 111.505729,
+      "end": 113.458833,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c02.wav",
+      "sha256": "392a0a310b7f042aaea017ea5558e562d348ebc2e6196e888a1536122b03fd39"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c03",
+      "arabic": "بُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 116.369146,
+      "end": 118.484479,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c03.wav",
+      "sha256": "ca113b58832e71201ee537133c4f46fe6ec608fe48046731b12d2cc2b6a11646"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c04",
+      "arabic": "مَ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 122.347063,
+      "end": 124.148021,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c04.wav",
+      "sha256": "c34ad191e057fda5c6cecdd01fdd6dd9974baeeed83bb8e08320b884d1999a2a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c05",
+      "arabic": "مِ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 126.098229,
+      "end": 127.970979,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c05.wav",
+      "sha256": "eca07675963dc759890c55df2c7eda0b1ca3acc1cf613cf40fd358b9c4f0355a"
+    },
+    {
+      "takhti": 4,
+      "item_id": "takhti_4/takhti4_page_3/r03_c06",
+      "arabic": "مُ",
+      "source": "T4 P2.m4a.mp4",
+      "start": 129.975292,
+      "end": 131.955708,
+      "asset": "assets/audio/takhti_4/takhti4_page_3/r03_c06.wav",
+      "sha256": "32a67a0d5ec5a0583a63ba3008d6df49612a766000a3f602a0bb26e30759b4c7"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_01",
+      "arabic": "مًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 1.852,
+      "end": 4.377062,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_01.wav",
+      "sha256": "fb8deb29b5ea0a9a9de3fb99f35936c13e7be9d023177d4d0540b4def9701289"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_02",
+      "arabic": "مٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 7.462125,
+      "end": 10.308833,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_02.wav",
+      "sha256": "b614204309c213aac34f60d6c06e3e08da310cba45b7a49809f9400502e7d808"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_03",
+      "arabic": "مٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 13.828104,
+      "end": 16.692667,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_03.wav",
+      "sha256": "6afc95cc5d3b41b4b7a64c11fadd287272e5645bda3411d91f7cd7ccd4c01249"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_04",
+      "arabic": "بًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 20.500708,
+      "end": 23.284583,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_04.wav",
+      "sha256": "4ec8c1b2fd5c2ca03253b301fe7cd903018bc8216ea3ba27abde0e22bd60b511"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_05",
+      "arabic": "بٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 27.731104,
+      "end": 30.513042,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_05.wav",
+      "sha256": "0137db09b76ef744e470023122b33e03e2306afa204b14fcbcd8bb2cbe01c91e"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_06",
+      "arabic": "بٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 33.403625,
+      "end": 36.324229,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_06.wav",
+      "sha256": "e7a0943b49d4df3b2de1653c20633dcd788028d1ecc70e61f1429af699fdc888"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_07",
+      "arabic": "وًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 39.996167,
+      "end": 42.731562,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_07.wav",
+      "sha256": "0f4ed22e32dc91b28d085b9b4fa0e4a55ed6e7a4027df1d23d7925c0d531c4b7"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_08",
+      "arabic": "وٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 45.657729,
+      "end": 48.478167,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_08.wav",
+      "sha256": "9956a75bd1d5d48e0a43c6d46ae5fc79f72ad3d3771d0a391bb3517c4f07da59"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_09",
+      "arabic": "وٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 52.812042,
+      "end": 55.444625,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_09.wav",
+      "sha256": "cdb9b8a66699cbb80374bfc02b01b4a0fe27ca2dff08d211b14b4f24fd959970"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_10",
+      "arabic": "فًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 60.034146,
+      "end": 62.85875,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_10.wav",
+      "sha256": "87f0718ce2414ac09d4b8ca63cdd5caf5a1db4a93f02040675d30eeb63017958"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_11",
+      "arabic": "فٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 65.901854,
+      "end": 68.992042,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_11.wav",
+      "sha256": "ed4445238ac70f861f48130cd0313e104eee9be5f46e9c70d7626cbdf836c256"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_12",
+      "arabic": "فٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 72.577729,
+      "end": 75.573292,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_12.wav",
+      "sha256": "f002ec3d9328c11788f5118ce13fd1cba7de80ea6a19f8ee486f8c5768134fb1"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_13",
+      "arabic": "ثًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 79.648729,
+      "end": 82.843083,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_13.wav",
+      "sha256": "b4dcb22f83204ef85e119071d33546e26b4945cd423f86b626c558e36306f9e0"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_14",
+      "arabic": "ثٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 85.818646,
+      "end": 89.221604,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_14.wav",
+      "sha256": "7550c41bed222ccdcfcb7f33b8527189a2b3c837e4aac5f8def15460c344de1d"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_15",
+      "arabic": "ثٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 92.539854,
+      "end": 95.735583,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_15.wav",
+      "sha256": "7c17d3a4481c6631bb9c2c912df47e65d5f76a555558486a0e33e52e093a4bcf"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_16",
+      "arabic": "ذًی",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 99.424646,
+      "end": 102.279375,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_16.wav",
+      "sha256": "e8fb5682d819dac130a05f957c1618f97bb77ecd84602dba4273bae5683dc600"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_17",
+      "arabic": "ذٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 105.346958,
+      "end": 108.429521,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_17.wav",
+      "sha256": "4f553ef01e88414b3d56d48a616c3e131eac8bb5082f84a0fb14f255f5a6a0bf"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_18",
+      "arabic": "ذٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 110.938729,
+      "end": 114.159333,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_18.wav",
+      "sha256": "52886a27ebc0b4e561bb0eb4685a51f5180d78dacf5871c4d700a1c806faab9b"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_19",
+      "arabic": "ظًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 117.297667,
+      "end": 120.342792,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_19.wav",
+      "sha256": "b353086d39f18075c2b21c03886015902aa3d1afde07ebe0a146294afb432c9a"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_20",
+      "arabic": "ظٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 123.362479,
+      "end": 126.532125,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_20.wav",
+      "sha256": "415ecd8f272730dc059001009bb63e133046b07117b9ad9b078ec6f66faa388a"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_21",
+      "arabic": "ظٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 129.902958,
+      "end": 133.209396,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_21.wav",
+      "sha256": "7fdfa6f492fa3e466702804b41297f27eba9ea2c908af1861fb95f608f6baa5f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_22",
+      "arabic": "زًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 137.396625,
+      "end": 140.872479,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_22.wav",
+      "sha256": "794cc82b844a32d09fbb172a299e0d83bb87703d57df3e1071db6111a8149e70"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_23",
+      "arabic": "زٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 144.935313,
+      "end": 148.158604,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_23.wav",
+      "sha256": "eee581cb27007c127fe122e1a06ad7144ef90b847f1c9bc75eb96c4b9b330c6f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_24",
+      "arabic": "زٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 151.413042,
+      "end": 154.881083,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_24.wav",
+      "sha256": "124fc86810a347e750d26b3e2699b135a8a3be3d1442f584f94fe71fdda55c78"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_25",
+      "arabic": "سًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 159.409187,
+      "end": 162.778792,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_25.wav",
+      "sha256": "57bc5717d72ac30951a0ba663fdbb8bd615758ddb27b19d3765756bf8d4bad8f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_26",
+      "arabic": "سٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 166.140646,
+      "end": 169.726271,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_26.wav",
+      "sha256": "f467ca7057e6dbea2b43bf60bdd8be4c22424dc100392f12e51180a8610178bc"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_27",
+      "arabic": "سٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 173.503813,
+      "end": 176.870708,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_27.wav",
+      "sha256": "3fc0d6bd65e11c4271f86ce1a66634dc82e42e056c80ea4a8564299e0d645d6b"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_28",
+      "arabic": "صًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 180.289396,
+      "end": 183.672396,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_28.wav",
+      "sha256": "c455c96fa54efb2010cb95ba109233f347fdedde644993f5e7f8f9e44a901c57"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_29",
+      "arabic": "صٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 187.271271,
+      "end": 190.585208,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_29.wav",
+      "sha256": "952238e72166427a162c9a77d1bf83a03ac80539cb66d0a6f21a1a839ef8a980"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_30",
+      "arabic": "صٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 193.957375,
+      "end": 197.395667,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_30.wav",
+      "sha256": "631a4856b50f37fc5c4f6d85f13e60f0e2ce8544a49ec4cc1bb829765e199402"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_31",
+      "arabic": "ةً",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 201.435708,
+      "end": 204.402667,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_31.wav",
+      "sha256": "8baad88d9356439debd3f35c07e6077dc5ac0b425559b335e1c42398a2a010af"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_32",
+      "arabic": "تٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 207.067687,
+      "end": 209.948937,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_32.wav",
+      "sha256": "e5d01bd6cc04364015f9b1bf9835d0b3ea334c7c9ebf4b16ad1ebfe3515708fd"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_33",
+      "arabic": "تٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 213.42575,
+      "end": 216.438917,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_33.wav",
+      "sha256": "dafb1eb78b6790bdf89873225745fd02b1938e70188693e396cb7665016104a9"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_34",
+      "arabic": "دًی",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 221.048083,
+      "end": 223.934,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_34.wav",
+      "sha256": "acd12ac720e94c0e742e9d9e5c442799861f6abe06586a96337352ee6006d01d"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_35",
+      "arabic": "دٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 226.871167,
+      "end": 229.896021,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_35.wav",
+      "sha256": "4e36c07718de82f0e710c7ff26d8a4b24b1a765a77cc52b83319c91c8e82e0b3"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_36",
+      "arabic": "دٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 232.836604,
+      "end": 235.758333,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_36.wav",
+      "sha256": "cfd55a9488b4e41f68bec7f3dc4570411d4a54b55880260c407801ade2b8ec7f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_37",
+      "arabic": "طًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 238.871646,
+      "end": 241.575521,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_37.wav",
+      "sha256": "6e10f3d0feb102453b043d845200d2862c546db195870837efdcecdf6b55dff0"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_38",
+      "arabic": "طٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 243.974792,
+      "end": 247.226,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_38.wav",
+      "sha256": "aa50088abfd9b2c6b353f43631b3d93dfdd73a8a92ae46d3cd2305d59335e419"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_39",
+      "arabic": "طٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 250.655604,
+      "end": 253.762375,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_39.wav",
+      "sha256": "86cbf0eced2953579cbe4553b26f2c67ae2eda6a2d92a492b941cb6e2fb3c022"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_40",
+      "arabic": "رًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 257.201042,
+      "end": 260.040958,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_40.wav",
+      "sha256": "086b969f7fa808f0ab5cff951481489a9abea110044425bfc747625ab442e227"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_41",
+      "arabic": "رٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 262.640708,
+      "end": 265.340979,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_41.wav",
+      "sha256": "60db3298a860851dc8fc0c44b1f51d55a67811d48a7a08d88e188085b7d0bf5c"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_42",
+      "arabic": "رٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 268.362042,
+      "end": 271.491667,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_42.wav",
+      "sha256": "0eecf3f705e8c1f1997c0060d6063529b68f983f1cc3864aff0746e997fb3d6f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_43",
+      "arabic": "نًا",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 275.101458,
+      "end": 277.958271,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_43.wav",
+      "sha256": "d4c4ec27b46982ea9af5a657b97f573f14746c14dd440aad1e6bb1a19b588198"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_44",
+      "arabic": "نٍ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 280.269417,
+      "end": 283.316479,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_44.wav",
+      "sha256": "557796a240e4e044d8d5da7d098fc30bb8e98029be436e19fd5b90dc430b2769"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_45",
+      "arabic": "نٌ",
+      "source": "T 5 P1.m4a.mp4",
+      "start": 285.957312,
+      "end": 289.318042,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_45.wav",
+      "sha256": "0d55643416a70dd3617130c717f8a8ceaf560412388b73a9a7ba4e755d1d2f6d"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_46",
+      "arabic": "لًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 2.821625,
+      "end": 5.518562,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_46.wav",
+      "sha256": "0a1dac7b6b8a39f5233dc87304e7974d964737c62ec49776ae883fd2f9128fe8"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_47",
+      "arabic": "لٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 7.819354,
+      "end": 10.938292,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_47.wav",
+      "sha256": "699a8bed2bd4c21c275171be1bbca4f81cadb4973e605bc8d4eee44020f20272"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_48",
+      "arabic": "لٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 14.54475,
+      "end": 17.514979,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_48.wav",
+      "sha256": "a8c70532c0b84600d5332b2055af2c75f18fcf24deea7bd79414b15d67310e65"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_49",
+      "arabic": "ضًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 20.956458,
+      "end": 23.961125,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_49.wav",
+      "sha256": "840faa185d492fe4301c38089488b24d6cc80b32835ee5a69a2d916bacd29b06"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_50",
+      "arabic": "ضٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 26.392292,
+      "end": 29.646667,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_50.wav",
+      "sha256": "73a5d35b54257776cd028a8a2a775ca6ace6f973b0d40bc5fe1750462d194def"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_51",
+      "arabic": "ضٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 32.613187,
+      "end": 35.806604,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_51.wav",
+      "sha256": "9b55affcf387c099318438e0aa49524bd97c13861f28f1577848f26003eec772"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_52",
+      "arabic": "یًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 39.008688,
+      "end": 41.782875,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_52.wav",
+      "sha256": "8bd3e979e15afa8a6b731da583267e5a40bc469d88fef71556ded05dc833ac20"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_53",
+      "arabic": "یٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 44.553667,
+      "end": 47.623354,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_53.wav",
+      "sha256": "feb1eb73ab91d937c40c98e99fffdcd601e32fa56f828a0ede563ed3c5b86df4"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_54",
+      "arabic": "یٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 51.183562,
+      "end": 54.178958,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_54.wav",
+      "sha256": "ee3cd6637c2b381150b26105a138acaaf45cbc5ee33827be8f1d17c09514221f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_55",
+      "arabic": "شًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 57.296583,
+      "end": 60.471375,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_55.wav",
+      "sha256": "86266f7dd1f6fd85529a524fcdec9a062d616daf11bacd7fc59efcf15b7ac9ef"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_56",
+      "arabic": "شٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 63.747396,
+      "end": 66.976021,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_56.wav",
+      "sha256": "dbb0ebad244cc6a1b7ed9bb39a30442f4c857a37b51e6960b6dc2f88818bf642"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_57",
+      "arabic": "شٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 70.01675,
+      "end": 73.451375,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_57.wav",
+      "sha256": "f74747eaa5a335da3964afa618461d980a0d722dedf744ce960bebd26e982060"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_58",
+      "arabic": "جًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 76.545083,
+      "end": 79.358687,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_58.wav",
+      "sha256": "3e6679d2624c3d6ddda3e9952a481f5746783e3ee4df119edaf326d9a7368089"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_59",
+      "arabic": "جٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 82.155062,
+      "end": 85.171854,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_59.wav",
+      "sha256": "c4246dc87d689d585c518ae847bb7963fa486926890225301968e5321ec70757"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_60",
+      "arabic": "جٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 87.908646,
+      "end": 91.243188,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_60.wav",
+      "sha256": "909c1f009605cfe3a23a1c6c442dca682f5f1dad4576a5ed74d2a01d1ef9251f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_61",
+      "arabic": "كًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 95.722708,
+      "end": 98.686354,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_61.wav",
+      "sha256": "a4399537907cdbbfba1248de8418447300874c26595e6b4f77ae94ad61903af1"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_62",
+      "arabic": "كٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 102.189958,
+      "end": 105.309521,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_62.wav",
+      "sha256": "00fe4a89bdf771ab8e698c7c91182f1d7764e1577aff87ac8fc68b70cae446e8"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_63",
+      "arabic": "كٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 109.138062,
+      "end": 112.159229,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_63.wav",
+      "sha256": "78ceea67b4b96da83918c869a5fe780dd487c537851b960567806e08acd3b532"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_64",
+      "arabic": "قًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 114.666333,
+      "end": 117.823729,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_64.wav",
+      "sha256": "a1d627a1cd0cb94b162f4fd705be728328a6463dd78b28f3e16fa9e9cdf17109"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_65",
+      "arabic": "قٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 121.255854,
+      "end": 124.587125,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_65.wav",
+      "sha256": "d56107ddb60c8c1fe355cb6e39564c104ae2a685749c36532a42c5c01db8f43f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_66",
+      "arabic": "قٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 127.858146,
+      "end": 131.200083,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_66.wav",
+      "sha256": "74c79975f4ef07ad6c66d2fd7bc83fb8ef6d60433acf0112398796fb076413a6"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_67",
+      "arabic": "خًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 134.930708,
+      "end": 137.920583,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_67.wav",
+      "sha256": "7a5702fe9ffbfc2b5aa1143c08ee44249e2b33132bb5832e523191adb976e11b"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_68",
+      "arabic": "خٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 139.373437,
+      "end": 142.874771,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_68.wav",
+      "sha256": "aecefd390efeacde58d824a6f55f1395009aabbe6bd125c46e695d3c60e71509"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_69",
+      "arabic": "خٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 146.018708,
+      "end": 149.41175,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_69.wav",
+      "sha256": "8ba79997723a137f90b7a02a3a6e8ca8e000a4e1c6ae5c61bc13e969c4dc504b"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_70",
+      "arabic": "غًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 152.165146,
+      "end": 154.970271,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_70.wav",
+      "sha256": "5126135f4ea236ad664236a7d2964388ae9354731fd4e90880f9f97babe59313"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_71",
+      "arabic": "غٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 162.271062,
+      "end": 165.168021,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_71.wav",
+      "sha256": "84866541b4bccfe114477e99c8f908b064fb44c5f3b8f5864f5d89f8cdccb6d4"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_72",
+      "arabic": "غٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 167.761333,
+      "end": 170.812167,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_72.wav",
+      "sha256": "ecb6c6f12436f14bdd2118b4931f93688367bf43443a0f7a28f7777a1371a564"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_73",
+      "arabic": "حًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 173.774729,
+      "end": 177.262583,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_73.wav",
+      "sha256": "ad7df323292dd8ce6ca73033cec5c4248a441a92db9299cbc614082c47d28d6f"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_74",
+      "arabic": "حٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 180.078562,
+      "end": 183.791583,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_74.wav",
+      "sha256": "c534c5765928ceb1c1a6ec771265b4c8e493285e153467ada51e2a88529d20b5"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_75",
+      "arabic": "حٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 186.833479,
+      "end": 190.317187,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_75.wav",
+      "sha256": "ed38e39e634c484659318cfa5678fdcdeea5a673d6ffea06c0882e43b5782d66"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_76",
+      "arabic": "عًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 193.778542,
+      "end": 196.765958,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_76.wav",
+      "sha256": "836454fb47d65b3fb83804a9dd87f4130ae3e78e909dfad65b27bcb5918aa1df"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_77",
+      "arabic": "عٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 200.423583,
+      "end": 203.361875,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_77.wav",
+      "sha256": "110cdab8ca7539df20664e18adb52fa93594ffab8f9af59c92639dc1a7f8cb3d"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_78",
+      "arabic": "عٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 206.493,
+      "end": 209.654458,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_78.wav",
+      "sha256": "d67e9baa88d72ad9a0d606425a8be8c0a3c8a3277f237a1ea9ca57c6d9197ea9"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_79",
+      "arabic": "هًا",
+      "source": "T5 P2.m4a.mp4",
+      "start": 212.955979,
+      "end": 215.782375,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_79.wav",
+      "sha256": "fc674595e339334971999aa542634c12469184e1d6ee3c563bfd3bd639f7d899"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_80",
+      "arabic": "هٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 218.414542,
+      "end": 221.187542,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_80.wav",
+      "sha256": "782e2a94ba4607bacea7092eeb3c4c01e3aea8d8f990545b2d4a0da9e8256745"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_81",
+      "arabic": "هٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 223.974042,
+      "end": 226.813979,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_81.wav",
+      "sha256": "97b9bab7ed895a18d9a98777e58e3b11a1a73213713ab952a6db97c5bb345277"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_82",
+      "arabic": "ءً",
+      "source": "T5 P2.m4a.mp4",
+      "start": 230.102167,
+      "end": 232.698937,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_82.wav",
+      "sha256": "0352d0d1f7bca54ea77d203012103fa697a7a63ec6c487e3fc285edcbc02e8c0"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_83",
+      "arabic": "ءٍ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 235.388146,
+      "end": 238.448312,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_83.wav",
+      "sha256": "aa736732be237eae8ff40b76f4213ddc543962fc8ca3777c6d339fc5c009edb3"
+    },
+    {
+      "takhti": 5,
+      "item_id": "takhti_5/takhti5_page_1/item_84",
+      "arabic": "ءٌ",
+      "source": "T5 P2.m4a.mp4",
+      "start": 240.482854,
+      "end": 243.492437,
+      "asset": "assets/audio/takhti_5/takhti5_page_1/item_84.wav",
+      "sha256": "ee692f5dfd9e19559199ae41b2cb47e7e58df9c99dc910d34922e9c4e987eeb3"
+    }
+  ]
+}

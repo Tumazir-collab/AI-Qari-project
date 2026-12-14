@@ -1,0 +1,32 @@
+{
+  "apk": "output/apk/AI-QARI-cool-palette-arm64-v8011.apk",
+  "sha256": "9ca354e4c506dfac74c5a41b4c6d04c7fda5cd84afb31af9d27707380ef3c5a9",
+  "bytes": 97105856,
+  "version_code": 8011,
+  "runtime_images_verified": 10,
+  "old_male_guide_assets_bundled": false,
+  "all_runtime_image_bytes_match": true,
+  "foreground_safe_area": true,
+  "flutter_tests_passed": 436,
+  "expected_test_skips": 3,
+  "visual_review_layouts": 14,
+  "checklist_regression_tests": 5,
+  "palette": "#EDF7F8",
+  "flutter_analysis": "No issues found",
+  "guide_storage_id": "qari_guide_green",
+  "guide_display_name": "Qaria Tumazir",
+  "database_changes_required": false,
+  "physical_device_tested": false,
+  "flutter_tests_failed": 1,
+  "test_failure": "local_pronunciation_transport_test: Python HTTP handler returned Another recording is being checked during consecutive requests; reproduced in isolation. Server and transport code are unchanged by this UI refinement.",
+  "affected_regression_tests_passed": 81,
+  "checklist_edge_and_identity_tests_passed": 5,
+  "signature_v2_verified": true,
+  "zip_alignment_16_kib_verified": true,
+  "guide_portrait_shared_between_banner_and_footer": true,
+  "baseline_update_note": "Windows held some previous golden PNGs memory-mapped. Preserved all 15 baselines in tmp/cool-golden-backup-a69168d641404f55ace85b27e72147e1, then generated fresh files. No test comparison rules were changed.",
+  "decorative_svg_assets_verified": [
+    "assets/icons/courtyard_leaf_branch.svg",
+    "assets/icons/courtyard_leaf_sprig.svg"
+  ]
+}

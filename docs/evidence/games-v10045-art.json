@@ -1,0 +1,262 @@
+{
+  "generatedAt": "2026-10-23",
+  "generator": "built-in image_gen.imagegen",
+  "sourceMode": "generate; one call per distinct requested image",
+  "runnerAtlas": {
+    "path": "assets/explore/games/runner-run.webp",
+    "columns": 4,
+    "rows": 1,
+    "frameWidth": 160,
+    "frameHeight": 220,
+    "sourceImage": "output/imagegen/games/v10045/runner-run.png",
+    "sourceImageDimensions": [
+      2172,
+      724
+    ],
+    "sourceCellWidth": 543,
+    "frameBaselineY": 218
+  },
+  "runnerGateGeometryEstimate": {
+    "coordinateSpace": "final runner-gate.webp normalized from 0 to 1",
+    "mainFrontOpeningCenterX": 0.5,
+    "openingLeftX": 0.34,
+    "openingRightX": 0.66,
+    "archCrownY": 0.48,
+    "thresholdY": 0.98,
+    "note": "Visual estimate from the generated doorway; confirm against in-game scale and collision layout."
+  },
+  "assets": [
+    {
+      "name": "runner-run",
+      "path": "assets/explore/games/runner-run.webp",
+      "dimensions": [
+        640,
+        220
+      ],
+      "mode": "RGBA",
+      "sha256": "eff9c0c794598d79e984d8360bca80f2ae51682cf493d44c17d4387fd3ffecf1",
+      "original": "output/imagegen/games/v10045/runner-run.png",
+      "originalDimensions": [
+        2172,
+        724
+      ],
+      "originalSha256": "5ac82a6f8552d94f62a66870020ab56452b5ca9821df263ed150ccdf02901775",
+      "promptId": "runner-run",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-run.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "runner-preview",
+      "path": "assets/explore/games/runner-preview.webp",
+      "dimensions": [
+        160,
+        220
+      ],
+      "mode": "RGBA",
+      "sha256": "030b6747f498b3e5e292f0a5a144ef56649a32b047b2e4c723db917f449da2b6",
+      "original": "output/imagegen/games/v10045/runner-run.png",
+      "originalDimensions": [
+        2172,
+        724
+      ],
+      "originalSha256": "5ac82a6f8552d94f62a66870020ab56452b5ca9821df263ed150ccdf02901775",
+      "promptId": "runner-run",
+      "derivation": "frame 0 cropped from runner-run atlas; resized from the same pixels",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-preview.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "runner-duck",
+      "path": "assets/explore/games/runner-duck.webp",
+      "dimensions": [
+        256,
+        180
+      ],
+      "mode": "RGBA",
+      "sha256": "b28fec405719a4e062290182d4b7dbbe297ae8877e7858163a4167b1adc96a95",
+      "original": "output/imagegen/games/v10045/runner-duck.png",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "originalSha256": "163962506db2030596f5e166200c53a2f7d15fea1a4ea1acb4bdbdcabb4bc12e",
+      "promptId": "runner-duck",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-duck.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "runner-imp",
+      "path": "assets/explore/games/runner-imp.webp",
+      "dimensions": [
+        160,
+        180
+      ],
+      "mode": "RGBA",
+      "sha256": "3092206cdfac597766762eeb880c62b71c2a3182523e1b5d999ebe45c105d627",
+      "original": "output/imagegen/games/v10045/runner-imp.png",
+      "originalDimensions": [
+        1306,
+        1205
+      ],
+      "originalSha256": "09cdb398127574213f159a54a715c8aa190aa706b4c3f855d9bf6d6b540bdfeb",
+      "promptId": "runner-imp",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-imp.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "runner-backdrop",
+      "path": "assets/explore/games/runner-backdrop.webp",
+      "dimensions": [
+        1536,
+        512
+      ],
+      "mode": "RGB",
+      "sha256": "6c2fbeeb6bd526a2a803a36ab75e53429a5dbddb2cb5a24fdeb50671a7784870",
+      "original": "output/imagegen/games/v10045/runner-backdrop.png",
+      "originalDimensions": [
+        2172,
+        724
+      ],
+      "originalSha256": "55a13242e16c12873d3c3944b3fd11da3937e8dfb1ad6336c74aa3990d751455",
+      "promptId": "runner-backdrop",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-backdrop.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "runner-gate",
+      "path": "assets/explore/games/runner-gate.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "sha256": "833ad63eeee34573f29538b97e3cf3356d56ab3ef4cdbc218dd0659037a2729a",
+      "original": "output/imagegen/games/v10045/runner-gate.png",
+      "originalDimensions": [
+        1312,
+        1199
+      ],
+      "originalSha256": "4639ef04bcfcbfa1353c769750c22816dc45bccb12309909af7ba227533f77ff",
+      "promptId": "runner-gate",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\runner-gate.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "puzzle-mosque",
+      "path": "assets/explore/games/puzzles/puzzle-mosque.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "sha256": "3353cc83afb56a5ae938858551e4143a7240977fb7009b2a9bca0d0ad8be1994",
+      "original": "output/imagegen/games/v10045/puzzle-mosque.png",
+      "originalDimensions": [
+        1254,
+        1254
+      ],
+      "originalSha256": "d5740662caa4402b2441f00caf605e9593d235fe10bd208d12505f3899d2e0d4",
+      "promptId": "puzzle-mosque",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\puzzles\\puzzle-mosque.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "puzzle-quran-corner",
+      "path": "assets/explore/games/puzzles/puzzle-quran-corner.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "sha256": "3a3376ae98d237cdf919c933181342de95a6cc0d10bb89c056b9b03615774024",
+      "original": "output/imagegen/games/v10045/puzzle-quran-corner.png",
+      "originalDimensions": [
+        1254,
+        1254
+      ],
+      "originalSha256": "3c2981b1b0907a1221fdbfd2cb4188408794cfa0613631d13acb3d8f40d55c28",
+      "promptId": "puzzle-quran-corner",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\puzzles\\puzzle-quran-corner.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "puzzle-prayer-room",
+      "path": "assets/explore/games/puzzles/puzzle-prayer-room.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "sha256": "4a2b252afbb5e61dff5bf69530641b3a74ffcc1d9248b28cc12eda34bd9059bc",
+      "original": "output/imagegen/games/v10045/puzzle-prayer-room.png",
+      "originalDimensions": [
+        1254,
+        1254
+      ],
+      "originalSha256": "8ed5ebd60d24b8a4b45e7f518abae55f859535f929e80152e8615e65c138dd80",
+      "promptId": "puzzle-prayer-room",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\puzzles\\puzzle-prayer-room.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "puzzle-ramadan-courtyard",
+      "path": "assets/explore/games/puzzles/puzzle-ramadan-courtyard.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "sha256": "e4d1c813cf842a226bb25189471af190b4ed90904bc047041d4745d7d53d5530",
+      "original": "output/imagegen/games/v10045/puzzle-ramadan-courtyard.png",
+      "originalDimensions": [
+        1254,
+        1254
+      ],
+      "originalSha256": "bfc50d179be0eab9be1a1563da685ac620594984f3e72efc6308b9cff57fae4b",
+      "promptId": "puzzle-ramadan-courtyard",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\puzzles\\puzzle-ramadan-courtyard.webp.json (sidecar fallback for this format)"
+    },
+    {
+      "name": "puzzle-garden",
+      "path": "assets/explore/games/puzzles/puzzle-garden.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "sha256": "d16329b41e6282f1553ef5b920c900d3b5b57ea9af3f772a6bb7ebfbc9f397d5",
+      "original": "output/imagegen/games/v10045/puzzle-garden.png",
+      "originalDimensions": [
+        1254,
+        1254
+      ],
+      "originalSha256": "3a2a414a7986a35ced46aac01e49ec21aa6f5b8b26ade0951a022d678c3194e1",
+      "promptId": "puzzle-garden",
+      "derivation": "generated image",
+      "promptEmbeddingExitCode": 0,
+      "promptEmbeddingOutput": "EMBEDDED: D:\\Study\\Tumazir-fyp\\AI.QARI-project\\assets\\explore\\games\\puzzles\\puzzle-garden.webp.json (sidecar fallback for this format)"
+    }
+  ],
+  "prompts": {
+    "runner-run": "Use case: illustration-story. Asset type: transparent 2D game sprite sheet. Primary request: one horizontal sprite atlas with exactly four equal-sized cells arranged 4 columns by 1 row. Each cell contains one complete distinct running-cycle pose of the same young Muslim boy in strict right-facing side profile, facing right. Emerald tunic, ivory pants, simple cap, brown sneakers. Four genuinely different phases: alternating arm and leg positions, clear readable motion cycle, consistent head/torso/body scale and baseline in every cell. Style: flat-dimensional hand-painted children's storybook sprite, clean silhouette, warm refined brush texture, readable at 96 pixels. Composition: one full-body character centered inside each cell, no overlap across cell boundaries, generous transparent padding, consistent ground baseline. Background: genuinely transparent alpha. Constraints: exact 4-column 1-row grid, equal frame geometry, same character identity and outfit, side profile only. No other objects, floor, shadows, scenery, text, letters, numerals, watermark, logo, extra limbs, rear or 3/4 view.",
+    "runner-duck": "Use case: illustration-story. Asset type: transparent 2D game character sprite. Primary request: the same young Muslim boy as a child-friendly storybook runner, in strict right-facing side profile, performing a low duck-under-obstacle pose: knees deeply bent, torso tucked low, head lowered, arms compact, clear silhouette. Emerald tunic, ivory pants, simple cap, brown sneakers. Style: flat-dimensional hand-painted 2D storybook game sprite with crisp readable edges and subtle brush texture, readable at small size. Composition: full body centered, horizontal landscape crop, no clipped shoes or cap, balanced transparent margins. Background: genuinely transparent alpha. Constraints: preserve rightward-facing profile and outfit; pose must read as ducking under a beam, not prayer or prostration. No beam, no objects, no ground, no shadows, text, letters, numerals, watermark, logo, extra limbs, realistic render.",
+    "runner-imp": "Use case: illustration-story. Asset type: transparent 2D game obstacle mascot sprite. Primary request: a friendly fictional little cartoon devil obstacle, plum and coral colors, tiny horns, mischievous non-scary face, rounded child-safe shape, charming game mascot. Style: flat-dimensional hand-painted children's storybook art, crisp readable silhouette and subtle brush texture. Composition: entire character centered with transparent breathing room, facing slightly right. Background: genuinely transparent alpha. No violence, weapons, fangs, blood, fire, scary horror, religious figure, text, letters, watermark, logo, ground or shadow.",
+    "runner-backdrop": "Use case: illustration-story. Asset type: opaque wide 2D endless-runner parallax panorama. Primary request: one continuous richly colored pastoral Islamic courtyard town in dawn light. Soft blue storybook sky, distant terracotta and ivory buildings, modest small farm minarets, rolling hills, trees and lush foliage. Child-friendly refined hand-painted 2D storybook panorama, layered depth, warm inviting light, palette of emerald, mint, ivory, gold, terracotta, foliage greens. Composition: very wide horizontal landscape; scenery distributed across width; bottom 25 percent is calm simple open ground area for the game to paint its own path; no large foreground obstacles. Opaque full-bleed picture. No people, no text, no letters, no Arabic script, no logos, no watermark, no giant minaret, no mosque interior.",
+    "runner-gate": "Use case: illustration-story. Asset type: transparent 2D game finish-gate building sprite. Primary request: a fully visible inviting tall mosque entrance arch in front/slight profile, with a dark emerald interior opening and warm golden light within, framed by ivory, teal, emerald and terracotta architecture; modest small minarets. Child-friendly refined hand-painted 2D storybook art. Composition: entire architecture visible, symmetrical readable doorway at center, broad arch large enough for a running boy to enter through its center, base aligned exactly with bottom edge with no floor margin, transparent outside silhouette. Background: genuinely transparent alpha. No people, text, letters, Arabic script, numerals, logo, watermark, clipped architecture, opaque backdrop.",
+    "puzzle-mosque": "Use case: illustration-story. Asset type: opaque square 4x4 picture puzzle illustration. Primary request: detailed child-friendly storybook scene of a beautiful Islamic courtyard mosque with flowers and a small fountain. Full-bleed square painted scene, interesting readable detail distributed evenly across all regions and corners so any 4x4 tile contains image detail; no large blank sky or blank white padding. Rich emerald foliage, ivory architecture, gold accents, terracotta details, soft blue sky. Hand-painted 2D storybook illustration with layered detail, warm daylight. No people, no readable text, no letters, no Arabic script, no logos, no watermark.",
+    "puzzle-quran-corner": "Use case: illustration-story. Asset type: opaque square 4x4 picture puzzle illustration. Primary request: respectful detailed storybook still life in a sunlit reading nook: a closed Quran resting on a wooden rehal stand, warm sunlight through a window, cushions, a small plant, tasteful shelves and fabric patterns. Full-bleed square painted scene with interesting detail across all regions and corners for a 4x4 tile puzzle; no large blank wall, sky or white padding. Child-friendly refined hand-painted 2D storybook illustration, emerald, ivory, gold and warm wood. The Quran cover is plain with no readable letters or script. No people, no readable text, no Arabic script, no logos, no watermark.",
+    "puzzle-prayer-room": "Use case: illustration-story. Asset type: opaque square 4x4 picture puzzle illustration. Primary request: serene child-friendly prayer room with a folded prayer mat on a clean floor, sunlit window, hanging lantern, small plants and tasteful room details. Full-bleed square painted scene with interesting visual details distributed across all regions and corners for a 4x4 tile puzzle; avoid large blank wall, sky or white padding. Refined hand-painted 2D storybook illustration, emerald, ivory, warm gold and terracotta. No people, no readable text, no letters, no Arabic script, no logos, no watermark.",
+    "puzzle-ramadan-courtyard": "Use case: illustration-story. Asset type: opaque square 4x4 picture puzzle illustration. Primary request: magical peaceful Ramadan night in a family courtyard, with glowing lanterns, a decorative golden crescent moon, plants, patterned cushions and warm windows. No people or figures. Full-bleed square painted scene with appealing detail distributed evenly across all regions and corners for a 4x4 tile puzzle; no large empty sky or blank padding. Child-friendly refined hand-painted 2D storybook illustration, deep blue night sky, emerald foliage, gold light, terracotta and ivory. No readable text, letters, Arabic script, logos, watermark.",
+    "puzzle-garden": "Use case: illustration-story. Asset type: opaque square 4x4 picture puzzle illustration. Primary request: lush peaceful Islamic courtyard garden with potted trees, flowers, a small water feature with a bird nearby, leafy vines and patterned paving. Child-safe scene. Full-bleed square painted scene with interesting detail distributed across all regions and corners for a 4x4 tile puzzle; no large blank sky, white padding or empty zones. Refined hand-painted 2D storybook illustration, emerald foliage, mint, ivory, terracotta, warm gold, soft blue accents. No people, no readable text, letters, Arabic script, logos, watermark."
+  }
+}

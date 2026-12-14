@@ -1,0 +1,1 @@
+const maxCatalogTakhti = 16;

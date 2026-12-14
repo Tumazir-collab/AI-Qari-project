@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 
-/// A consistent loading indicator for the app.
 class AppLoadingIndicator extends StatelessWidget {
   const AppLoadingIndicator({
     this.size = AppLoadingSize.standard,
@@ -19,15 +18,11 @@ class AppLoadingIndicator extends StatelessWidget {
     return SizedBox(
       width: size.diameter,
       height: size.diameter,
-      child: CircularProgressIndicator(
-        strokeWidth: strokeWidth,
-        color: color,
-      ),
+      child: CircularProgressIndicator(strokeWidth: strokeWidth, color: color),
     );
   }
 }
 
-/// A centered loading indicator for full-screen loading states.
 class AppCenteredLoading extends StatelessWidget {
   const AppCenteredLoading({
     this.size = AppLoadingSize.standard,
@@ -49,10 +44,7 @@ class AppCenteredLoading extends StatelessWidget {
           AppLoadingIndicator(size: size, color: color),
           if (message != null) ...[
             const SizedBox(height: AppSpacing.lg),
-            Text(
-              message!,
-              style: AppTextStyles.mutedText(context),
-            ),
+            Text(message!, style: AppTextStyles.mutedText(context)),
           ],
         ],
       ),
@@ -60,7 +52,6 @@ class AppCenteredLoading extends StatelessWidget {
   }
 }
 
-/// Loading size options.
 enum AppLoadingSize {
   small(16, 2.0),
   compact(18, 2.0),
@@ -74,34 +65,82 @@ enum AppLoadingSize {
   final double strokeWidth;
 }
 
-/// A loading overlay for blocking interactions during async operations.
-class AppLoadingOverlay extends StatelessWidget {
-  const AppLoadingOverlay({
-    required this.loading,
-    required this.child,
-    this.size = AppLoadingSize.large,
-    this.color = AppColors.primary,
-    super.key,
-  });
-
-  final bool loading;
-  final Widget child;
-  final AppLoadingSize size;
-  final Color color;
+class AppPageLoading extends StatelessWidget {
+  const AppPageLoading({this.message = 'Loading', super.key});
+  final String message;
 
   @override
-  Widget build(BuildContext context) {
-    return Stack(
-      children: [
-        child,
-        if (loading)
-          Positioned.fill(
-            child: Container(
-              color: Colors.black.withValues(alpha: 0.3),
-              child: AppCenteredLoading(size: size, color: color),
+  Widget build(BuildContext context) => Semantics(
+    label: message,
+    liveRegion: true,
+    child: ExcludeSemantics(
+      child: Align(
+        alignment: Alignment.topCenter,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 760),
+          child: SingleChildScrollView(
+            primary: false,
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Row(
+                  children: [
+                    _placeholder(48, width: 48, radius: 24),
+                    const SizedBox(width: 16),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          _placeholder(16, width: 150),
+                          const SizedBox(height: 8),
+                          _placeholder(12, width: 100),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 28),
+                _placeholder(126),
+                const SizedBox(height: 24),
+                for (var row = 0; row < 3; row++) ...[
+                  Row(
+                    children: [
+                      _placeholder(48, width: 48),
+                      const SizedBox(width: 16),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            _placeholder(14),
+                            const SizedBox(height: 8),
+                            FractionallySizedBox(
+                              widthFactor: .62,
+                              child: _placeholder(12),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 20),
+                ],
+              ],
             ),
           ),
-      ],
-    );
-  }
+        ),
+      ),
+    ),
+  );
+
+  Widget _placeholder(double height, {double? width, double radius = 12}) =>
+      Container(
+        height: height,
+        width: width,
+        decoration: BoxDecoration(
+          color: AppColors.borderDefault,
+          borderRadius: BorderRadius.circular(radius),
+        ),
+      );
 }

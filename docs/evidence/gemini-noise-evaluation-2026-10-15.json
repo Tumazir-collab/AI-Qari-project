@@ -1,0 +1,942 @@
+{
+  "created_at_utc": "2026-10-15T10:12:09.762938+00:00",
+  "scope": "Four screenshot recordings and controlled added hiss; no stored recordings, credentials or identities in this evidence.",
+  "human_presence_labels": {
+    "142723": {
+      "noise_present": false,
+      "user_confidence": "remembered quiet"
+    },
+    "142858": {
+      "noise_present": true,
+      "user_confidence": "probable"
+    },
+    "143018": {
+      "noise_present": true,
+      "user_confidence": "especially flagged"
+    },
+    "143459": {
+      "noise_present": true,
+      "user_confidence": "especially flagged"
+    }
+  },
+  "recordings": [
+    {
+      "clip": "142723",
+      "passed": true,
+      "sound_score": null,
+      "vad_result": {
+        "background_seconds": 0.08,
+        "has_background_noise": null,
+        "method": "webrtc-vad-dsp-v1",
+        "noise_level": null,
+        "noise_score": null,
+        "reason": "not_enough_background",
+        "speech_seconds": 1.14,
+        "status": "insufficient_audio"
+      },
+      "duration_seconds": 1.32,
+      "sha256": "ce9697ed1d15490189af3ad4727fca631d57027d93a3fe00727fade680b65d87"
+    },
+    {
+      "clip": "142858",
+      "passed": false,
+      "sound_score": 28.11,
+      "vad_result": {
+        "background_seconds": 0,
+        "has_background_noise": null,
+        "method": "webrtc-vad-dsp-v1",
+        "noise_level": null,
+        "noise_score": null,
+        "reason": "not_enough_background",
+        "speech_seconds": 1.42,
+        "status": "insufficient_audio"
+      },
+      "duration_seconds": 1.52,
+      "sha256": "8247a279608e4d8e774ed6dcded7f10d679c7273f61526444f05180ebd591ed7"
+    },
+    {
+      "clip": "143018",
+      "passed": false,
+      "sound_score": 41.56,
+      "vad_result": {
+        "background_seconds": 0.04,
+        "has_background_noise": null,
+        "method": "webrtc-vad-dsp-v1",
+        "noise_level": null,
+        "noise_score": null,
+        "reason": "not_enough_background",
+        "speech_seconds": 1.3,
+        "status": "insufficient_audio"
+      },
+      "duration_seconds": 1.44,
+      "sha256": "57ecb971ea81494137928bf90c92c2a94211411bdaad1debf025212947720834"
+    },
+    {
+      "clip": "143459",
+      "passed": false,
+      "sound_score": 55.89,
+      "vad_result": {
+        "background_seconds": 0.04,
+        "has_background_noise": null,
+        "method": "webrtc-vad-dsp-v1",
+        "noise_level": null,
+        "noise_score": null,
+        "reason": "not_enough_background",
+        "speech_seconds": 1.7,
+        "status": "insufficient_audio"
+      },
+      "duration_seconds": 1.84,
+      "sha256": "5778bd9bcf8698e5640eb4b6a56b26f0648ba983134e7ece4728af9d082501cc"
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "thinking": "minimal",
+      "runs": [
+        {
+          "clip": "142723",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 2.33,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 356,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "142858",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 7.78,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 371,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143018",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 15,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint electronic hiss in the background.",
+          "finish_reason": "STOP",
+          "seconds": 8.02,
+          "usage": {
+            "promptTokenCount": 329,
+            "candidatesTokenCount": 53,
+            "totalTokenCount": 382,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 36
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143459",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 7.38,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 379,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "142723",
+          "repeat": 1,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 1.89,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 356,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "142858",
+          "repeat": 1,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 7.86,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 371,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143018",
+          "repeat": 1,
+          "status": "ok",
+          "noise_score": 10,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint hiss is audible in the background.",
+          "finish_reason": "STOP",
+          "seconds": 7.5,
+          "usage": {
+            "promptTokenCount": 329,
+            "candidatesTokenCount": 54,
+            "totalTokenCount": 383,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 36
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143459",
+          "repeat": 1,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 7.39,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 379,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_10db",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 15,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint continuous hiss in the background.",
+          "finish_reason": "STOP",
+          "seconds": 7.06,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 363,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_0db",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 15,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint background hiss is audible throughout.",
+          "finish_reason": "STOP",
+          "seconds": 6.5,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 363,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "digital_silence",
+          "repeat": 0,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "seconds": 5.8,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 371,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        }
+      ]
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "thinking": "low",
+      "runs": [
+        {
+          "clip": "143459",
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.5-flash-lite",
+          "seconds": 2.2,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 369,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        }
+      ]
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "thinking": "low",
+      "runs": [
+        {
+          "clip": "142723",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "142858",
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Faint background voices are audible.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 4.17,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 470,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              }
+            ],
+            "thoughtsTokenCount": 109,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143018",
+          "status": "ok",
+          "noise_score": 45,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Audible background speech is present at the beginning.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 3.52,
+          "usage": {
+            "promptTokenCount": 329,
+            "candidatesTokenCount": 33,
+            "totalTokenCount": 462,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 36
+              }
+            ],
+            "thoughtsTokenCount": 100,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143459",
+          "status": "ok",
+          "noise_score": 15,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint background hiss audible throughout the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 5.64,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 38,
+            "totalTokenCount": 377,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_10db",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "same_clip_added_hiss_0db",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        }
+      ]
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "thinking": "low",
+      "runs": [
+        {
+          "clip": "142723",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "142858",
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Another voice speaks quietly in the background.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 9.8,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 31,
+            "totalTokenCount": 457,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              }
+            ],
+            "thoughtsTokenCount": 95,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143018",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "143459",
+          "status": "ok",
+          "noise_score": 15,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint background hiss audible throughout the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 4.08,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 38,
+            "totalTokenCount": 377,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_10db",
+          "status": "ok",
+          "noise_score": 10,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Faint background hiss.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.8-flash",
+          "seconds": 3.64,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 34,
+            "totalTokenCount": 427,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              }
+            ],
+            "thoughtsTokenCount": 67,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_0db",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        }
+      ]
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "thinking": "low",
+      "runs": [
+        {
+          "clip": "142723",
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 2.69,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 447,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              }
+            ],
+            "thoughtsTokenCount": 81,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "142858",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "143018",
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Faint background voices can be heard in the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 3.27,
+          "usage": {
+            "promptTokenCount": 329,
+            "candidatesTokenCount": 57,
+            "totalTokenCount": 507,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 36
+              }
+            ],
+            "thoughtsTokenCount": 121,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143459",
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "handling_or_wind"
+          ],
+          "description": "Faint handling noises are audible in the background.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 3.58,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 58,
+            "totalTokenCount": 476,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "thoughtsTokenCount": 79,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_10db",
+          "http_status": 503,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "clip": "same_clip_added_hiss_0db",
+          "status": "ok",
+          "noise_score": 55,
+          "noise_types": [
+            "hiss",
+            "handling_or_wind"
+          ],
+          "description": "Strong hiss and handling noise are audible throughout the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 3.81,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 65,
+            "totalTokenCount": 542,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              }
+            ],
+            "thoughtsTokenCount": 151,
+            "serviceTier": "standard"
+          }
+        }
+      ]
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "thinking": "low",
+      "runs": [
+        {
+          "clip": "142723",
+          "request_count": 1,
+          "transient_errors": 0,
+          "status": "ok",
+          "noise_score": 0,
+          "noise_types": [],
+          "description": "No noticeable background noise.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 2.56,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 24,
+            "totalTokenCount": 400,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "thoughtsTokenCount": 50,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "142858",
+          "request_count": 1,
+          "transient_errors": 0,
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Faint background voices are audible in the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 3.45,
+          "usage": {
+            "promptTokenCount": 331,
+            "candidatesTokenCount": 56,
+            "totalTokenCount": 504,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 38
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "thoughtsTokenCount": 117,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143018",
+          "request_count": 1,
+          "transient_errors": 0,
+          "status": "ok",
+          "noise_score": 22,
+          "noise_types": [
+            "other_voices"
+          ],
+          "description": "Faint background voice is audible.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 3.12,
+          "usage": {
+            "promptTokenCount": 329,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 516,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 36
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "thoughtsTokenCount": 157,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "143459",
+          "request_count": 1,
+          "transient_errors": 0,
+          "status": "ok",
+          "noise_score": 25,
+          "noise_types": [
+            "hiss",
+            "handling_or_wind"
+          ],
+          "description": "Faint background hiss and handling noise are audible.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 2.88,
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 64,
+            "totalTokenCount": 491,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 46
+              }
+            ],
+            "thoughtsTokenCount": 88,
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "clip": "same_clip_added_hiss_10db",
+          "request_count": 1,
+          "transient_errors": 0,
+          "status": "ok",
+          "noise_score": 75,
+          "noise_types": [
+            "hiss"
+          ],
+          "description": "Strong background hiss is audible throughout the recording.",
+          "finish_reason": "STOP",
+          "model_version": "gemini-3.6-flash",
+          "seconds": 2.8,
+          "usage": {
+            "promptTokenCount": 326,
+            "candidatesTokenCount": 31,
+            "totalTokenCount": 440,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 33
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 293
+              }
+            ],
+            "thoughtsTokenCount": 83,
+            "serviceTier": "standard"
+          }
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "chosen_model": "gemini-3.6-flash",
+    "reason": "Presence matched the four user-labelled clips. Flash-Lite missed two probable noisy clips; 3.8 Flash returned repeated 503 errors.",
+    "noise_severity_calibrated": false,
+    "limits": [
+      "Only four phone clips, labels based on user recollection; source descriptions not independently verified.",
+      "Severity is a subjective model index. Added 10 dB hiss scored 75 versus 55 for 0 dB hiss, so severity ordering is not dependable.",
+      "One retry for transient 502/503/504 responses; remaining failures must never become zero noise.",
+      "Noise advice must not alter pronunciation, completion, attempts or rewards."
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "verified_at_utc": "2026-10-15T08:16:14.322461+00:00",
+  "flutter_tests_passed": 587,
+  "python_tests_passed": 94,
+  "deno_gateway_tests_passed": 29,
+  "flutter_analysis": "no issues found",
+  "history_query": {
+    "status": 200,
+    "content_range": "*/0",
+    "rows": [],
+    "scope": "anonymous zero-UUID query; no learner data"
+  },
+  "modal_deployment": {
+    "version": "v4",
+    "time_deployed": "2026-10-15 13:08:16+05:00",
+    "client": "1.6.1",
+    "deployed_by": "tumazir",
+    "commit": null,
+    "tag": "result-noise-20261015"
+  },
+  "modal_smoke": "docs/evidence/result-noise-modal-smoke-2026-10-15.json",
+  "modal_runtime": "docs/evidence/result-noise-modal-runtime-2026-10-15.json",
+  "apk": {
+    "path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\apk\\AI-QARI-results-noise-arm64-v10026-2026-10-15.apk",
+    "version_code": 10026,
+    "bytes": 98563366,
+    "sha256": "28700f6bfbcd520d846881cbbb08e35e0c81da06fa5fbaab1028bb443d76b802",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "zip_integrity": true,
+    "env_files_absent": true,
+    "v2_signature_verified": true,
+    "zip_alignment_verified": true,
+    "flutter_build_number": 8026
+  },
+  "ui_review": {
+    "phone_width": 390,
+    "tablet_width": 800,
+    "large_text_width": 320,
+    "large_text_scale": 2,
+    "path": ".impeccable/review/openai-decision/"
+  },
+  "limits": [
+    "Noise scale uses provisional SNR anchors, pending labelled child/device calibration.",
+    "VAD may miss or misclassify continuous or overlapping noise; insufficient evidence has no score.",
+    "Physical-phone microphone and usability testing not performed."
+  ],
+  "source_sha256": {
+    "lib/features/lessons/widgets/model_comparison_cards.dart": "7447c598b1cb35f7df2f049e029dbb711b23b5be4d26a50f90fa3cbdb937bfde",
+    "lib/features/lessons/screens/focused_practice_screen.dart": "800d1f5544f86e483e8f14495cc668078c7605a82482ff55ffb75eef53c62676",
+    "lib/features/lessons/services/lesson_assessment_service.dart": "4489432d022e67cbef60edcd53b63ffe613c3ee333dbf12bbd5c1e7f5c981237",
+    "services/pronunciation/noise.py": "e093d25dd445b1698dc628563387821f62c4c513055c05e92ceea0dac061006e",
+    "services/pronunciation/server.py": "bc5827169a0220fafee7786136be003139238c55000cb2b58eed9690fea2ad17",
+    "services/pronunciation/modal_app.py": "ebf428e15b7c9ba037bf3e21611c2f285f15345cb356224631cddbad6bdec61e",
+    "services/pronunciation/requirements.txt": "9d254d4012bf905e82a08511ac94c43a994a41fafe00418d3125556022eda410"
+  }
+}

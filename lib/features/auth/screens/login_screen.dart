@@ -2,12 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../app/app_routes.dart';
-import '../../../core/config/app_config.dart';
 import '../../../shared/index.dart';
 import '../utils/auth_validators.dart';
 import '../view_models/auth_view_models.dart';
 import '../widgets/auth_footer_switch.dart';
-import '../widgets/social_auth_button.dart';
 
 class LoginScreen extends ConsumerStatefulWidget {
   const LoginScreen({super.key});
@@ -52,9 +50,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     }
 
     if (result.status == LoginSubmitStatus.failed && result.message != null) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(SnackBar(content: Text(result.message!)));
+      showAppMessage(context, result.message!);
     }
   }
 
@@ -77,25 +73,16 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     }
 
     if (result.sent) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Password reset link sent. Check your email inbox.'),
-        ),
+      showAppMessage(
+        context,
+        'Password reset link sent. Check your email inbox.',
       );
       return;
     }
 
     if (result.message != null) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(SnackBar(content: Text(result.message!)));
+      showAppMessage(context, result.message!);
     }
-  }
-
-  void _showAuthPlaceholder(String provider) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('$provider sign-in will be connected later.')),
-    );
   }
 
   @override
@@ -103,8 +90,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     final authState = ref.watch(loginViewModelProvider);
 
     return AppAuthScaffold(
-      title: 'Welcome Back!',
-      subtitle: 'Continue your Quran learning journey',
+      title: 'Welcome back',
+      subtitle: 'Sign in to your parent account.',
       child: Form(
         key: _formKey,
         child: Column(
@@ -137,7 +124,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                     : _sendPasswordReset,
                 child: authState.isResettingPassword
                     ? const Text('Sending reset...')
-                    : const Text('Forgot Password?'),
+                    : const Text('Forgot password?'),
               ),
             ),
             if (authState.errorMessage != null) ...[
@@ -151,117 +138,19 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               const SizedBox(height: AppSpacing.md),
             ],
             const SizedBox(height: AppSpacing.md),
-            AppPrimaryAuthButton(
-              label: "Let's Go!",
-              loading: authState.isSubmitting,
-              onPressed: _submit,
-            ),
-            if (AppConfig.enableSocialLogin) ...[
-              const SizedBox(height: AppSpacing.xxl),
-              const _SocialDivider(),
-              const SizedBox(height: AppSpacing.lg),
-              _SocialButtons(onProviderTap: _showAuthPlaceholder),
-            ],
-            const SizedBox(height: AppSpacing.xxl),
             AuthFooterSwitch(
-              prompt: "New here? Let's start learning!",
-              actionLabel: 'Sign Up',
+              primaryAction: AppPrimaryAuthButton(
+                label: 'Sign in',
+                loading: authState.isSubmitting,
+                onPressed: _submit,
+              ),
+              prompt: 'New to AI.QARI?',
+              actionLabel: 'Create account',
               onTap: () => Navigator.of(context).pushNamed(AppRoutes.signup),
             ),
           ],
         ),
       ),
-    );
-  }
-}
-
-class _SocialDivider extends StatelessWidget {
-  const _SocialDivider();
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        const Expanded(child: Divider(color: AppColors.socialDivider)),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const Icon(
-                Icons.star_rounded,
-                color: AppColors.socialStar,
-                size: 18,
-              ),
-              const SizedBox(width: AppSpacing.sm),
-              Text(
-                'or continue with',
-                style: AppTextStyles.bodyMedium(context).copyWith(
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-              const SizedBox(width: AppSpacing.sm),
-              const Icon(
-                Icons.star_rounded,
-                color: AppColors.socialStar,
-                size: 18,
-              ),
-            ],
-          ),
-        ),
-        const Expanded(child: Divider(color: AppColors.socialDivider)),
-      ],
-    );
-  }
-}
-
-class _SocialButtons extends StatelessWidget {
-  const _SocialButtons({required this.onProviderTap});
-
-  final ValueChanged<String> onProviderTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final buttons = [
-      SocialAuthButton(
-        label: 'Google',
-        onPressed: () => onProviderTap('Google'),
-        leading: const Text(
-          'G',
-          style: TextStyle(
-            color: AppColors.googleBlue,
-            fontSize: 24,
-            fontWeight: FontWeight.w900,
-          ),
-        ),
-      ),
-      SocialAuthButton(
-        label: 'Apple',
-        onPressed: () => onProviderTap('Apple'),
-        leading: const Icon(Icons.apple, color: AppColors.appleBlack, size: 28),
-      ),
-    ];
-
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        if (constraints.maxWidth < 350) {
-          return Column(
-            children: [
-              buttons.first,
-              const SizedBox(height: AppSpacing.md),
-              buttons.last,
-            ],
-          );
-        }
-
-        return Row(
-          children: [
-            Expanded(child: buttons.first),
-            const SizedBox(width: AppSpacing.buttonSpacing),
-            Expanded(child: buttons.last),
-          ],
-        );
-      },
     );
   }
 }

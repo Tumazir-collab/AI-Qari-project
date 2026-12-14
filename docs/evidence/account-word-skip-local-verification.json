@@ -1,0 +1,27 @@
+{
+  "flutter_analysis": "no issues",
+  "flutter_tests_passed": 556,
+  "database_functional_tests": "passed in rollback before and after deployment",
+  "ui_fixture_sizes": [
+    "390x844",
+    "800x1100",
+    "390x844 at 2x text"
+  ],
+  "ui_fixtures": "build/account-word-skip/ui",
+  "real_device_connected": false,
+  "security_advisors": [
+    {
+      "name": "auth_leaked_password_protection",
+      "level": "WARN"
+    }
+  ],
+  "scope": "account-specific developer capabilities, standard assessment visibility, persisted skipped words and passing retries",
+  "existing_learning_rows_preserved": true,
+  "validation_log": "build/account-word-skip/flutter-final.log",
+  "account_capabilities_rest": {
+    "resolved": true,
+    "anonymous_status": 401,
+    "error_code": "42501"
+  },
+  "apk_verification": "docs/evidence/account-word-skip-apk-verification.json"
+}

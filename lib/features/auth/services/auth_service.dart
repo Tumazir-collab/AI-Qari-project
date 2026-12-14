@@ -29,7 +29,6 @@ class AuthService {
       email: email,
       password: password,
       data: {'full_name': fullName, 'terms_accepted': termsAccepted},
-      emailRedirectTo: _authRedirectUrl,
     );
   }
 
@@ -40,22 +39,22 @@ class AuthService {
   Future<void> sendPasswordResetEmail(String email) {
     return _client.auth.resetPasswordForEmail(
       email,
-      redirectTo: _authRedirectUrl,
+      redirectTo: AppConfig.authRedirectUrl,
     );
   }
 
-  String? get _authRedirectUrl {
-    final base = AppConfig.supabaseRedirectBaseUrl.trim();
-    if (base.isEmpty) {
-      return null;
-    }
-    return base;
+  Future<UserResponse> updatePassword(String password) {
+    return _client.auth.updateUser(UserAttributes(password: password));
   }
 
   static String mapAuthError(Object error, String contextLabel) {
     _logAuthError(error, contextLabel);
 
     if (error is AuthException) {
+      if (error is AuthRetryableFetchException) {
+        return 'Please check your internet connection or Supabase setup.';
+      }
+
       final message = error.message.toLowerCase();
 
       if (message.contains('email not confirmed') ||

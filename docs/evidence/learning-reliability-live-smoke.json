@@ -1,0 +1,23 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "synthetic_audio_only": true,
+  "two_parent_accounts": true,
+  "simultaneous_http_statuses": [
+    200,
+    200
+  ],
+  "request_seconds": [
+    7.859,
+    8.313
+  ],
+  "verdicts": [
+    "uncertain",
+    "uncertain"
+  ],
+  "guidance_persisted": true,
+  "uncertainty_counts_correct": true,
+  "cross_parent_read_blocked": true,
+  "saved_result_retry_idempotent": true,
+  "temporary_families_removed": true,
+  "verified_at_utc": "2026-10-13T16:09:36.704342+00:00"
+}

@@ -1,3 +1,4 @@
-/// Shared module barrel file.
+library;
+
 export 'theme/index.dart';
 export 'widgets/index.dart';

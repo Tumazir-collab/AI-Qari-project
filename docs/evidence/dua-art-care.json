@@ -1,0 +1,204 @@
+{
+  "assets": [
+    {
+      "slug": "rain",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-48c50e55-3f0a-4344-9faa-bfaa59a862c1.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small soft rain cloud with visible gentle raindrops falling onto a fresh green leaf; unmistakable rain occurring now.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/rain.png",
+      "production_path": "assets/explore/duas/rain.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 36140,
+      "production_sha256": "46789c7d2580733af48ccacbb7758aafdf53832087c92d18902cbeb3553286c3",
+      "source_sha256": "a5fe04aab1f0713388590ffc3516f0de61e07b534c11183e8e31d3401e19d022",
+      "provenance": "assets/explore/duas/rain.webp.json"
+    },
+    {
+      "slug": "after-rain",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-580e3cc8-a5a9-4172-8824-ee338c8e5ccb.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A soft cloud parting to reveal warm sunshine over a small clear puddle and a fresh leaf with a few remaining droplets; rain has ended, no falling rain.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/after-rain.png",
+      "production_path": "assets/explore/duas/after-rain.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 45294,
+      "production_sha256": "647fd3717b1d60e925f9f1363e018bfa36912d3f96862292ed8153ed87a0baee",
+      "source_sha256": "5e8ccd13f8fe8a8c8f77a2c423cbfb727d69e510a1812fe2a379181ea7452c8b",
+      "provenance": "assets/explore/duas/after-rain.webp.json"
+    },
+    {
+      "slug": "wind",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-ab7c5935-3f2a-46e6-a99f-bf7bf9baed19.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: One graceful leafy branch bending gently in a breeze, with two loose leaves carried by soft sculpted air ribbons; a calm windy day, not a storm.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/wind.png",
+      "production_path": "assets/explore/duas/wind.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 58356,
+      "production_sha256": "86e2d54ca4d50487e8920d18edd110ca98affe4d199de080416bcbbabd9efbaf",
+      "source_sha256": "b5ccfb939f988e2a71bbe9bf6f195563a1d5d3c70727f9e059250709ee8b333f",
+      "provenance": "assets/explore/duas/wind.webp.json"
+    },
+    {
+      "slug": "sneezing",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-a7248fe4-d00d-4a8a-8b4d-2b79f887b2b1.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A friendly modestly dressed child holding a white tissue over their own nose while gently sneezing, small soft air puff. Simple warm face, believable hands, no distress, no germs, no writing.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/sneezing.png",
+      "production_path": "assets/explore/duas/sneezing.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 31688,
+      "production_sha256": "2d30fcf546cd29fbdd6786c16d7315dc58bb3cb37aff0df535cb205cef13eac2",
+      "source_sha256": "9c45c400b2b6ea1e67c6b5085cf02108a24644d7c3004ec6e024862d478b1f4b",
+      "provenance": "assets/explore/duas/sneezing.webp.json"
+    },
+    {
+      "slug": "reply-sneeze",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-9000c07c-efcd-48ed-9a75-524660e2f308.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: Two friendly modestly dressed children in a compact scene: one holding a tissue over their nose after sneezing, the other beside them responding supportively with an open hand. One clear tissue, no speech bubbles or text; make the two-person response different from a single sneeze.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/reply-sneeze.png",
+      "production_path": "assets/explore/duas/reply-sneeze.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 46880,
+      "production_sha256": "a7247ec40a475ede3d3e7c91193b717def98d544359e74c7e0cdd9660481b97e",
+      "source_sha256": "54afee8ad027094d7e37b7a7bc177970af33e1ee7bba4521b6e14da2836a5d6c",
+      "provenance": "assets/explore/duas/reply-sneeze.webp.json"
+    },
+    {
+      "slug": "visiting-sick",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-a6a5a2d4-e405-41a0-8e67-423c0151baf0.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small cozy bed with a peacefully resting person under a pale mint blanket and a visitor's hand offering a small cup of warm drink beside the bed. Gentle supportive care, no medical machinery, no pills, no distress.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/visiting-sick.png",
+      "production_path": "assets/explore/duas/visiting-sick.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 39616,
+      "production_sha256": "02511fbac1dc83a820ad5f459194436b459b465e8f11dcbfddea939302825d7a",
+      "source_sha256": "72c5440ceb987031e50a89c31daca614201f577e7ab211de5fab5b85fe64cfab",
+      "provenance": "assets/explore/duas/visiting-sick.webp.json"
+    },
+    {
+      "slug": "bodily-pain",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-e2b5a76c-b32f-422d-9f79-2100e05ecc1c.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: One natural forearm with a clean small soft bandage around the wrist, supported gently by the other hand. Warm skin and modest ivory sleeve, no wound, injury details, red glow, blood or medical claims.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/bodily-pain.png",
+      "production_path": "assets/explore/duas/bodily-pain.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 20342,
+      "production_sha256": "8fffb3dcf8100a99c07db6ce8dc5305711062fc48ffcdc0aefe68885ffe6bef1",
+      "source_sha256": "d1e00c661f2b7c3455c21bad47d1e8be85b88e30cce335476208445f91b30718",
+      "provenance": "assets/explore/duas/bodily-pain.webp.json"
+    },
+    {
+      "slug": "worry-sadness",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-3cceebb6-6ca4-429d-81d6-432c5787c1be.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small friendly child in modest emerald clothing sitting with knees gently drawn up, holding a soft ivory cushion for comfort, with a mild worried expression. Compassionate and reassuring, no tears, darkness, scary scene or extreme distress.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/worry-sadness.png",
+      "production_path": "assets/explore/duas/worry-sadness.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 29420,
+      "production_sha256": "a52418d2214ea0d0a6d90cf3888f3ccee562b79ca97d8b535a30b1b498aa7023",
+      "source_sha256": "618939cd9b237838e06e60b84c55dd641ed5d5bef939548e17edc0447ea189e3",
+      "provenance": "assets/explore/duas/worry-sadness.webp.json"
+    },
+    {
+      "slug": "forgiveness",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-8c3790a2-4443-4441-8559-1618f66d9076.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A natural pair of gently open hands in modest ivory cuffs supporting one small warm gold heart with a subtle mended seam. A gentle request for forgiveness and a fresh start, no halo or magical effect.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/forgiveness.png",
+      "production_path": "assets/explore/duas/forgiveness.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 29948,
+      "production_sha256": "0af2c70c7661f1c528c1fa1f14679dd98b87b80fcd6813ab95b81f5c10850c8d",
+      "source_sha256": "af31e5b54c1dbb7dcc2aea9c8fb244b110e97f720dcc5e0d735c373fb56dd089",
+      "provenance": "assets/explore/duas/forgiveness.webp.json"
+    },
+    {
+      "slug": "parents",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-3a9b38b7-f35b-4da8-9619-45292ec7a4bc.png",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A warm compact family group of two caring parents and one child standing close together, father in ivory and emerald clothing, mother in a modest emerald headscarf, child between them. Friendly simple faces, natural proportions, family care and respect, no text or props.",
+      "generator": "built-in image_gen",
+      "original": "output/imagegen/duas/parents.png",
+      "production_path": "assets/explore/duas/parents.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "production_size_bytes": 39214,
+      "production_sha256": "e574ae88e0be6e39f8eb7b517a8b1759b470b4b1ee4f50ea361245ed5de1a9ab",
+      "source_sha256": "1aaa55dbbe0252f556f2111f9452aa678cd97d5e2bdfb7a72055a984e3772541",
+      "provenance": "assets/explore/duas/parents.webp.json"
+    }
+  ]
+}

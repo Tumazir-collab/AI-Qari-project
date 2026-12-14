@@ -1,0 +1,25 @@
+{
+  "target": "db.gfqzpfcxjkvfubaauzvx.supabase.co",
+  "checks_passed": [
+    "curriculum_has_12_takhtis",
+    "browse_has_no_attempt_side_effect",
+    "verified_item_available_for_revision",
+    "revision_rejected_by_completion_rpc",
+    "revision_does_not_advance_queue",
+    "regeneration_preserves_started_session",
+    "history_labels_revision",
+    "revision_does_not_duplicate_daily_reward",
+    "revision_isolated_from_other_parent",
+    "fixture_rolled_back",
+    "migration_history_complete"
+  ],
+  "all_fixture_changes_rolled_back": true,
+  "real_audio_assessment_tested": false,
+  "migration_versions": [
+    "20260905074831",
+    "20260905075154",
+    "20260905075244",
+    "20260905090341",
+    "20260905094833"
+  ]
+}

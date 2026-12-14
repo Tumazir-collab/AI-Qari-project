@@ -1,4 +1,4 @@
-/// Approximate age in full years from calendar birth year (no birthday granularity).
+/// Birth year only, so age is approximate.
 int? approximateAgeFromBirthYear(int? birthYear, {DateTime? now}) {
   if (birthYear == null) {
     return null;

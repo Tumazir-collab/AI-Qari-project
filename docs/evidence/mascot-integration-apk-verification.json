@@ -1,0 +1,16 @@
+{
+  "apk": "output/apk/AI-QARI-Tumazir-Mini-arm64-v8012.apk",
+  "package": "com.example.ai_qari_project",
+  "version_code": 8012,
+  "abi": "arm64-v8a",
+  "sha256": "e81d0fa74867661e9fd88f989206b21fe7d718bcef33bbfa32365fbcade2902d",
+  "bytes": 97841340,
+  "signature_v2_verified": true,
+  "zip_alignment_verified": true,
+  "zip_integrity_verified": true,
+  "runtime_mascot_files_verified": 12,
+  "all_mascot_bytes_match_source": true,
+  "authoring_sources_bundled": false,
+  "env_file_bundled": false,
+  "physical_device_tested": false
+}

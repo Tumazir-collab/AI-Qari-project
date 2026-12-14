@@ -1,38 +1,44 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="A parent-guided Quran learning planner for children.">
 
-  <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="ai_qari_project">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="AI.QARI">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>ai_qari_project</title>
+  <title>AI.QARI</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    @font-face { font-family: Merienda; src: url("assets/fonts/Merienda.ttf") format("truetype"); font-display: swap; }
+    html, body {
+      background: #EDF7F8;
+      margin: 0;
+      min-height: 100%;
+    }
+  </style>
 </head>
 <body>
+  <div id="qari-launch" role="status" aria-label="Opening AI.QARI" style="position:fixed;inset:0;display:grid;place-items:center;background:#EDF7F8">
+    <div style="text-align:center;color:#0B4E42;font-family:sans-serif">
+      <img src="icons/Icon-192.png" alt="" width="128" height="128" style="border-radius:50%;overflow:hidden">
+      <div style="font-size:28px;margin-top:20px">AI.QARI</div>
+      <div style="font-family:sans-serif;font-size:14px;margin-top:12px">A little practice. A brighter learning day.</div>
+    </div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      const launch = document.getElementById('qari-launch');
+      if (launch) launch.remove();
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

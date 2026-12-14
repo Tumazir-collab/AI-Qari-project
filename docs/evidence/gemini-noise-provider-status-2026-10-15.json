@@ -1,0 +1,17 @@
+{
+  "synthetic_audio_only": true,
+  "http_status": 200,
+  "noise": {
+    "status": "ok",
+    "method": "gemini-audio-v1",
+    "model": "gemini-3.6-flash",
+    "noise_score": 22,
+    "noise_level": "low",
+    "has_background_noise": true,
+    "noise_types": [
+      "fan_or_hum",
+      "hiss"
+    ],
+    "description": "Faint background hiss and fan hum are audible throughout the recording."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "target": "db.gfqzpfcxjkvfubaauzvx.supabase.co",
+  "applied_version": "20260905094833",
+  "reconciled_versions": [
+    "20260905074831",
+    "20260905075154",
+    "20260905075244",
+    "20260905090341"
+  ],
+  "migration_sha256": "25b57478839a7a8eaba3effefb544f225d513bed3518078afd078d54b6706f28",
+  "preserved_extra_columns": [
+    [
+      "children",
+      "preferred_language",
+      "text",
+      "NO",
+      "'en'::text"
+    ]
+  ]
+}

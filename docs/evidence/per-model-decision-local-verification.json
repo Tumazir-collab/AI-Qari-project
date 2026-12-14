@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-14",
+  "verified_at_utc": "2026-10-13T19:48:36.793697+00:00",
+  "status": "deployed_verified",
+  "scoring_method": "per-model-max-v1",
+  "requests_per_assessment": 1,
+  "questions_per_assessment": "one per usable recognizer (one or two)",
+  "deno_tests_passed": 36,
+  "edge_function_typecheck": "passed",
+  "database_compatibility_harness": "passed",
+  "whitespace_check": "passed",
+  "live_api": {
+    "synthetic_text_only": true,
+    "http_status": 200,
+    "api_calls": 1,
+    "model_scores": {
+      "muaalem": 71.22,
+      "zipformer": 55.56
+    },
+    "final_score": 71.22,
+    "selected_model": "muaalem",
+    "exact_match_bypassed": true,
+    "exception_bypassed": true
+  },
+  "deployment_evidence": "docs/evidence/per-model-decision-deployment.json",
+  "database_migration_required": false,
+  "database_schema_unchanged": true,
+  "apk_rebuild_required": false,
+  "compatible_apk_version": 8024,
+  "physical_device_tested": false,
+  "authenticated_audio_assessment_tested": false,
+  "saved_results_regraded": false
+}

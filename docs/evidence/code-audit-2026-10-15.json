@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-15",
+  "branch": "main",
+  "scope": "Local source audit and fixes; existing uncommitted work preserved.",
+  "findings_fixed": [
+    {
+      "issue": "Async notifier updates after disposal",
+      "root_cause": "Auth, family, planner, and lesson operations accessed state or Ref after requests completed on disposed providers.",
+      "fix": "Guard post-await updates with ref.mounted; guard focused-practice access after reward refresh."
+    },
+    {
+      "issue": "Child edits overwrite concurrent family settings",
+      "root_cause": "addChild and updateChild copied the dashboard before awaiting the write.",
+      "fix": "Merge into the latest dashboard after the write succeeds."
+    },
+    {
+      "issue": "First-time family settings creation races",
+      "root_cause": "Select-then-insert failed when another request created the same parent settings.",
+      "fix": "Ignore duplicate inserts and reload the stored preferences without replacing them with defaults."
+    },
+    {
+      "issue": "Audio replay hangs after an asynchronous playback failure",
+      "root_cause": "The completion listener had no error handler and left its completer pending.",
+      "fix": "Forward playback errors and observe playback/completion futures together."
+    },
+    {
+      "issue": "Storage outage incorrectly discards a valid recording",
+      "root_cause": "Storage download failures were classified as unusable speech.",
+      "fix": "Keep download failures retryable; only downloaded empty clips get unusable-speech classification. Edge Function deployment is still required."
+    }
+  ],
+  "cleanup": [
+    "Removed unused LessonPracticeFlow model, its two self-only tests, and its structure.md reference."
+  ],
+  "optimization": [
+    "Reward events and routine history now load concurrently; concurrency is tested, production latency is not benchmarked."
+  ],
+  "validation": {
+    "baseline_flutter_tests": 556,
+    "final_flutter_tests": 582,
+    "new_flutter_tests": 28,
+    "obsolete_flutter_tests_removed": 2,
+    "flutter_analyze": "passed, no issues",
+    "deno_tests": 45,
+    "deno_entrypoint_typecheck": "passed for all three Edge Functions",
+    "python_tests": 82,
+    "python_environment": "Python 3.12, isolated uv environment with existing pinned numpy 2.2.6 and quran-transcript 0.6.1",
+    "web_build": "passed; non-fatal missing Cupertino icon-font warning",
+    "diff_check": "passed",
+    "reproductions": "12 failing lifecycle/playback cases and a failing concurrent settings creation case were reproduced before fixes."
+  },
+  "limitations": [
+    "No production deployment or database changes performed.",
+    "Database migrations and ownership checks were inspected in source; no live RLS or full migration replay was run.",
+    "No physical-device microphone or model-accuracy validation performed.",
+    "Web build warns about CupertinoIcons font; no direct app usage was found."
+  ],
+  "changed_files": [
+    "lib/features/auth/view_models/auth_view_models.dart",
+    "lib/features/family/services/family_service.dart",
+    "lib/features/family/view_models/family_view_models.dart",
+    "lib/features/family/view_models/study_planner_view_models.dart",
+    "lib/features/lessons/models/lesson_practice_flow.dart",
+    "lib/features/lessons/screens/focused_practice_screen.dart",
+    "lib/features/lessons/services/audio_recording_service.dart",
+    "lib/features/lessons/view_models/lesson_view_models.dart",
+    "structure.md",
+    "supabase/functions/assess-recitation/assessment.ts",
+    "supabase/functions/assess-recitation/assessment_test.ts",
+    "supabase/functions/assess-recitation/index.ts",
+    "test/audio_recording_service_test.dart",
+    "test/widget_test.dart",
+    "test/async_view_model_lifecycle_test.dart",
+    "test/family_settings_creation_test.dart"
+  ],
+  "audit_only_patch": "build/code-audit.patch",
+  "pre_audit_copies": "build/audit-before",
+  "logs": [
+    "build/audit-analysis.log",
+    "build/audit-flutter-final.log",
+    "build/audit-deno-tests.log",
+    "build/audit-python-complete.log",
+    "build/audit-web-build.log"
+  ]
+}

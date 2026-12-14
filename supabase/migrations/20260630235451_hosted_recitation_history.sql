@@ -1,0 +1,2 @@
+-- Hosted create_recitation_assessment was applied under this timestamp. The
+-- canonical schema migration is 20260701000000_create_recitation_assessment.sql.

@@ -1,0 +1,123 @@
+{
+  "rejected_candidates": [],
+  "flutter_validation": "Run test/lossless_image_assets_test.dart for exact engine RGBA comparison.",
+  "encoder": {
+    "pillow": "12.2.0",
+    "libwebp": "1.6.0",
+    "format": "WebP lossless",
+    "method": 6,
+    "quality": 100,
+    "exact": true
+  },
+  "pixel_comparison": "All decoded 8-bit RGBA bytes, including RGB under alpha=0",
+  "originals": "Accepted PNG retained outside the Flutter bundle. The six historical Explore candidates were superseded by original storybook illustrations, verified by tool/export_explore_storybook.py --check.",
+  "source_bytes": 1390102,
+  "output_bytes": 808010,
+  "saved_bytes": 582092,
+  "images": [
+    {
+      "source": "assets/explore/salah-postures.png",
+      "output": "assets/explore/salah-postures.webp",
+      "width": 1536,
+      "height": 1024,
+      "source_bytes": 1390102,
+      "output_bytes": 808010,
+      "saved_bytes": 582092,
+      "source_sha256": "8de4598f2082df93697532fb47597466ed6509101f11adcbdbec2dbe1f32b7cb",
+      "output_sha256": "ce2f0038a4cbee16fed3eb1dd448b13ac7841dd9bba744b0189022ede46cb9ea",
+      "rgba_sha256": "01f4d6abbcf42c9fa0cabec00403f154df47bb8ddf600182ffb2f0dc88413160",
+      "exact_rgba_match": true
+    }
+  ],
+  "deflate_level_6_comparison": {
+    "source_bytes": 1175281,
+    "output_bytes": 808216,
+    "saved_bytes": 367065
+  },
+  "historical_rejected_candidates": [
+    {
+      "source": "assets/explore/explore-beads.png",
+      "output": "assets/explore/explore-beads.webp",
+      "width": 1312,
+      "height": 1199,
+      "source_bytes": 1010830,
+      "output_bytes": 666168,
+      "saved_bytes": 344662,
+      "source_sha256": "f0db6abbaede36dcafa1b130c18e34a7538b112e8ecc12fa1c30b0a87d8fed27",
+      "output_sha256": "cb6e7b4acb0240066081ca52aa58d8b807445df2db9807bc53740502b51f2052",
+      "rgba_sha256": "c715740a838a069d9275dcbd7410913fa15f60e2f04073798726454c3f035e85",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    },
+    {
+      "source": "assets/explore/explore-dua.png",
+      "output": "assets/explore/explore-dua.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 1718882,
+      "output_bytes": 1079734,
+      "saved_bytes": 639148,
+      "source_sha256": "9835741c1f429e126161293062bd6cd96950d781013204da58e5a45ca0852954",
+      "output_sha256": "89c1a160af7ff3b9a464bf915b90d5f13b8b3c2f0df078a5bb8296279e8a7466",
+      "rgba_sha256": "c7278c76817ff472061348831dc58d378d37470efe683b4d9f7d4f11eedbddb7",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    },
+    {
+      "source": "assets/explore/explore-mosque.png",
+      "output": "assets/explore/explore-mosque.webp",
+      "width": 1312,
+      "height": 1199,
+      "source_bytes": 1275390,
+      "output_bytes": 855734,
+      "saved_bytes": 419656,
+      "source_sha256": "f12cd6f5c17ba779284bc07a4d1b23fa5b06d0b23992b6edc00b4c7519cd1c32",
+      "output_sha256": "082222c31cc80c3e977518652075ce27ca0339a97d3214731539ad40e8c9b564",
+      "rgba_sha256": "b2fe9b51db7188c5aa7c77f509b76ceb38f59817ac98553326bf381208e77539",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    },
+    {
+      "source": "assets/explore/explore-qibla.png",
+      "output": "assets/explore/explore-qibla.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 1940959,
+      "output_bytes": 1215690,
+      "saved_bytes": 725269,
+      "source_sha256": "cda6380985068ec01efbcfbdfd9e4203193358d44c1b7008c49a84ecf5a1c4f8",
+      "output_sha256": "6f9604b9378c081db895dff87691840f89a9881d430a7ff395ad9cfa3ebd694b",
+      "rgba_sha256": "2ab5f5df2907819b6750884e1c5ee1063754582a3d37b165c431647e434b9eca",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    },
+    {
+      "source": "assets/explore/explore-quran.png",
+      "output": "assets/explore/explore-quran.webp",
+      "width": 1536,
+      "height": 1024,
+      "source_bytes": 2216477,
+      "output_bytes": 1388258,
+      "saved_bytes": 828219,
+      "source_sha256": "89fa6db8ff913a86af9689cea87fd232b1cbce87b807ffeabd54fb2818962982",
+      "output_sha256": "b5bec3c5f125af66aafbae913b20462f30d48b5263e12e5f8249f7be8500c803",
+      "rgba_sha256": "c7f3e21603d94f7bc7969f66e75b42a6deebd4d3645140bb2c67120e3dcda097",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    },
+    {
+      "source": "assets/explore/explore-salah.png",
+      "output": "assets/explore/explore-salah.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 2600284,
+      "output_bytes": 1667720,
+      "saved_bytes": 932564,
+      "source_sha256": "f51bba16f1f9be2411ae367dcec70f0edec0715c7be26f8a99f4df8695ec88cc",
+      "output_sha256": "f667475043f532107830acea71e11debc1f08ff8e88cd3bf5c66e4b507f5c20f",
+      "rgba_sha256": "e7143332efd3cf74f98354d089c656dcb4d8bd2d99b45eb6997a891abe894938",
+      "exact_rgba_match": true,
+      "reason": "Rejected: Pillow decoded RGBA matches, but Flutter engine decoded raw RGBA differs. Retain original PNG bytes."
+    }
+  ]
+}

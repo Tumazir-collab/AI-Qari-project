@@ -1,0 +1,473 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "status": "deployed_verified",
+  "started_at_utc": "2026-10-15T06:43:37.341609+00:00",
+  "source_sha256": {
+    "assess-recitation/index.ts": "7ea264f2f1f7c6853216da556cc91b61374d1a792d9be3ec696c09fbbf12e182",
+    "assess-recitation/assessment.ts": "7fcc6b593cff266d5e43e54eca755f281748e9e3fa69bf13adc1b874edce4806",
+    "_shared/openai_decision.ts": "fed62a8e33d95344264d1b8ea1a33016c08c116ef49f7f4be94dff070bdf58ec",
+    "model-pronunciation/handler.ts": "b1c8255e645f3a75b8844f16e25000a79f8bc919097cd95cfc75d698c056d6aa"
+  },
+  "functions_before": [
+    {
+      "slug": "assess-recitation",
+      "version": 17,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 6,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "delete-learner",
+      "version": 3,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "database_inventory": {
+    "functions": [
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "account_capabilities()",
+        "source_hash": "bccab8eb3ddbd7ca7224572ba983e770"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": false,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "claim_recitation(uuid,uuid,uuid)",
+        "source_hash": "1be69e0094f5530189c6199bcf1c4532"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "complete_lesson_item(uuid,text,uuid)",
+        "source_hash": "ece22dbb0404f4eaee202fada6ca8e5b"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": false,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "finalize_recitation(uuid,uuid,jsonb,jsonb)",
+        "source_hash": "85459a369aacb31ed798c1754112e81f"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "prepare_recitation(uuid,uuid,text,text)",
+        "source_hash": "2204022b90ba4538234f4019dd89620a"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": true,
+        "service_execute": false,
+        "signature": "qari_private.account_capabilities()",
+        "source_hash": "78f7529ca808d58c14c13511b2d08088"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": true,
+        "service_execute": false,
+        "signature": "qari_private.complete_lesson_item(uuid,text,uuid)",
+        "source_hash": "cf0c5f9100bf631d6fb9980f094f5ad9"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": true,
+        "service_execute": false,
+        "signature": "qari_private.prepare_recitation(uuid,uuid,text,text)",
+        "source_hash": "a6631900a0b7465b7957a530ecd98564"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": true,
+        "service_execute": false,
+        "signature": "qari_private.skip_lesson_item(uuid,text)",
+        "source_hash": "24ca3fea4601bd28969e8c463513bb8b"
+      },
+      {
+        "anon_execute": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "parent_execute": true,
+        "security_definer": false,
+        "service_execute": true,
+        "signature": "skip_lesson_item(uuid,text)",
+        "source_hash": "206225a311092188b631ab31454b5c76"
+      }
+    ],
+    "migrations": [
+      "20260427000000",
+      "20260430000000",
+      "20260430010000",
+      "20260430020000",
+      "20260505000000",
+      "20260629205850",
+      "20260629205916",
+      "20260629205941",
+      "20260629210101",
+      "20260629210112",
+      "20260629210147",
+      "20260629213605",
+      "20260630000000",
+      "20260630010000",
+      "20260630235451",
+      "20260701000000",
+      "20260701223611",
+      "20260702000000",
+      "20260702010000",
+      "20260707000000",
+      "20260719090446",
+      "20260720175206",
+      "20260720175223",
+      "20260720175229",
+      "20260720175235",
+      "20260720175403",
+      "20260724103419",
+      "20260810101301",
+      "20260810101526",
+      "20260814120000",
+      "20260828063432",
+      "20260905074831",
+      "20260905075154",
+      "20260905075244",
+      "20260905090341",
+      "20260905094833",
+      "20260905194844",
+      "20260919090000",
+      "20261007093148",
+      "20261013152830",
+      "20261013163234",
+      "20261013184426",
+      "20261014120433"
+    ],
+    "recording_bucket": {
+      "allowed_mime_types": [
+        "audio/wav",
+        "audio/mpeg",
+        "audio/mp4",
+        "audio/aac",
+        "audio/webm"
+      ],
+      "file_size_limit": 10485760,
+      "public": false
+    },
+    "tables": [
+      {
+        "name": "admin_users",
+        "rls": true
+      },
+      {
+        "name": "child_checklist_items",
+        "rls": true
+      },
+      {
+        "name": "child_study_routines",
+        "rls": true
+      },
+      {
+        "name": "children",
+        "rls": true
+      },
+      {
+        "name": "family_settings",
+        "rls": true
+      },
+      {
+        "name": "learner_reward_events",
+        "rls": true
+      },
+      {
+        "name": "learner_reward_routines",
+        "rls": true
+      },
+      {
+        "name": "learning_sessions",
+        "rls": true
+      },
+      {
+        "name": "lesson_sessions",
+        "rls": true
+      },
+      {
+        "name": "makharij_rules",
+        "rls": true
+      },
+      {
+        "name": "profiles",
+        "rls": true
+      },
+      {
+        "name": "pronunciation_letter_results",
+        "rls": true
+      },
+      {
+        "name": "pronunciation_results",
+        "rls": true
+      },
+      {
+        "name": "qaida_item_progress",
+        "rls": true
+      },
+      {
+        "name": "qaida_lesson_items",
+        "rls": true
+      },
+      {
+        "name": "qaida_practice_items",
+        "rls": true
+      },
+      {
+        "name": "qaida_takhtis",
+        "rls": true
+      },
+      {
+        "name": "recitation_attempts",
+        "rls": true
+      },
+      {
+        "name": "study_plan_items",
+        "rls": true
+      },
+      {
+        "name": "study_session_checklists",
+        "rls": true
+      },
+      {
+        "name": "takhti_completions",
+        "rls": true
+      }
+    ],
+    "views": [
+      {
+        "name": "admin_assessment_activity",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_child_study_routines",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_children",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_family_settings",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_learning_activity",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_lesson_sessions",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_parent_profiles",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_pronunciation_letter_results",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_pronunciation_results",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_qaida_item_progress",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_recitation_attempts",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_study_plan_items",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "admin_takhti_completions",
+        "options": [
+          "security_invoker=true",
+          "security_barrier=true"
+        ]
+      },
+      {
+        "name": "learner_attempt_history",
+        "options": [
+          "security_invoker=true"
+        ]
+      },
+      {
+        "name": "learner_review_items",
+        "options": [
+          "security_invoker=true"
+        ]
+      },
+      {
+        "name": "learner_revision_items",
+        "options": [
+          "security_invoker=true"
+        ]
+      },
+      {
+        "name": "learner_session_history",
+        "options": [
+          "security_invoker=true"
+        ]
+      },
+      {
+        "name": "learner_skipped_items",
+        "options": [
+          "security_invoker=true"
+        ]
+      }
+    ]
+  },
+  "security_advisors": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ],
+  "missing_local_migrations": [],
+  "counts_before": {
+    "attempts": 84,
+    "completions": 0,
+    "progress": 22,
+    "results": 80,
+    "rewards": 4,
+    "sessions": 15
+  },
+  "verified_at_utc": "2026-10-15T06:44:38.812043+00:00",
+  "functions_after": [
+    {
+      "slug": "assess-recitation",
+      "version": 18,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 6,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "delete-learner",
+      "version": 3,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "counts_after": {
+    "attempts": 84,
+    "completions": 0,
+    "progress": 22,
+    "results": 80,
+    "rewards": 4,
+    "sessions": 15
+  },
+  "functional_database_tests": "passed_in_rollback",
+  "temporary_fixtures_remaining": 0,
+  "source_matches": true,
+  "schema_permissions_unchanged": true,
+  "unauthenticated_http_status": 401,
+  "real_audio_assessment_tested": false
+}

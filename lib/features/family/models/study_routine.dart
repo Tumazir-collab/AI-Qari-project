@@ -61,18 +61,6 @@ class StudyRoutineInput {
   final int sessionMinutes;
   final int reminderMinutesBefore;
 
-  Map<String, dynamic> toUpsertJson(String parentId) {
-    return {
-      'child_id': childId,
-      'parent_id': parentId,
-      'study_days': normalizedStudyDays,
-      'session_time': sessionTime,
-      'session_minutes': sessionMinutes,
-      'reminder_minutes_before': reminderMinutesBefore,
-      'is_active': true,
-    };
-  }
-
   List<int> get normalizedStudyDays {
     return studyDays.where((day) => day >= 1 && day <= 7).toSet().toList()
       ..sort();

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 
-/// A reusable icon button with consistent styling.
 class AppIconButton extends StatelessWidget {
   const AppIconButton({
     required this.icon,
@@ -24,13 +23,14 @@ class AppIconButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final iconWidget = Icon(icon, size: size.iconSize, color: _getIconColor(context));
+    final iconWidget = Icon(
+      icon,
+      size: size.iconSize,
+      color: _getIconColor(context),
+    );
 
     if (tooltip != null) {
-      return Tooltip(
-        message: tooltip!,
-        child: _buildButton(iconWidget),
-      );
+      return Tooltip(message: tooltip!, child: _buildButton(iconWidget));
     }
 
     return _buildButton(iconWidget);
@@ -42,9 +42,7 @@ class AppIconButton extends StatelessWidget {
         return IconButton(
           onPressed: onPressed,
           icon: iconWidget,
-          style: IconButton.styleFrom(
-            backgroundColor: backgroundColor,
-          ),
+          style: IconButton.styleFrom(backgroundColor: backgroundColor),
         );
       case AppIconButtonVariant.filled:
         return IconButton.filled(
@@ -58,17 +56,13 @@ class AppIconButton extends StatelessWidget {
         return IconButton.filledTonal(
           onPressed: onPressed,
           icon: iconWidget,
-          style: IconButton.styleFrom(
-            backgroundColor: backgroundColor,
-          ),
+          style: IconButton.styleFrom(backgroundColor: backgroundColor),
         );
       case AppIconButtonVariant.outlined:
         return IconButton.outlined(
           onPressed: onPressed,
           icon: iconWidget,
-          style: IconButton.styleFrom(
-            backgroundColor: backgroundColor,
-          ),
+          style: IconButton.styleFrom(backgroundColor: backgroundColor),
         );
     }
   }
@@ -80,7 +74,6 @@ class AppIconButton extends StatelessWidget {
   }
 }
 
-/// Icon button size options.
 enum AppIconButtonSize {
   small(16),
   standard(24),
@@ -91,10 +84,4 @@ enum AppIconButtonSize {
   final double iconSize;
 }
 
-/// Icon button variant options.
-enum AppIconButtonVariant {
-  standard,
-  filled,
-  filledTonal,
-  outlined,
-}
+enum AppIconButtonVariant { standard, filled, filledTonal, outlined }

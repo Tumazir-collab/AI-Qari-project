@@ -1,0 +1,28 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "migration": "20261014120433",
+  "status": "verified",
+  "migration_sha256": "ae5e0d95b81d3eeb0431ae9348bfd1d46d72f72e3505d905773ebd4874b5f386",
+  "started_at_utc": "2026-10-14T12:38:36.092977+00:00",
+  "backup_directory": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\build\\account-word-skip",
+  "database_validation": "passed_in_rollback",
+  "migration_result": [
+    {
+      "applied_version": "20261014120433",
+      "preserved_counts": {
+        "attempts": 81,
+        "completions": 0,
+        "progress": 20,
+        "results": 77,
+        "rewards": 3,
+        "sessions": 13
+      }
+    }
+  ],
+  "developer_account": "e8c48576-0571-4f38-87fe-5a09508b9087",
+  "account_capabilities": {
+    "account_type": "developer"
+  },
+  "function_sources_verified": 9,
+  "verified_at_utc": "2026-10-14T12:46:56.027519+00:00"
+}

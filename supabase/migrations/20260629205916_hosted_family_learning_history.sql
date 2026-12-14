@@ -1,0 +1,2 @@
+-- Hosted create_family_learning_foundation was applied under this timestamp.
+-- The canonical schema migration is 20260430000000_create_family_learning_foundation.sql.

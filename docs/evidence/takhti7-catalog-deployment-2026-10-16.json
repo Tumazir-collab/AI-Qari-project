@@ -1,0 +1,64 @@
+{
+  "status": "verified",
+  "verified_at_utc": "2026-10-16T15:40:55.106981+00:00",
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "migration": "20261016151038",
+  "migration_sha256": "be0875b2c56fff4b6d59c130d448cac843fa3eed555f7535e5d4fe1c29bee9d6",
+  "live_rollback_validation": "passed",
+  "before_counts": {
+    "attempts": 116,
+    "completions": 0,
+    "progress": 23,
+    "results": 106,
+    "rewards": 7,
+    "sessions": 15
+  },
+  "after_counts": {
+    "attempts": 116,
+    "completions": 0,
+    "progress": 23,
+    "results": 106,
+    "rewards": 7,
+    "sessions": 15
+  },
+  "catalog_items": 782,
+  "takhti7_items": 99,
+  "takhti7_reference_parity": true,
+  "non_takhti7_catalog_preserved": true,
+  "original_progress_preserved": 0,
+  "session_snapshots_preserved": 0,
+  "recording_snapshots_preserved": 0,
+  "history_source_verified": true,
+  "history_line_endings_normalized": true,
+  "preexisting_reference_differences": [
+    {
+      "id": "takhti_2/takhti2_page_1/r03_c05-0",
+      "takhti": 2,
+      "database_reference": "كَاف يَاء",
+      "app_model_reference": {
+        "takhti": 2,
+        "text": "كَاف أَلِف"
+      }
+    },
+    {
+      "id": "takhti_2/takhti2_page_3/r08_c04-0",
+      "takhti": 2,
+      "database_reference": "Ù„ÙŽØ§Ù… Ù…ÙÙŠÙ…",
+      "app_model_reference": {
+        "takhti": 2,
+        "text": "حَاء مِيم"
+      }
+    },
+    {
+      "id": "takhti_2/takhti2_page_3/r08_c05-0",
+      "takhti": 2,
+      "database_reference": "ØªÙŽØ§Ø¡ Ù…ÙÙŠÙ…",
+      "app_model_reference": {
+        "takhti": 2,
+        "text": "لَام مِيم"
+      }
+    }
+  ],
+  "preexisting_reference_differences_changed": false,
+  "backup_directory": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\build\\takhti7-rollout"
+}

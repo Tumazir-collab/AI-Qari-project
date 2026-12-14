@@ -1,0 +1,54 @@
+{
+  "project_ref": "gfqzpfcxjkvfubaauzvx",
+  "date": "2026-10-07",
+  "migration": "20261007093148_remove_azure_use_modal_assessments",
+  "migration_applied": true,
+  "assessment_function_version": 12,
+  "assessment_verify_jwt": true,
+  "deployed_sources_match_local": [
+    "assess-recitation/index.ts",
+    "assess-recitation/assessment.ts",
+    "model-pronunciation/handler.ts"
+  ],
+  "removed_secrets": ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION", "AZURE_SPEECH_LOCALE"],
+  "removed_function": "synthesize-reference",
+  "preserved_modal_secrets": true,
+  "database_verification": {
+    "profiles": 4,
+    "children": 10,
+    "routines": 8,
+    "attempts": 0,
+    "results": 0,
+    "item_progress": 0,
+    "completions": 0,
+    "rewards": 0,
+    "sessions": 0,
+    "future_plan_items": 307,
+    "children_not_reset": 0,
+    "active_azure_function_definitions": 0,
+    "history_security_invoker": true,
+    "client_can_finalize": false,
+    "service_can_finalize": true
+  },
+  "android": {
+    "device": "emulator-5554",
+    "package": "com.example.ai_qari_project",
+    "version_code": 2004,
+    "build_passed": true,
+    "installed_and_reopened": true,
+    "review_mode": false
+  },
+  "modal_health": {
+    "request_timeout_seconds": 20,
+    "timed_out": true,
+    "backlog": 1,
+    "runners": 0,
+    "log_at_pakistan_time": "2026-10-07 15:39:11+05:00",
+    "log_message": "Function web is waiting to be scheduled on a GPU_L4 worker; Modal is acquiring capacity."
+  },
+  "limitations": [
+    "No real learner recording was replayed or assessed after rollout.",
+    "Model readiness is awaiting Modal L4 allocation; this is distinct from the removed Azure authentication failure.",
+    "Historical storage recordings remain; SQL reset removes their assessment references."
+  ]
+}

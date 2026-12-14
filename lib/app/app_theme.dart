@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../shared/theme/index.dart';
 
 abstract final class AppTheme {
@@ -8,18 +9,29 @@ abstract final class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
-      scaffoldBackgroundColor: AppColors.authBackground,
+      scaffoldBackgroundColor: AppColors.appBackground,
       fontFamily: 'Roboto',
       appBarTheme: AppBarTheme(
-        backgroundColor: colorScheme.surface,
+        systemOverlayStyle: SystemUiOverlayStyle.dark,
+        backgroundColor: AppColors.appBackground,
         foregroundColor: AppColors.textPrimary,
         elevation: 0,
-        scrolledUnderElevation: 1,
+        centerTitle: false,
+        titleSpacing: 16,
+        titleTextStyle: const TextStyle(
+          color: AppColors.textPrimary,
+          fontSize: 20,
+          fontWeight: FontWeight.w800,
+          fontFamily: 'Roboto',
+        ),
+        scrolledUnderElevation: 0,
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: AppColors.primary,
           foregroundColor: Colors.white,
+          elevation: 2,
+          shadowColor: AppColors.primaryDark.withValues(alpha: .24),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppRadius.button),
           ),
@@ -35,9 +47,7 @@ abstract final class AppTheme {
         ),
       ),
       textButtonTheme: TextButtonThemeData(
-        style: TextButton.styleFrom(
-          foregroundColor: AppColors.primary,
-        ),
+        style: TextButton.styleFrom(foregroundColor: AppColors.primary),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
@@ -48,11 +58,11 @@ abstract final class AppTheme {
         ),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.input),
-          borderSide: BorderSide(color: AppColors.borderLight),
+          borderSide: BorderSide(color: AppColors.textHint),
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.input),
-          borderSide: BorderSide(color: AppColors.borderLight),
+          borderSide: BorderSide(color: AppColors.textHint),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.input),
@@ -71,10 +81,11 @@ abstract final class AppTheme {
       ),
       cardTheme: CardThemeData(
         color: AppColors.surfaceLight,
-        elevation: 0,
+        elevation: 2,
+        shadowColor: AppColors.primaryDark.withValues(alpha: .18),
+        surfaceTintColor: Colors.transparent,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppRadius.std),
-          side: BorderSide(color: AppColors.borderLight),
         ),
       ),
       checkboxTheme: CheckboxThemeData(
@@ -88,6 +99,13 @@ abstract final class AppTheme {
       dividerTheme: DividerThemeData(
         color: AppColors.borderLight,
         thickness: 1,
+      ),
+      sliderTheme: SliderThemeData(
+        activeTrackColor: AppColors.primary,
+        inactiveTrackColor: AppColors.skyLight,
+        thumbColor: AppColors.primary,
+        overlayColor: AppColors.primary.withValues(alpha: 0.12),
+        trackHeight: 6,
       ),
       snackBarTheme: SnackBarThemeData(
         backgroundColor: AppColors.neutral800,

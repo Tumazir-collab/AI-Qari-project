@@ -1,0 +1,16 @@
+{
+  "apk": "output/apk/AI-QARI-learner-delete-game-ui-arm64-2026-10-07.apk",
+  "size_bytes": 103293887,
+  "sha256": "99d62cba65c8cb154ec50aa43b6a07c0f76071f8ceec7f961fec3bba78704b23",
+  "package": "com.example.ai_qari_project",
+  "version_code": 4005,
+  "flutter_build_number": 2005,
+  "abis": [
+    "arm64-v8a"
+  ],
+  "same_signer_as_version_2004": true,
+  "signature_v2_verified": true,
+  "alignment_16k_verified": true,
+  "private_credential_scan_passed": true,
+  "physical_device_installation_verified": false
+}

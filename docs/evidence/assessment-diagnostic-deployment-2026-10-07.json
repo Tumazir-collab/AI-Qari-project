@@ -1,0 +1,23 @@
+{
+  "project_ref": "gfqzpfcxjkvfubaauzvx",
+  "function": "assess-recitation",
+  "version": 10,
+  "status": "ACTIVE",
+  "verify_jwt": true,
+  "deployed_source_matches": true,
+  "source_sha256": "3bf875ed2f332fcb1448acba35eb2ab5264258cbfb1ee928173b721a94ce40e8",
+  "unauthenticated_status": 401,
+  "validation": {
+    "deno_check": "passed",
+    "assessment_tests_passed": 2
+  },
+  "diagnostic_fields": [
+    "attemptId",
+    "unusable",
+    "failureStage",
+    "providerStatus",
+    "databaseCode"
+  ],
+  "recordings_replayed": false,
+  "fresh_recording_pending": true
+}

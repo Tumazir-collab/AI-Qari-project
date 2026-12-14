@@ -1,3 +1,5 @@
+import '../../../core/learning_date.dart';
+import '../../../shared/widgets/inputs/setting_stepper.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -34,12 +36,18 @@ class StudyPlannerScreen extends ConsumerStatefulWidget {
 }
 
 class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
+  final ExpansibleController _routineExpansion = ExpansibleController();
   final Set<int> _studyDays = {1, 2, 3, 4, 5};
   TimeOfDay _sessionTime = const TimeOfDay(hour: 17, minute: 0);
   double _sessionMinutes = 30;
   double _reminderMinutes = 60;
+  bool _showAllPlanItems = false;
+  int _weekOffset = 0;
+  int _selectedWeekday = LearningDate.today().weekday;
   bool _seeded = false;
   bool _loadingDefaults = false;
+  bool _saving = false;
+  String? _mutationError;
 
   void _scheduleSeedFromServer(StudyPlannerState state) {
     if (_seeded) {
@@ -97,6 +105,14 @@ class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
         _sessionMinutes = input.sessionMinutes.toDouble();
         _reminderMinutes = input.reminderMinutesBefore.toDouble();
       });
+    } catch (error) {
+      debugPrint('Could not load study routine defaults: $error');
+      if (mounted) {
+        setState(() {
+          _mutationError =
+              'Could not load saved defaults. You can still set the routine here.';
+        });
+      }
     } finally {
       if (mounted) {
         setState(() => _loadingDefaults = false);
@@ -115,11 +131,10 @@ class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
   }
 
   Future<void> _saveAndGenerate() async {
+    if (_saving) return;
     if (_studyDays.isEmpty) {
       final strings = ref.read(appStringsProvider);
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(strings.text('snackbarSelectStudyDay'))),
-      );
+      showAppMessage(context, strings.text('snackbarSelectStudyDay'));
       return;
     }
 
@@ -130,9 +145,28 @@ class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
       sessionMinutes: _sessionMinutes.round(),
       reminderMinutesBefore: _reminderMinutes.round(),
     );
-    await ref
-        .read(studyPlannerProvider(widget.childId).notifier)
-        .saveRoutineAndGeneratePlan(input);
+    setState(() {
+      _saving = true;
+      _mutationError = null;
+    });
+    try {
+      await ref
+          .read(studyPlannerProvider(widget.childId).notifier)
+          .saveRoutineAndGeneratePlan(input);
+      if (mounted) {
+        showAppMessage(context, 'Routine saved. Your plan is up to date.');
+      }
+    } catch (error) {
+      debugPrint('Could not save the study routine: $error');
+      if (mounted) {
+        setState(() {
+          _mutationError =
+              'Could not save the routine. Your selections are still here.';
+        });
+      }
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
   }
 
   @override
@@ -146,55 +180,25 @@ class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
       }
     });
 
-    return Scaffold(
-      appBar: AppBar(title: Text(strings.text('studyPlannerTitle'))),
-      body: planner.when(
-        loading: () {
-          if (planner.value != null) {
-            return _PlannerBody(
-              strings: strings,
-              state: planner.value!,
-              loadingDefaults: _loadingDefaults,
-              studyDays: _studyDays,
-              sessionTime: _sessionTime,
-              sessionMinutes: _sessionMinutes,
-              reminderMinutes: _reminderMinutes,
-              saving: true,
-              onDayToggled: _toggleDay,
-              onPickTime: _pickTime,
-              onSessionMinutesChanged: (value) =>
-                  setState(() => _sessionMinutes = value),
-              onReminderMinutesChanged: (value) =>
-                  setState(() => _reminderMinutes = value),
-              onSaveAndGenerate: _saveAndGenerate,
-            );
-          }
-          return const AppCenteredLoading();
-        },
-        error: (error, _) => AppErrorState(
-          message: error.toString(),
-          onRetry: () =>
-              ref.read(studyPlannerProvider(widget.childId).notifier).refresh(),
-        ),
-        data: (state) => _PlannerBody(
-          strings: strings,
-          state: state,
-          loadingDefaults: _loadingDefaults,
-          studyDays: _studyDays,
-          sessionTime: _sessionTime,
-          sessionMinutes: _sessionMinutes,
-          reminderMinutes: _reminderMinutes,
-          saving: false,
-          onDayToggled: _toggleDay,
-          onPickTime: _pickTime,
-          onSessionMinutesChanged: (value) =>
-              setState(() => _sessionMinutes = value),
-          onReminderMinutesChanged: (value) =>
-              setState(() => _reminderMinutes = value),
-          onSaveAndGenerate: _saveAndGenerate,
-        ),
+    return planner.when(
+      loading: () => planner.value == null
+          ? const AppPageLoading()
+          : _plan(planner.value!, strings, saving: true),
+      error: (error, _) => appSafeErrorState(
+        error: error,
+        debugContext: 'study-planner',
+        message: 'We could not load this study plan. Please try again.',
+        onRetry: () =>
+            ref.read(studyPlannerProvider(widget.childId).notifier).refresh(),
       ),
+      data: (state) => _plan(state, strings, saving: _saving),
     );
+  }
+
+  @override
+  void dispose() {
+    _routineExpansion.dispose();
+    super.dispose();
   }
 
   void _toggleDay(int day) {
@@ -219,127 +223,276 @@ class _StudyPlannerScreenState extends ConsumerState<StudyPlannerScreen> {
     return '${value.hour.toString().padLeft(2, '0')}:'
         '${value.minute.toString().padLeft(2, '0')}:00';
   }
-}
 
-class _PlannerBody extends StatelessWidget {
-  const _PlannerBody({
-    required this.strings,
-    required this.state,
-    required this.loadingDefaults,
-    required this.studyDays,
-    required this.sessionTime,
-    required this.sessionMinutes,
-    required this.reminderMinutes,
-    required this.saving,
-    required this.onDayToggled,
-    required this.onPickTime,
-    required this.onSessionMinutesChanged,
-    required this.onReminderMinutesChanged,
-    required this.onSaveAndGenerate,
-  });
+  Widget _plan(
+    StudyPlannerState state,
+    AppStrings strings, {
+    required bool saving,
+  }) {
+    final today = LearningDate.today();
+    final weekStart = LearningDate.addDays(
+      today,
+      1 - today.weekday + 7 * _weekOffset,
+    );
+    final weekEnd = LearningDate.addDays(weekStart, 7);
+    final selectedDate = LearningDate.addDays(weekStart, _selectedWeekday - 1);
+    final weekItems = state.planItems
+        .where(
+          (item) =>
+              !item.lessonDate.isBefore(weekStart) &&
+              item.lessonDate.isBefore(weekEnd),
+        )
+        .toList();
+    final visiblePlanItems = _showAllPlanItems
+        ? state.planItems
+        : weekItems
+              .where(
+                (item) => DateUtils.isSameDay(item.lessonDate, selectedDate),
+              )
+              .toList();
+    final nextItems = weekItems
+        .where((item) => item.lessonDate.isAfter(selectedDate))
+        .take(2);
 
-  final AppStrings strings;
-  final StudyPlannerState state;
-  final bool loadingDefaults;
-  final Set<int> studyDays;
-  final TimeOfDay sessionTime;
-  final double sessionMinutes;
-  final double reminderMinutes;
-  final bool saving;
-  final ValueChanged<int> onDayToggled;
-  final VoidCallback onPickTime;
-  final ValueChanged<double> onSessionMinutesChanged;
-  final ValueChanged<double> onReminderMinutesChanged;
-  final VoidCallback onSaveAndGenerate;
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.all(AppSpacing.screenPadding),
+    Widget sessionTile(StudyPlanItem item, {bool featured = false}) =>
+        _PlanItemTile(
+          strings: strings,
+          childId: state.child.id,
+          item: item,
+          featured: featured,
+          onOpenLesson: () => Navigator.of(context).pushNamed(
+            AppRoutes.lessonPreparation,
+            arguments: LessonLaunch.fromPlanItem(item),
+          ),
+        );
+    final disabled = saving || _loadingDefaults;
+    return AppScreenScaffold(
+      key: PageStorageKey('plan-${state.child.id}'),
+      scrollStorageKey: PageStorageKey('plan-scroll-${state.child.id}'),
+      title: strings.text('studyPlannerTitle'),
+      embedded: true,
+      showHeader: false,
       children: [
-        AppSectionHeaderBlock(
-          title: state.child.displayName,
-          subtitle: strings
-              .text('planningStartsFromTakhti')
-              .replaceAll('{takhti}', '${state.child.currentTakhti}'),
+        if (state.routine == null)
+          const Padding(
+            padding: EdgeInsets.only(bottom: 12),
+            child: Text('Step 3 of 3 · Set a routine'),
+          ),
+        Material(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(16),
+          clipBehavior: Clip.antiAlias,
+          child: ExpansionTile(
+            controller: _routineExpansion,
+            key: PageStorageKey(
+              'plan-routine-${state.child.id}-${state.routine == null}',
+            ),
+            initiallyExpanded: state.routine == null,
+            leading: const Icon(
+              Icons.event_repeat_rounded,
+              color: AppColors.primary,
+            ),
+            title: Text(
+              state.routine == null
+                  ? 'Create a study routine'
+                  : 'Edit study routine',
+              style: AppTextStyles.titleMedium(context),
+            ),
+            subtitle: Text(
+              state.routine == null
+                  ? 'Choose days, a time and session length'
+                  : '${state.routine!.studyDays.length} days a week · ${_parseTimeOfDay(state.routine!.sessionTime).format(context)} · ${state.routine!.sessionMinutes} min',
+            ),
+            childrenPadding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
+            children: [
+              const Divider(),
+              if (_loadingDefaults) const LinearProgressIndicator(),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: Text(
+                  'Study days',
+                  style: AppTextStyles.titleMedium(context),
+                ),
+              ),
+              const SizedBox(height: 12),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final day in _weekdayLabels(strings).entries)
+                    FilterChip(
+                      label: Text(day.value),
+                      selected: _studyDays.contains(day.key),
+                      onSelected: disabled ? null : (_) => _toggleDay(day.key),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 16),
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.schedule_rounded),
+                title: const Text('Session time (Pakistan)'),
+                subtitle: Text(
+                  _sessionTime.format(context),
+                  style: AppTextStyles.titleMedium(context),
+                ),
+                trailing: const Icon(Icons.edit_outlined),
+                onTap: disabled ? null : _pickTime,
+              ),
+              const Divider(),
+              SettingStepper(
+                label: 'Session length',
+                value: _sessionMinutes.round(),
+                min: 15,
+                max: 60,
+                step: 5,
+                unit: 'min',
+                enabled: !disabled,
+                onChanged: (value) =>
+                    setState(() => _sessionMinutes = value.toDouble()),
+              ),
+              const Divider(),
+              SettingStepper(
+                label: 'Reminder lead time',
+                value: _reminderMinutes.round(),
+                min: 0,
+                max: 180,
+                step: 30,
+                unit: 'min before',
+                enabled: !disabled,
+                onChanged: (value) =>
+                    setState(() => _reminderMinutes = value.toDouble()),
+              ),
+              const Text(
+                'Reminder preference is saved with this routine. Notifications are not enabled yet.',
+              ),
+              const SizedBox(height: 20),
+              AppButton(
+                label: state.routine == null
+                    ? 'Create routine & plan'
+                    : 'Save routine & update plan',
+                onPressed: disabled ? null : _saveAndGenerate,
+                loading: disabled,
+                fullWidth: true,
+              ),
+              if (_mutationError != null) ...[
+                const SizedBox(height: 12),
+                AppInlineError(message: _mutationError!),
+              ],
+            ],
+          ),
         ),
         const SizedBox(height: AppSpacing.sectionSpacingLarge),
-        AppSectionHeader(
-          title: strings.text('plannerStudyDays'),
-        ),
-        const SizedBox(height: AppSpacing.md),
-        Wrap(
-          spacing: AppSpacing.sm,
-          runSpacing: AppSpacing.sm,
+        Row(
           children: [
-            for (final day in _weekdayLabels(strings).entries)
-              AppFilterChip(
-                label: day.value,
-                selected: studyDays.contains(day.key),
-                onSelected: (_) => onDayToggled(day.key),
+            Expanded(
+              child: Text(
+                _showAllPlanItems
+                    ? 'All sessions'
+                    : _weekOffset == 0
+                    ? 'This week'
+                    : 'Weekly sessions',
+                style: AppTextStyles.titleLarge(context),
+              ),
+            ),
+            if (state.hasGeneratedPlan)
+              TextButton(
+                onPressed: () =>
+                    setState(() => _showAllPlanItems = !_showAllPlanItems),
+                child: Text(_showAllPlanItems ? 'Week view' : 'Full plan'),
               ),
           ],
         ),
-        const SizedBox(height: AppSpacing.lg),
-        ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: const Icon(Icons.schedule_outlined),
-          title: Text(strings.text('plannerSessionTime')),
-          subtitle: Text(sessionTime.format(context)),
-          trailing: TextButton(
-            onPressed: onPickTime,
-            child: Text(strings.text('edit')),
+        if (!_showAllPlanItems &&
+            (_weekOffset != 0 || _selectedWeekday != today.weekday))
+          Align(
+            alignment: Alignment.centerRight,
+            child: TextButton.icon(
+              onPressed: () {
+                setState(() {
+                  _weekOffset = 0;
+                  _selectedWeekday = today.weekday;
+                });
+              },
+              icon: const Icon(Icons.today_rounded),
+              label: const Text('Back to this week'),
+            ),
+          ),
+        if (!_showAllPlanItems) ...[
+          Row(
+            children: [
+              IconButton(
+                tooltip: 'Previous week',
+                onPressed: () => setState(() => _weekOffset--),
+                icon: const Icon(Icons.chevron_left),
+              ),
+              Expanded(
+                child: Text(
+                  '${MaterialLocalizations.of(context).formatMediumDate(weekStart)} – ${MaterialLocalizations.of(context).formatMediumDate(weekEnd.subtract(const Duration(days: 1)))}',
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              IconButton(
+                tooltip: 'Next week',
+                onPressed: () => setState(() => _weekOffset++),
+                icon: const Icon(Icons.chevron_right),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          PlannerWeekStrip(
+            weekStart: weekStart,
+            selectedWeekday: _selectedWeekday,
+            items: weekItems,
+            onSelected: (day) => setState(() => _selectedWeekday = day),
+          ),
+          const SizedBox(height: 20),
+          Text(
+            MaterialLocalizations.of(context).formatFullDate(selectedDate),
+            style: AppTextStyles.titleMedium(context),
+          ),
+          const SizedBox(height: 12),
+        ],
+        const Padding(
+          padding: EdgeInsets.only(bottom: 8),
+          child: Text(
+            'Dates are estimates; unfinished work carries forward.',
+            style: TextStyle(fontSize: 12, color: AppColors.textBody),
           ),
         ),
-        AppSliderField(
-          label: strings.text('plannerSessionLength'),
-          value: sessionMinutes,
-          min: 15,
-          max: 60,
-          divisions: 9,
-          suffix: strings
-              .text('plannerSessionMinutesSuffix')
-              .replaceAll('{minutes}', '${sessionMinutes.round()}'),
-          onChanged: onSessionMinutesChanged,
-        ),
-        AppSliderField(
-          label: strings.text('reminderBeforeSession'),
-          value: reminderMinutes,
-          min: 0,
-          max: 180,
-          divisions: 6,
-          suffix: strings
-              .text('reminderMinutesBeforeSuffix')
-              .replaceAll('{minutes}', '${reminderMinutes.round()}'),
-          onChanged: onReminderMinutesChanged,
-        ),
         const SizedBox(height: AppSpacing.md),
-        AppButton(
-          label: strings.text('saveRoutineGeneratePlan'),
-          onPressed: saving || loadingDefaults ? null : onSaveAndGenerate,
-          iconData: Icons.auto_awesome_motion_outlined,
-          loading: saving || loadingDefaults,
-          fullWidth: true,
-        ),
-        const SizedBox(height: AppSpacing.xxl),
-        _PlanSummary(strings: strings, state: state),
-        const SizedBox(height: AppSpacing.md),
+        if (state.hasGeneratedPlan && visiblePlanItems.isEmpty)
+          const Padding(
+            padding: EdgeInsets.all(24),
+            child: Text(
+              'No sessions on this day. Choose another day or edit your routine above.',
+            ),
+          ),
         if (!state.hasGeneratedPlan)
           AppEmptyState(
             message: strings.text('plannerNoGeneratedPlanYet'),
-            icon: Icons.calendar_today_outlined,
+            illustrationAsset: AppAssets.emptyLearning,
           )
         else
-          for (final item in state.planItems.take(24))
-            _PlanItemTile(
-              strings: strings,
-              childId: state.child.id,
-              item: item,
-              onOpenLesson: () => Navigator.of(context).pushNamed(
-                AppRoutes.lessonPreparation,
-                arguments: LessonLaunch.fromPlanItem(item),
+          for (final item in visiblePlanItems)
+            sessionTile(item, featured: !_showAllPlanItems),
+        if (!_showAllPlanItems && nextItems.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          Text('Next sessions', style: AppTextStyles.titleLarge(context)),
+          const SizedBox(height: 12),
+          for (final item in nextItems) sessionTile(item),
+        ],
+        if (state.hasGeneratedPlan)
+          ExpansionTile(
+            key: PageStorageKey('plan-overview-${state.child.id}'),
+            title: const Text('Plan overview'),
+            children: [
+              Padding(
+                padding: const EdgeInsets.all(16),
+                child: _PlanSummary(strings: strings, state: state),
               ),
-            ),
+            ],
+          ),
       ],
     );
   }
@@ -380,6 +533,122 @@ class _PlanSummary extends StatelessWidget {
   }
 }
 
+class PlannerWeekStrip extends StatelessWidget {
+  const PlannerWeekStrip({
+    required this.weekStart,
+    required this.selectedWeekday,
+    required this.items,
+    required this.onSelected,
+    super.key,
+  });
+
+  final DateTime weekStart;
+  final int selectedWeekday;
+  final List<StudyPlanItem> items;
+  final ValueChanged<int> onSelected;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, bounds) {
+      final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.5;
+      final columns = largeText
+          ? 3
+          : bounds.maxWidth < 336
+          ? 4
+          : 7;
+      final width = bounds.maxWidth / columns;
+      final localizations = MaterialLocalizations.of(context);
+      return Wrap(
+        runSpacing: 8,
+        children: [
+          for (var day = 1; day <= 7; day++)
+            SizedBox(
+              width: width,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 2),
+                child: Builder(
+                  builder: (context) {
+                    final date = LearningDate.addDays(weekStart, day - 1);
+                    final selected = day == selectedWeekday;
+                    final sessions = items
+                        .where(
+                          (item) => DateUtils.isSameDay(item.lessonDate, date),
+                        )
+                        .length;
+                    return Semantics(
+                      selected: selected,
+                      label:
+                          '${localizations.formatFullDate(date)}, $sessions ${sessions == 1 ? 'session' : 'sessions'}',
+                      button: true,
+                      excludeSemantics: true,
+                      onTap: () => onSelected(day),
+                      child: Material(
+                        color: selected ? AppColors.primary : Colors.white,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(12),
+                          side: BorderSide(
+                            color:
+                                DateUtils.isSameDay(date, LearningDate.today())
+                                ? AppColors.secondary
+                                : AppColors.borderLight,
+                          ),
+                        ),
+                        child: InkWell(
+                          key: ValueKey('plan-date-${LearningDate.iso(date)}'),
+                          onTap: () => onSelected(day),
+                          borderRadius: BorderRadius.circular(12),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(vertical: 12),
+                            child: Column(
+                              children: [
+                                Text(
+                                  localizations.narrowWeekdays[day % 7],
+                                  style: TextStyle(
+                                    color: selected
+                                        ? Colors.white
+                                        : AppColors.textBody,
+                                  ),
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  '${date.day}',
+                                  style: AppTextStyles.titleMedium(context)
+                                      .copyWith(
+                                        color: selected
+                                            ? Colors.white
+                                            : AppColors.textPrimary,
+                                      ),
+                                ),
+                                const SizedBox(height: 6),
+                                Container(
+                                  key: ValueKey(
+                                    'plan-date-dot-${LearningDate.iso(date)}',
+                                  ),
+                                  width: 6,
+                                  height: 6,
+                                  decoration: BoxDecoration(
+                                    color: sessions == 0
+                                        ? Colors.transparent
+                                        : AppColors.secondary,
+                                    shape: BoxShape.circle,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ),
+            ),
+        ],
+      );
+    },
+  );
+}
+
 enum _PlanMenuAction {
   markCompleted,
   markMissed,
@@ -398,151 +667,251 @@ IconData _planStatusIcon(StudyPlanItemStatus status) {
   };
 }
 
-Color? _planStatusIconColor(
-  BuildContext context,
-  StudyPlanItemStatus status,
-) {
+Color? _planStatusIconColor(BuildContext context, StudyPlanItemStatus status) {
   return switch (status) {
     StudyPlanItemStatus.missed => Theme.of(context).colorScheme.error,
-    StudyPlanItemStatus.completed =>
-      Theme.of(context).colorScheme.tertiary,
+    StudyPlanItemStatus.completed => Theme.of(context).colorScheme.tertiary,
     _ => null,
   };
 }
 
-class _PlanItemTile extends ConsumerWidget {
+class _PlanItemTile extends ConsumerStatefulWidget {
   const _PlanItemTile({
     required this.strings,
     required this.childId,
     required this.item,
     required this.onOpenLesson,
+    this.featured = false,
   });
 
   final AppStrings strings;
   final String childId;
   final StudyPlanItem item;
   final VoidCallback onOpenLesson;
+  final bool featured;
+
+  @override
+  ConsumerState<_PlanItemTile> createState() => _PlanItemTileState();
+}
+
+class _PlanItemTileState extends ConsumerState<_PlanItemTile> {
+  bool _updating = false;
+  String? _errorMessage;
 
   Future<void> _onMenuSelection(
     BuildContext context,
-    WidgetRef ref,
     _PlanMenuAction action,
   ) async {
-    final notifier = ref.read(studyPlannerProvider(childId).notifier);
-    switch (action) {
-      case _PlanMenuAction.markCompleted:
-        await notifier.updatePlanItemStatus(
-          itemId: item.id,
-          status: StudyPlanItemStatus.completed,
-        );
-        return;
-      case _PlanMenuAction.markMissed:
-        await notifier.updatePlanItemStatus(
-          itemId: item.id,
-          status: StudyPlanItemStatus.missed,
-        );
-        return;
-      case _PlanMenuAction.markSkipped:
-        await notifier.updatePlanItemStatus(
-          itemId: item.id,
-          status: StudyPlanItemStatus.skipped,
-        );
-        return;
-      case _PlanMenuAction.markScheduled:
-        await notifier.updatePlanItemStatus(
-          itemId: item.id,
-          status: StudyPlanItemStatus.scheduled,
-        );
-        return;
-      case _PlanMenuAction.reschedule:
-        final picked = await showDatePicker(
-          context: context,
-          initialDate: item.lessonDate,
-          firstDate: DateTime.now().subtract(const Duration(days: 365)),
-          lastDate: DateTime.now().add(const Duration(days: 365 * 2)),
-        );
-        if (picked != null && context.mounted) {
-          await notifier.reschedulePlanItemDate(
-            itemId: item.id,
-            newDate: picked,
+    if (_updating) return;
+    final notifier = ref.read(studyPlannerProvider(widget.childId).notifier);
+    setState(() {
+      _updating = true;
+      _errorMessage = null;
+    });
+    try {
+      switch (action) {
+        case _PlanMenuAction.markCompleted:
+          await notifier.updatePlanItemStatus(
+            itemId: widget.item.id,
+            status: StudyPlanItemStatus.completed,
           );
-        }
-        return;
+          return;
+        case _PlanMenuAction.markMissed:
+          await notifier.updatePlanItemStatus(
+            itemId: widget.item.id,
+            status: StudyPlanItemStatus.missed,
+          );
+          return;
+        case _PlanMenuAction.markSkipped:
+          await notifier.updatePlanItemStatus(
+            itemId: widget.item.id,
+            status: StudyPlanItemStatus.skipped,
+          );
+          return;
+        case _PlanMenuAction.markScheduled:
+          await notifier.updatePlanItemStatus(
+            itemId: widget.item.id,
+            status: StudyPlanItemStatus.scheduled,
+          );
+          return;
+        case _PlanMenuAction.reschedule:
+          final picked = await showDatePicker(
+            context: context,
+            initialDate: widget.item.lessonDate,
+            firstDate: LearningDate.today().subtract(const Duration(days: 365)),
+            lastDate: LearningDate.today().add(const Duration(days: 365 * 2)),
+          );
+          if (picked != null && context.mounted) {
+            await notifier.reschedulePlanItemDate(
+              itemId: widget.item.id,
+              newDate: picked,
+            );
+          }
+          return;
+      }
+    } catch (error) {
+      debugPrint('Could not update study plan item: $error');
+      if (mounted) {
+        setState(() {
+          _errorMessage =
+              'Could not update this lesson. The current plan is unchanged.';
+        });
+      }
+    } finally {
+      if (mounted) setState(() => _updating = false);
     }
   }
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
+    final item = widget.item;
+    final strings = widget.strings;
     final iconColor = _planStatusIconColor(context, item.status);
+    final showTime =
+        widget.featured && MediaQuery.textScalerOf(context).scale(1) <= 1.5;
+    final detail =
+        '${MaterialLocalizations.of(context).formatMediumDate(item.lessonDate)} · ${_StudyPlannerScreenState._parseTimeOfDay(item.sessionTime).format(context)} · ${item.sessionMinutes} min';
     return AppMaterialCard(
-      onTap: null,
-      child: ListTile(
-        onTap: onOpenLesson,
-        leading: Icon(
-          _planStatusIcon(item.status),
-          color: iconColor,
-        ),
-        title: Text(
-          strings.text('takhtiWithNumber').replaceAll(
-            '{number}',
-            '${item.takhtiNumber}',
-          ),
-        ),
-        subtitle: Text(
-          strings
-              .text('planItemSubtitleTemplate')
-              .replaceAll('{date}', _PlanItemTile._formatDate(item.lessonDate))
-              .replaceAll('{time}', _PlanItemTile._formatTime(item.sessionTime))
-              .replaceAll('{minutes}', '${item.sessionMinutes}')
-              + '\n${item.status.localized(strings)}',
-        ),
-        isThreeLine: true,
-        trailing: Row(
-          mainAxisSize: MainAxisSize.min,
+      onTap: _updating ? null : widget.onOpenLesson,
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            PopupMenuButton<_PlanMenuAction>(
-              onSelected: (action) => _onMenuSelection(context, ref, action),
-              itemBuilder: (context) => [
-                PopupMenuItem(
-                  value: _PlanMenuAction.markCompleted,
-                  child: Text(strings.text('plannerMarkCompleted')),
+            Row(
+              children: [
+                Container(
+                  width: showTime ? 72 : 44,
+                  constraints: const BoxConstraints(minHeight: 56),
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(
+                    color: (iconColor ?? AppColors.primary).withValues(
+                      alpha: 0.12,
+                    ),
+                    borderRadius: BorderRadius.circular(AppRadius.lg),
+                  ),
+                  child: showTime
+                      ? Text(
+                          _StudyPlannerScreenState._parseTimeOfDay(
+                            item.sessionTime,
+                          ).format(context),
+                          textAlign: TextAlign.center,
+                          style: AppTextStyles.titleMedium(context),
+                        )
+                      : Icon(
+                          _planStatusIcon(item.status),
+                          color: iconColor ?? AppColors.primary,
+                        ),
                 ),
-                PopupMenuItem(
-                  value: _PlanMenuAction.markMissed,
-                  child: Text(strings.text('plannerMarkMissed')),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        strings
+                            .text('takhtiWithNumber')
+                            .replaceAll('{number}', '${item.takhtiNumber}'),
+                        style: AppTextStyles.titleMedium(context),
+                      ),
+                      const SizedBox(height: AppSpacing.xs),
+                      Text(detail, style: AppTextStyles.bodySmall(context)),
+                      const SizedBox(height: AppSpacing.xs),
+                      _PlanStatusBadge(
+                        label: item.status.localized(strings),
+                        color: iconColor ?? AppColors.primary,
+                      ),
+                      if (_errorMessage != null) ...[
+                        const SizedBox(height: AppSpacing.xs),
+                        Text(
+                          _errorMessage!,
+                          style: AppTextStyles.bodySmall(
+                            context,
+                          ).copyWith(color: AppColors.error),
+                        ),
+                      ],
+                    ],
+                  ),
                 ),
-                PopupMenuItem(
-                  value: _PlanMenuAction.markSkipped,
-                  child: Text(strings.text('plannerMarkSkipped')),
+                PopupMenuButton<_PlanMenuAction>(
+                  tooltip: strings.text('plannerRescheduleLesson'),
+                  enabled: !_updating,
+                  onSelected: (action) => _onMenuSelection(context, action),
+                  itemBuilder: (context) => [
+                    PopupMenuItem(
+                      value: _PlanMenuAction.markCompleted,
+                      child: Text(strings.text('plannerMarkCompleted')),
+                    ),
+                    PopupMenuItem(
+                      value: _PlanMenuAction.markMissed,
+                      child: Text(strings.text('plannerMarkMissed')),
+                    ),
+                    PopupMenuItem(
+                      value: _PlanMenuAction.markSkipped,
+                      child: Text(strings.text('plannerMarkSkipped')),
+                    ),
+                    PopupMenuItem(
+                      value: _PlanMenuAction.markScheduled,
+                      child: Text(strings.text('plannerMarkScheduled')),
+                    ),
+                    PopupMenuItem(
+                      value: _PlanMenuAction.reschedule,
+                      child: Text(strings.text('plannerRescheduleLesson')),
+                    ),
+                  ],
                 ),
-                PopupMenuItem(
-                  value: _PlanMenuAction.markScheduled,
-                  child: Text(strings.text('plannerMarkScheduled')),
-                ),
-                PopupMenuItem(
-                  value: _PlanMenuAction.reschedule,
-                  child: Text(strings.text('plannerRescheduleLesson')),
+                const Icon(
+                  Icons.chevron_right_rounded,
+                  color: AppColors.textMuted,
                 ),
               ],
             ),
-            const Icon(Icons.chevron_right_rounded),
+            if (widget.featured) ...[
+              const Divider(height: 24),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  onPressed: _updating
+                      ? null
+                      : () => _onMenuSelection(
+                          context,
+                          _PlanMenuAction.reschedule,
+                        ),
+                  icon: const Icon(Icons.edit_calendar_outlined),
+                  label: Text(strings.text('plannerRescheduleLesson')),
+                ),
+              ),
+            ],
           ],
         ),
       ),
     );
   }
+}
 
-  static String _formatDate(DateTime date) {
-    final month = date.month.toString().padLeft(2, '0');
-    final day = date.day.toString().padLeft(2, '0');
-    return '${date.year}-$month-$day';
-  }
+class _PlanStatusBadge extends StatelessWidget {
+  const _PlanStatusBadge({required this.label, required this.color});
 
-  static String _formatTime(String value) {
-    final parts = value.split(':');
-    if (parts.length < 2) {
-      return value;
-    }
-    return '${parts[0]}:${parts[1]}';
+  final String label;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(AppRadius.chip),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: AppSpacing.sm,
+          vertical: AppSpacing.xs,
+        ),
+        child: Text(
+          label,
+          style: AppTextStyles.labelMedium(context).copyWith(color: color),
+        ),
+      ),
+    );
   }
 }

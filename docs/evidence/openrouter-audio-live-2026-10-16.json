@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-10-16T15:31:37.096060+00:00",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "requested_model": "google/gemini-3.6-flash",
+  "sample_item": "t7_p1_r1_i1_aa-0",
+  "source": "supplied teacher reference",
+  "audio_sha256": "4288f36ab80db940cb7583ab5f578739d07e67465e6acc4279de2e99822470de",
+  "quality": {
+    "duration_seconds": 1.21025,
+    "rms_db": -21.62,
+    "clipped_fraction": 0.0
+  },
+  "http_status": 200,
+  "returned_model": "google/gemini-3.6-flash",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 325,
+    "completion_tokens": 132,
+    "total_tokens": 457,
+    "cost": 0.00073875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 31,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00073875,
+      "upstream_inference_prompt_cost": 0.00024375,
+      "upstream_inference_completions_cost": 0.000495
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 108,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "noise_analysis": {
+    "status": "ok",
+    "method": "gemini-audio-v1",
+    "model": "google/gemini-3.6-flash",
+    "noise_score": 0,
+    "noise_level": "low",
+    "has_background_noise": false,
+    "noise_types": [],
+    "description": "No noticeable background noise."
+  },
+  "status": "passed",
+  "elapsed_seconds": 4.297
+}

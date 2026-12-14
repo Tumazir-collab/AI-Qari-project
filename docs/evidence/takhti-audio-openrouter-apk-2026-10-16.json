@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "verified_at_utc": "2026-10-16T15:45:36.333464+00:00",
+  "file": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\apk\\AI-QARI-takhti-audio-openrouter-arm64-v10028-2026-10-16.apk",
+  "package": "com.example.ai_qari_project",
+  "version_code": 10028,
+  "previous_version_code": 10027,
+  "architecture": "arm64-v8a",
+  "same_signing_certificate": true,
+  "certificate_sha256": "65e3b5a9b0bed3e1a1dfdbe263a15e32528b424b2ca453b1329f70bf413f9a7a",
+  "v2_signature": true,
+  "zipalign_16k": true,
+  "zip_integrity": true,
+  "bundled_wav_clips": 642,
+  "wav_files_verified_byte_for_byte": 642,
+  "private_openrouter_key_absent": true,
+  "env_not_bundled": true,
+  "build_uses_public_client_configuration_only": true,
+  "bytes": 99195294,
+  "sha256": "08f223fb2e0187f93b95104b8bb5a75fb275d8161bb4f7570752c799032cb0ba",
+  "physical_device_installation_tested": false
+}

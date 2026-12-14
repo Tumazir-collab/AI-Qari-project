@@ -1,0 +1,2 @@
+-- Hosted create_takhti_completions was applied under this timestamp. The
+-- canonical schema migration is 20260702010000_create_takhti_completions.sql.

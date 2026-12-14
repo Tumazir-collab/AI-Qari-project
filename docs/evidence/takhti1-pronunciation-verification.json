@@ -1,0 +1,147 @@
+{
+  "verified_at_utc": "2026-09-07T19:39:14.715797+00:00",
+  "model": "obadx/muaalem-model-v3_2",
+  "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+  "model_sha256": "6b6a2e85303d17ff0f3af5e1fc79ac83daecee409c756ddf27f0ced59393bb41",
+  "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "flutter_tests": 301,
+  "python_tests": 14,
+  "flutter_analysis": "passed",
+  "android_debug_build": "passed",
+  "web_build": "passed",
+  "hosted_database_changes": false,
+  "microphone_assessment_verified": false,
+  "near_perfect_accuracy_established": false,
+  "note": "Class labels are not teacher correctness labels. These are integration/suitability observations, not accuracy estimates.",
+  "samples": [
+    {
+      "item_id": "takhti-1-alif-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Alif/Alif_Amer_7231ea63-7798-4960-a68a-aca33dbf8960.wav",
+      "audio_sha256": "91218cd957a4bfe1f1d138de1174ab5c6fd2be5a7955fd7d7382ebe10f9406bf",
+      "verdict": "match",
+      "expected_phonemes": "ءَلِف",
+      "observed_phonemes": "ءَلِف",
+      "inference_seconds": 0.469
+    },
+    {
+      "item_id": "takhti-1-baa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Ba/Ba_Amer_262821e0-337f-4bcc-90c5-7d2dcd377bb4.wav",
+      "audio_sha256": "fa7647a5d045b3ecefbc02ea3b9275d7debc470fc98657e85ec1e45a0cd0bd28",
+      "verdict": "different",
+      "expected_phonemes": "بَاا",
+      "observed_phonemes": "بَا",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-taa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Ta/Ta_Amer_2fcabcf6-9df1-47d1-b824-658d5078d8a1.wav",
+      "audio_sha256": "a211a0b8438839c04943ac318473af3615b504f3d3e8092dca197c73bedff56a",
+      "verdict": "match",
+      "expected_phonemes": "تَاا",
+      "observed_phonemes": "تَاا",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-thaa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Tha/Tha_Amer_41631759-7ee7-4a7d-a1ae-9ccfad4e2df0.wav",
+      "audio_sha256": "9713c68053f919b330496d736432a74f0d340babd7c42075d2cd08a4b091388c",
+      "verdict": "different",
+      "expected_phonemes": "ثَاا",
+      "observed_phonemes": "سَاا",
+      "inference_seconds": 0.032
+    },
+    {
+      "item_id": "takhti-1-jeem-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Jeem/Jeem_Amer_1203aadf-7656-4714-b94e-758a77118c08.wav",
+      "audio_sha256": "5f0d92eecc5cba5686b19952f14395fb211dc22032a68119ed3c1f7c40c4d2a8",
+      "verdict": "different",
+      "expected_phonemes": "جِۦۦم",
+      "observed_phonemes": "زُۥۥر",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-haa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Hha/Hha_Amer_3cd49780-13fc-4715-9bf5-c0b0c96e58ce.wav",
+      "audio_sha256": "1c05e451f9ba066009e09a29815e718ce6f8dc13a8aa04046cb5a5e62f5b4732",
+      "verdict": "uncertain",
+      "expected_phonemes": "حَاا",
+      "observed_phonemes": "لَاا",
+      "inference_seconds": 0.047
+    },
+    {
+      "item_id": "takhti-1-khaa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Kha/Kha_Amer_8675b2ba-5013-4da5-b247-869f28bd52a3.wav",
+      "audio_sha256": "41aff2f4959f2e1d25f4d29eb68546dc0a6ca9bad163f44a788c43d82b15b1bf",
+      "verdict": "different",
+      "expected_phonemes": "خَاا",
+      "observed_phonemes": "صَ",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-daal-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Dal/Dal_Amer_cc281a78-ecea-4f4c-96bd-f53a4a3d8f72.wav",
+      "audio_sha256": "8a1fa4ca5710173579e211af874e0e8480808a27d14e9d429c366d102fd202b1",
+      "verdict": "different",
+      "expected_phonemes": "دَاال",
+      "observed_phonemes": "دَاات",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-dhaal-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/zal/Zal_Amer_3e8f94d3-3f63-4eb2-b658-eeadc6c7e5ec.wav",
+      "audio_sha256": "1bb62bf9784e345d41ef171863e3e4ac29ebff3d30a393cb8abc38c5b2587d86",
+      "verdict": "uncertain",
+      "expected_phonemes": "ذَاال",
+      "observed_phonemes": "ذَااد",
+      "inference_seconds": 0.031
+    },
+    {
+      "item_id": "takhti-1-raa-0",
+      "source": "https://huggingface.co/datasets/Aziz-snoubra/Abjad-Kids/blob/main/alphabet/Ra/Ra_Amer_32b7eab0-1e68-4c48-a356-5cfa6cc85a00.wav",
+      "audio_sha256": "c024b74cc0d5895ca6b598536bd6b78658e3c101b9ed5d2a115f46839b3910a4",
+      "verdict": "match",
+      "expected_phonemes": "رَااء",
+      "observed_phonemes": "رَااء",
+      "inference_seconds": 0.032
+    }
+  ],
+  "live_api_checks": [
+    {
+      "item_id": "takhti-1-alif-0",
+      "verdict": "match",
+      "observed_phonemes": "ءَلِف",
+      "model": "obadx/muaalem-model-v3_2",
+      "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+      "inference_seconds": 0.422
+    },
+    {
+      "item_id": "takhti-1-baa-0",
+      "verdict": "different",
+      "observed_phonemes": "ءَلِف",
+      "model": "obadx/muaalem-model-v3_2",
+      "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+      "inference_seconds": 0.063
+    }
+  ],
+  "upload_transport_fix": {
+    "verified_at_utc": "2026-09-07T19:53:15.321307+00:00",
+    "cause": "Dart chunked request lacked Content-Length required by Python endpoint",
+    "fix": "Explicit UTF-8 byte Content-Length for assessment and review",
+    "cross_language_regression": "failed before; passed after",
+    "real_dart_to_gpu_wav_bytes": 64044,
+    "flutter_tests": 302,
+    "python_tests": 16,
+    "flutter_analysis": "passed",
+    "apk_reinstalled": true
+  },
+  "browser_connection": {
+    "verified_at_utc": "2026-09-08T17:48:17.651990+00:00",
+    "service_version": "local-browser-v2",
+    "allowed_origin": "http://127.0.0.1:8766",
+    "health_status": 200,
+    "edge_record_button_enabled": true,
+    "exclusive_port_regression": "passed",
+    "python_tests": 19,
+    "microphone_recording_tested": false
+  }
+}

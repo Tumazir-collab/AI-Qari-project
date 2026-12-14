@@ -1,0 +1,16 @@
+{
+  "differences": [],
+  "catalog_items": 922,
+  "functions_compared": 29,
+  "remote_host": "db.gfqzpfcxjkvfubaauzvx.supabase.co",
+  "remote_fingerprint": "65121c78732a3ec29f10eb8e3a8b921bf8f97e699c1130b0a8d0640921fa3849",
+  "preserved_extra_columns": [
+    [
+      "children",
+      "preferred_language",
+      "text",
+      "NO",
+      "'en'::text"
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "encoding": "lossless WebP",
+  "images": [
+    {
+      "source": "assets/images/courtyard-masthead-mint.png",
+      "runtime": "assets/images/courtyard-masthead-mint.webp",
+      "source_bytes": 936941,
+      "runtime_bytes": 595482,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/courtyard-practice-frame-mint.png",
+      "runtime": "assets/images/courtyard-practice-frame-mint.webp",
+      "source_bytes": 374639,
+      "runtime_bytes": 234474,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/courtyard-lesson-art-mint.png",
+      "runtime": "assets/images/courtyard-lesson-art-mint.webp",
+      "source_bytes": 1903930,
+      "runtime_bytes": 1286454,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/family-welcome-mint.png",
+      "runtime": "assets/images/family-welcome-mint.webp",
+      "source_bytes": 2207662,
+      "runtime_bytes": 1688956,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/qaria-tumazir.png",
+      "runtime": "assets/images/qaria-tumazir.webp",
+      "source_bytes": 1279104,
+      "runtime_bytes": 754212,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/qari-mint-mark.png",
+      "runtime": "assets/images/qari-mint-mark.webp",
+      "source_bytes": 54859,
+      "runtime_bytes": 38590,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/splash-mint-mark.png",
+      "runtime": "assets/images/splash-mint-mark.webp",
+      "source_bytes": 192212,
+      "runtime_bytes": 129006,
+      "pixels_identical": true
+    },
+    {
+      "source": "assets/images/lesson-ready-mint.png",
+      "runtime": "assets/images/lesson-ready-mint.webp",
+      "source_bytes": 1556251,
+      "runtime_bytes": 1043960,
+      "pixels_identical": true
+    }
+  ],
+  "source_bytes": 8505598,
+  "runtime_bytes": 5771134
+}

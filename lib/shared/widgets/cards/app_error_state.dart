@@ -2,7 +2,16 @@ import 'package:flutter/material.dart';
 import '../buttons/index.dart';
 import '../../theme/index.dart';
 
-/// An error state display with retry action.
+Widget appSafeErrorState({
+  required Object error,
+  required String debugContext,
+  required String message,
+  required VoidCallback onRetry,
+}) {
+  debugPrint('[$debugContext] $error');
+  return AppErrorState(message: message, onRetry: onRetry);
+}
+
 class AppErrorState extends StatelessWidget {
   const AppErrorState({
     required this.message,
@@ -27,11 +36,7 @@ class AppErrorState extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              icon,
-              size: iconSize,
-              color: AppColors.error,
-            ),
+            Icon(icon, size: iconSize, color: AppColors.error),
             const SizedBox(height: AppSpacing.md),
             Text(
               message,
@@ -51,7 +56,6 @@ class AppErrorState extends StatelessWidget {
   }
 }
 
-/// A compact error display for inline use.
 class AppInlineError extends StatelessWidget {
   const AppInlineError({
     required this.message,
@@ -78,16 +82,10 @@ class AppInlineError extends StatelessWidget {
           Icon(Icons.error_outline, color: AppColors.error, size: 20),
           const SizedBox(width: AppSpacing.sm),
           Expanded(
-            child: Text(
-              message,
-              style: AppTextStyles.errorText(context),
-            ),
+            child: Text(message, style: AppTextStyles.errorText(context)),
           ),
           if (onRetry != null)
-            TextButton(
-              onPressed: onRetry,
-              child: Text(retryLabel),
-            ),
+            TextButton(onPressed: onRetry, child: Text(retryLabel)),
         ],
       ),
     );

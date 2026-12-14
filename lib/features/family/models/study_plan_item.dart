@@ -56,33 +56,4 @@ class StudyPlanItem {
       status: StudyPlanItemStatus.fromValue(json['status'] as String?),
     );
   }
-
-  static Map<String, dynamic> createJson({
-    required String routineId,
-    required String childId,
-    required String parentId,
-    required int takhtiNumber,
-    required DateTime lessonDate,
-    required String sessionTime,
-    required int sessionMinutes,
-    required int reminderMinutesBefore,
-  }) {
-    return {
-      'routine_id': routineId,
-      'child_id': childId,
-      'parent_id': parentId,
-      'takhti_number': takhtiNumber,
-      'lesson_date': _dateOnly(lessonDate),
-      'session_time': sessionTime,
-      'session_minutes': sessionMinutes,
-      'reminder_minutes_before': reminderMinutesBefore,
-      'status': StudyPlanItemStatus.scheduled.value,
-    };
-  }
-
-  static String _dateOnly(DateTime date) {
-    final month = date.month.toString().padLeft(2, '0');
-    final day = date.day.toString().padLeft(2, '0');
-    return '${date.year}-$month-$day';
-  }
 }

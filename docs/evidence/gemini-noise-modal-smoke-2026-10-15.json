@@ -1,0 +1,84 @@
+{
+  "url": "https://tumazir--ai-qari-pronunciation-review-web.modal.run",
+  "health": {
+    "ready": true,
+    "model": "obadx/muaalem-model-v3_2",
+    "service_version": "local-model-comparison-v8",
+    "browser_origins": [],
+    "noise_method": "gemini-audio-v1",
+    "noise_model": "gemini-3.6-flash",
+    "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+    "policy_version": "takhti1-letter-names-v1",
+    "device": "cuda",
+    "item_count": 10,
+    "lesson_item_count": 716,
+    "lesson_takhtis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "zipformer": {
+      "ready": true,
+      "model": "Quran-Lab/zipformer_p-arabic-v3",
+      "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+      "device": "cpu"
+    }
+  },
+  "cold_health_seconds": 48.172,
+  "muaalem_inference_seconds": 1.871,
+  "zipformer_inference_seconds": 0.157,
+  "synthetic_audio": true,
+  "authentication": true,
+  "paired_inference": true,
+  "cached_retry": true,
+  "changed_audio_rejected": true,
+  "review_saved": true,
+  "browser_origin_rejected": true,
+  "noise_advice": {
+    "status": "ok",
+    "method": "gemini-audio-v1",
+    "model": "gemini-3.6-flash",
+    "noise_score": 15,
+    "noise_level": "low",
+    "has_background_noise": true,
+    "noise_types": [
+      "hiss",
+      "handling_or_wind"
+    ],
+    "description": "Faint background hiss and slight handling noises are audible."
+  },
+  "noise_synthetic_checks": [
+    {
+      "status": "ok",
+      "method": "gemini-audio-v1",
+      "model": "gemini-3.6-flash",
+      "noise_score": 0,
+      "noise_level": "low",
+      "has_background_noise": false,
+      "noise_types": [],
+      "description": "No noticeable background noise."
+    },
+    {
+      "status": "ok",
+      "method": "gemini-audio-v1",
+      "model": "gemini-3.6-flash",
+      "noise_score": 75,
+      "noise_level": "high",
+      "has_background_noise": true,
+      "noise_types": [
+        "fan_or_hum",
+        "hiss"
+      ],
+      "description": "Strong continuous tone and background hiss are audible."
+    }
+  ],
+  "noise_cached_retry": true,
+  "noise_calibration_verified": false
+}

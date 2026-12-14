@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-07",
+  "requirements": [
+    {
+      "item": 1,
+      "result": "verified",
+      "evidence": [
+        "docs/evidence/learner-deletion-hosted-smoke.json",
+        "docs/evidence/learner-delete-apk-verification.json",
+        "tmp/learner-deletion-ui-tests.log",
+        "tmp/reference-refresh-final-checks.log"
+      ],
+      "details": "Permanent deletion endpoint active with JWT validation; owned profile and populated 13-table cascade removed, nested/orphan origin recordings absent, sibling/account retained; unauthorized requests rejected; all QA accounts cleaned."
+    },
+    {
+      "item": 2,
+      "result": "verified",
+      "evidence": [
+        ".impeccable/review/2026-10-07-request/phone-parent.png",
+        ".impeccable/review/2026-10-07-request/tablet-parent.png"
+      ],
+      "details": "Reference-style lantern greeting, compact learner information and functional actions."
+    },
+    {
+      "item": 3,
+      "result": "verified",
+      "evidence": [
+        ".impeccable/review/2026-10-07-request/phone-learn.png",
+        ".impeccable/review/2026-10-07-request/tablet-learn.png",
+        "test/learn_navigation_test.dart"
+      ],
+      "details": "Winding game-style journey, true saved mastery, current/mastered/future stages, existing previews and Continue lesson preserved."
+    },
+    {
+      "item": 4,
+      "result": "verified",
+      "evidence": [
+        ".impeccable/review/2026-10-07-request/phone-stars.png",
+        ".impeccable/review/2026-10-07-request/tablet-stars.png",
+        "test/learner_deletion_and_streak_test.dart"
+      ],
+      "details": "Flame streak design, dated saved activity, current/best planned-day streak, existing rewards and continuation."
+    },
+    {
+      "item": 5,
+      "result": "verified",
+      "evidence": [
+        ".impeccable/review/2026-10-07-request/phone-preparation.png",
+        ".impeccable/review/2026-10-07-request/tablet-preparation.png",
+        "tmp/reference-refresh-final-checks.log"
+      ],
+      "details": "Emerald/gold readiness banner, true checklist counts, large native checkboxes, locked/readiness behavior and parent editing preserved."
+    }
+  ],
+  "validation": {
+    "full_flutter_suite": "380 passed, 3 skipped before final width correction",
+    "final_affected_checks": "75 passed including deletion UI confirmation/cancel/failure/retry and shared scaffold",
+    "endpoint_checks": "7 passed",
+    "deno_check": "passed",
+    "flutter_analysis": "passed",
+    "native_captures": "12 valid; reviewer scored both requested fixes resolved",
+    "hosted_deletion": "passed",
+    "apk": "ARM64-only, version4005, signature/previous-certificate match/16KiB alignment/private-credential scan passed"
+  },
+  "limits": [
+    "Physical-device installation and parent/child usability not tested",
+    "Storage and database deletion are not one transaction; concurrent uploads during deletion unsupported as documented",
+    "Pronunciation scores in deletion smoke test are synthetic, not accuracy measurements"
+  ]
+}

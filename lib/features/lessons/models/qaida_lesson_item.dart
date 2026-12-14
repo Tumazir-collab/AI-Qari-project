@@ -1,3 +1,5 @@
+import '../../../shared/theme/qaida_huruf_colors.dart';
+
 enum QaidaLessonItemType {
   letters('letters', 'Letters'),
   words('words', 'Words'),
@@ -25,9 +27,11 @@ class QaidaLessonItem {
     required this.itemType,
     required this.arabicText,
     required this.isActive,
+    this.hurufColorGroup = QaidaColorGroup.black,
     this.transliteration,
     this.instruction,
     this.hintText,
+    this.readAsUnit = false,
   });
 
   final String id;
@@ -35,10 +39,12 @@ class QaidaLessonItem {
   final int itemOrder;
   final QaidaLessonItemType itemType;
   final String arabicText;
+  final QaidaColorGroup hurufColorGroup;
   final String? transliteration;
   final String? instruction;
   final String? hintText;
   final bool isActive;
+  final bool readAsUnit;
 
   factory QaidaLessonItem.fromJson(Map<String, dynamic> json) {
     return QaidaLessonItem(
@@ -47,6 +53,9 @@ class QaidaLessonItem {
       itemOrder: json['item_order'] as int? ?? 1,
       itemType: QaidaLessonItemType.fromValue(json['item_type'] as String?),
       arabicText: json['arabic_text'] as String? ?? '',
+      hurufColorGroup: QaidaColorGroup.fromValue(
+        json['huruf_color_group'] as String?,
+      ),
       transliteration: json['transliteration'] as String?,
       instruction: json['instruction'] as String?,
       hintText: json['hint_text'] as String?,

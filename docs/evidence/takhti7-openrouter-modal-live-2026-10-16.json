@@ -1,0 +1,184 @@
+{
+  "checked_at_utc": "2026-10-16T15:34:53.190046+00:00",
+  "endpoint": "https://tumazir--ai-qari-pronunciation-review-web.modal.run",
+  "authentication": true,
+  "health": {
+    "ready": true,
+    "model": "obadx/muaalem-model-v3_2",
+    "service_version": "local-model-comparison-v9",
+    "browser_origins": [],
+    "noise_method": "gemini-audio-v1",
+    "noise_model": "google/gemini-3.6-flash",
+    "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+    "policy_version": "takhti1-letter-names-v1",
+    "device": "cuda",
+    "item_count": 10,
+    "lesson_item_count": 782,
+    "lesson_takhtis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "zipformer": {
+      "ready": true,
+      "model": "Quran-Lab/zipformer_p-arabic-v3",
+      "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+      "device": "cpu"
+    }
+  },
+  "cold_health_seconds": 20.188,
+  "status": "passed",
+  "assessment_http_status": 200,
+  "sample_item": "t7_p1_r1_i1_ee-0",
+  "assessment_seconds": 3.765,
+  "noise_analysis": {
+    "status": "ok",
+    "method": "gemini-audio-v1",
+    "model": "google/gemini-3.6-flash",
+    "noise_score": 0,
+    "noise_level": "low",
+    "has_background_noise": false,
+    "noise_types": [],
+    "description": "No noticeable background noise."
+  },
+  "paired_inference": true,
+  "assessment_result": {
+    "verdict": "different",
+    "feedback": "The recognized sounds differ from بٖ. Say the complete letter name and try again.",
+    "expected_phonemes": "بِۦۦ",
+    "observed_phonemes": "بِۦۦۦۦ",
+    "differences": [
+      {
+        "kind": "insertion",
+        "expected": "",
+        "observed": "ۦ"
+      },
+      {
+        "kind": "insertion",
+        "expected": "",
+        "observed": "ۦ"
+      }
+    ],
+    "model_evidence": {
+      "mean_token_posterior": 0.9659,
+      "minimum_token_posterior": 0.9134
+    },
+    "mastery_eligible": false,
+    "item_id": "t7_p1_r1_i1_ee-0",
+    "label": "بٖ",
+    "tokens": [
+      {
+        "symbol": "ب",
+        "posterior": 0.9134,
+        "emission_start_seconds": 0.2,
+        "emission_end_seconds": 0.24
+      },
+      {
+        "symbol": "ِ",
+        "posterior": 0.9534,
+        "emission_start_seconds": 0.24,
+        "emission_end_seconds": 0.32
+      },
+      {
+        "symbol": "ۦ",
+        "posterior": 0.9943,
+        "emission_start_seconds": 0.32,
+        "emission_end_seconds": 0.36
+      },
+      {
+        "symbol": "ۦ",
+        "posterior": 0.9943,
+        "emission_start_seconds": 0.48,
+        "emission_end_seconds": 0.56
+      },
+      {
+        "symbol": "ۦ",
+        "posterior": 0.9908,
+        "emission_start_seconds": 0.6,
+        "emission_end_seconds": 0.68
+      },
+      {
+        "symbol": "ۦ",
+        "posterior": 0.9494,
+        "emission_start_seconds": 0.76,
+        "emission_end_seconds": 0.84
+      }
+    ],
+    "target_status": "provisional",
+    "audio_quality": {
+      "duration_seconds": 1.4,
+      "rms_db": -25.23,
+      "clipped_fraction": 0.0
+    },
+    "model": "obadx/muaalem-model-v3_2",
+    "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+    "policy_version": "takhti1-10-review-targets-v1",
+    "inference_seconds": 2.052,
+    "timing_status": "CTC emission evidence only; harakat duration is not certified",
+    "zipformer": {
+      "verdict": "uncertain",
+      "feedback": "Zipformer did not recognize clear sounds. Please record again.",
+      "expected_phonemes": "بِۦۦ",
+      "observed_phonemes": "",
+      "differences": [
+        {
+          "kind": "omission",
+          "expected": "ب",
+          "observed": ""
+        },
+        {
+          "kind": "omission",
+          "expected": "ِ",
+          "observed": ""
+        },
+        {
+          "kind": "omission",
+          "expected": "ۦ",
+          "observed": ""
+        },
+        {
+          "kind": "omission",
+          "expected": "ۦ",
+          "observed": ""
+        }
+      ],
+      "target_status": "provisional",
+      "confidence_status": "Not calibrated for Qaida or children; experimental sound comparison only.",
+      "mastery_eligible": false,
+      "status": "ok",
+      "model": "Quran-Lab/zipformer_p-arabic-v3",
+      "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+      "experimental": true,
+      "item_id": "t7_p1_r1_i1_ee-0",
+      "tokens": [],
+      "audio_quality": {
+        "duration_seconds": 1.4,
+        "rms_db": -25.23,
+        "clipped_fraction": 0.0
+      },
+      "device": "cpu",
+      "inference_seconds": 0.155,
+      "timing_status": "CTC emission evidence only; harakat duration is not certified"
+    },
+    "noise_analysis": {
+      "status": "ok",
+      "method": "gemini-audio-v1",
+      "model": "google/gemini-3.6-flash",
+      "noise_score": 0,
+      "noise_level": "low",
+      "has_background_noise": false,
+      "noise_types": [],
+      "description": "No noticeable background noise."
+    },
+    "attempt_id": "0f111cd5-d020-42d9-950d-7a6653036430",
+    "recovered": false
+  },
+  "cached_retry": true
+}

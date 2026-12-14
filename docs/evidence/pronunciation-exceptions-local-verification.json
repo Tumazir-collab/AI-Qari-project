@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-14",
+  "verified_at_utc": "2026-10-13T19:06:15.248888+00:00",
+  "status": "deployed_verified_apk_ready",
+  "exception_score": 70,
+  "exception_provider": "app_exception",
+  "exception_rules": [
+    "thaa-seen",
+    "yeh-forms"
+  ],
+  "exception_api_calls": 0,
+  "exact_match_bypass_preserved": true,
+  "removed_ui_lines": 4,
+  "validation": {
+    "flutter_tests_passed": 534,
+    "flutter_tests_skipped": 3,
+    "flutter_analysis_issues": 0,
+    "deno_tests_passed": 32,
+    "edge_function_typecheck": "passed",
+    "database_harnesses": [
+      "verify_openai_decision.mjs",
+      "verify_learning_reliability.mjs",
+      "verify_modal_migration.mjs"
+    ],
+    "database_checks": "passed",
+    "live_read_only_score_cases": 11,
+    "new_security_findings": 0,
+    "whitespace_check": "passed"
+  },
+  "deployment_evidence": "docs/evidence/pronunciation-exceptions-deployment.json",
+  "apk_evidence": "docs/evidence/pronunciation-exceptions-apk-verification.json",
+  "apk": "output/apk/AI-QARI-exceptions-arm64-v8024-2026-10-14.apk",
+  "apk_sha256": "76fa699fdc51ecae699cdd7c7f88118ef4453313bf5483efc46453e2eb40284e",
+  "existing_record_counts_unchanged": true,
+  "physical_device_tested": false,
+  "authenticated_audio_assessment_tested": false
+}

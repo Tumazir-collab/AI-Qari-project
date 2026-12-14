@@ -1,15 +1,8 @@
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 
-/// Button variants for consistent styling throughout the app.
-enum AppButtonVariant {
-  filled,
-  filledTonal,
-  outlined,
-  text,
-}
+enum AppButtonVariant { filled, filledTonal, outlined, text }
 
-/// A reusable button component with consistent styling and variants.
 class AppButton extends StatelessWidget {
   const AppButton({
     required this.label,
@@ -43,9 +36,9 @@ class AppButton extends StatelessWidget {
 
     switch (variant) {
       case AppButtonVariant.filled:
-        return SizedBox(
+        return Container(
           width: fullWidth ? double.infinity : null,
-          height: size.height,
+          constraints: BoxConstraints(minHeight: size.height),
           child: FilledButton(
             onPressed: loading ? null : onPressed,
             style: buttonStyle,
@@ -53,9 +46,9 @@ class AppButton extends StatelessWidget {
           ),
         );
       case AppButtonVariant.filledTonal:
-        return SizedBox(
+        return Container(
           width: fullWidth ? double.infinity : null,
-          height: size.height,
+          constraints: BoxConstraints(minHeight: size.height),
           child: FilledButton.tonal(
             onPressed: loading ? null : onPressed,
             style: buttonStyle,
@@ -63,9 +56,9 @@ class AppButton extends StatelessWidget {
           ),
         );
       case AppButtonVariant.outlined:
-        return SizedBox(
+        return Container(
           width: fullWidth ? double.infinity : null,
-          height: size.height,
+          constraints: BoxConstraints(minHeight: size.height),
           child: OutlinedButton(
             onPressed: loading ? null : onPressed,
             style: buttonStyle,
@@ -73,9 +66,9 @@ class AppButton extends StatelessWidget {
           ),
         );
       case AppButtonVariant.text:
-        return SizedBox(
+        return Container(
           width: fullWidth ? double.infinity : null,
-          height: size.height,
+          constraints: BoxConstraints(minHeight: size.height),
           child: TextButton(
             onPressed: loading ? null : onPressed,
             style: buttonStyle,
@@ -92,67 +85,37 @@ class AppButton extends StatelessWidget {
         height: size.iconSize,
         child: CircularProgressIndicator(
           strokeWidth: 2.5,
-          color: variant == AppButtonVariant.filled ? Colors.white : AppColors.primary,
+          color: variant == AppButtonVariant.filled
+              ? Colors.white
+              : AppColors.primary,
         ),
       );
     }
-
-    if (trailingIcon != null) {
-      return Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        mainAxisSize: fullWidth ? MainAxisSize.max : MainAxisSize.min,
-        children: [
-          Flexible(
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                label,
-                maxLines: 1,
-                style: TextStyle(
-                  fontWeight: FontWeight.w900,
-                  color: variant == AppButtonVariant.filled ? Colors.white : AppColors.primary,
-                ),
-              ),
-            ),
-          ),
-          const SizedBox(width: AppSpacing.buttonIconSpacing),
-          trailingIcon!,
-        ],
-      );
-    }
-
-    if (leadingIcon != null || iconData != null || icon != null) {
-      return Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        mainAxisSize: fullWidth ? MainAxisSize.max : MainAxisSize.min,
-        children: [
-          leadingIcon ?? Icon(iconData ?? icon as IconData?, size: size.iconSize),
-          if (leadingIcon != null || iconData != null || icon != null)
-            const SizedBox(width: AppSpacing.buttonSpacing),
-          Flexible(
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                label,
-                maxLines: 1,
-                style: TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color: variant == AppButtonVariant.filled ? Colors.white : AppColors.primary,
-                ),
-              ),
-            ),
-          ),
-        ],
-      );
-    }
-
-    return Text(
+    final leading =
+        leadingIcon ??
+        icon ??
+        (iconData == null ? null : Icon(iconData, size: size.iconSize));
+    final text = Text(
       label,
-      maxLines: 1,
-      style: TextStyle(
-        fontWeight: FontWeight.w700,
-        color: variant == AppButtonVariant.filled ? Colors.white : AppColors.primary,
-      ),
+      textAlign: TextAlign.center,
+      softWrap: true,
+      style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+    );
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 12),
+      child: leading == null && trailingIcon == null
+          ? text
+          : Wrap(
+              alignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 8,
+              runSpacing: 4,
+              children: [
+                if (leading != null) leading,
+                text,
+                if (trailingIcon != null) trailingIcon!,
+              ],
+            ),
     );
   }
 
@@ -162,24 +125,26 @@ class AppButton extends StatelessWidget {
         return FilledButton.styleFrom(
           backgroundColor: AppColors.primary,
           foregroundColor: Colors.white,
-          elevation: 8,
-          shadowColor: AppColors.shadowDefault.withValues(alpha: 0.32),
+          elevation: 2,
+          shadowColor: AppColors.primaryDark.withValues(alpha: 0.28),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppRadius.authButton),
           ),
-        );
+        ).copyWith(elevation: _raisedElevation);
       case AppButtonVariant.filledTonal:
         return FilledButton.styleFrom(
-          backgroundColor: AppColors.primaryContainer,
+          backgroundColor: AppColors.appBackground,
           foregroundColor: AppColors.primaryDark,
+          elevation: 2,
+          shadowColor: AppColors.primaryDark.withValues(alpha: 0.18),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppRadius.button),
           ),
-        );
+        ).copyWith(elevation: _raisedElevation);
       case AppButtonVariant.outlined:
         return OutlinedButton.styleFrom(
           foregroundColor: AppColors.primary,
-          side: BorderSide(color: AppColors.borderDefault),
+          side: const BorderSide(color: AppColors.primary, width: 1.2),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppRadius.button),
           ),
@@ -193,12 +158,27 @@ class AppButton extends StatelessWidget {
         );
     }
   }
+
+  static final _raisedElevation = WidgetStateProperty.resolveWith<double>((
+    states,
+  ) {
+    if (states.contains(WidgetState.disabled)) {
+      return 0;
+    }
+    if (states.contains(WidgetState.pressed)) {
+      return 1;
+    }
+    if (states.contains(WidgetState.hovered) ||
+        states.contains(WidgetState.focused)) {
+      return 4;
+    }
+    return 2;
+  });
 }
 
-/// Button size options.
 enum AppButtonSize {
-  small(40, 16),
-  standard(62, 24),
+  small(48, 20),
+  standard(56, 24),
   large(70, 28);
 
   const AppButtonSize(this.height, this.iconSize);
@@ -207,7 +187,6 @@ enum AppButtonSize {
   final double iconSize;
 }
 
-/// A specialized primary button with trailing arrow icon for auth screens.
 class AppPrimaryAuthButton extends StatelessWidget {
   const AppPrimaryAuthButton({
     required this.label,
@@ -221,58 +200,11 @@ class AppPrimaryAuthButton extends StatelessWidget {
   final bool loading;
 
   @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: double.infinity,
-      height: AppButtonSize.standard.height,
-      child: FilledButton(
-        onPressed: loading ? null : onPressed,
-        style: FilledButton.styleFrom(
-          backgroundColor: AppColors.primary,
-          foregroundColor: Colors.white,
-          elevation: 8,
-          shadowColor: AppColors.shadowDefault.withValues(alpha: 0.32),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(AppRadius.authButton),
-          ),
-        ),
-        child: loading
-            ? const SizedBox(
-                width: 24,
-                height: 24,
-                child: CircularProgressIndicator(
-                  strokeWidth: 2.5,
-                  color: Colors.white,
-                ),
-              )
-            : Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Flexible(
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Text(
-                        label,
-                        maxLines: 1,
-                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w900,
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: AppSpacing.buttonIconSpacing),
-                  const CircleAvatar(
-                    radius: AppRadius.avatarSmall,
-                    backgroundColor: Colors.white,
-                    child: Icon(
-                      Icons.arrow_forward_rounded,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                ],
-              ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => AppButton(
+    label: label,
+    onPressed: onPressed,
+    loading: loading,
+    fullWidth: true,
+    trailingIcon: const Icon(Icons.arrow_forward_rounded),
+  );
 }

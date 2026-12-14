@@ -1,0 +1,30 @@
+{
+  "version": 10042,
+  "created": "2026-10-23",
+  "assets": [
+    {
+      "name": "duas",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-6c677e87-1b79-40d0-9ba2-714800442ae2.png",
+      "asset": "assets/explore/explore-dua.png",
+      "prompt": "Use case: stylized-concept. Asset type: one small 3D illustration for a Daily Duas card inside an Islamic learning app. Create a pair of naturally cupped hands held together in the gesture of making dua, viewed from a gentle three-quarter angle. Natural warm medium skin, exactly five fingers per hand with believable anatomy, fingers together and gently bent, palms upward, modest off-white sleeve cuffs with restrained emerald trim. Style: polished painterly 3D product illustration, softly rounded natural forms, matte satin surfaces, subtle texture, soft upper-left studio light and natural self-shading. Match companion emerald prayer beads with warm gold spacers: calm deep emerald #126B5B/#0B4E42, ivory and muted warm gold #D9A441. Composition: one centered isolated object group, nearly square, fill about 82% of canvas, recognizable at 72 pixels. Genuine transparent background. No text, lettering, Arabic, logo, watermark, border, base, scenery, mosque or separate ground-shadow patch. Original tasteful asset, not a UI mockup.",
+      "mode": "built-in image_gen",
+      "transparent_background": true
+    },
+    {
+      "name": "qibla",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-e8cbe1ef-1a6e-4044-ba0b-18245a40f08d.png",
+      "asset": "assets/explore/explore-qibla.png",
+      "prompt": "Use case: stylized-concept. Asset type: one small 3D illustration for a Qibla direction card inside an Islamic learning app. Create an elegant three-dimensional navigation compass with a deep emerald casing, soft ivory dial, restrained muted gold rim and one clear emerald-and-gold needle. At its center, a very small simple black-and-gold Kaaba cube motif makes its Islamic direction purpose recognizable. Use unlabeled simple tick marks; no cardinal letters, no numbers, no Arabic, no logos. Style: polished painterly 3D product illustration, gently rounded forms, matte satin materials with subtle texture, softly shaded under upper-left studio light. Palette #126B5B/#0B4E42, pale mint, ivory and muted warm gold #D9A441; calm rather than shiny or oversaturated. Composition: single centered isolated compact object, three-quarter overhead perspective, square layout, fill about 82% of canvas, readable at 72 pixels. Genuine transparent background with clean edges. No scenery, base, text, watermark, border, mosque or separate ground-shadow patch. Original companion to emerald-and-gold 3D prayer beads.",
+      "mode": "built-in image_gen",
+      "transparent_background": true
+    },
+    {
+      "name": "salah",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a1556f-0565-78b0-acb1-e194082f30a2\\exec-eb912ba2-ad2e-4226-96d3-a0d077157306.png",
+      "asset": "assets/explore/explore-salah.png",
+      "prompt": "Use case: stylized-concept. Asset type: one small 3D illustration for a Salah step-by-step card inside an Islamic learning app. Create one clearly recognizable unrolled Islamic prayer mat (sajjadah), deep muted emerald fabric with soft sage and ivory borders, restrained thin warm gold trim, small neat ivory tassels, and a single gently curled corner to show soft textile depth. Keep the center plain, with only a quiet geometric border: no mosque, buildings, arch silhouette, sacred text or writing. Three-quarter overhead perspective, compact diagonal arrangement, centered and isolated in a nearly square composition, fill 82% of canvas. Style: polished painterly 3D product illustration, matte woven fabric with subtle texture, rounded soft edges, gentle upper-left studio light and natural self shading, matching emerald prayer beads with gold spacers. Palette deep emerald #126B5B/#0B4E42, sage, ivory and muted gold #D9A441. Genuine transparent background. No person, text, Arabic, logos, watermark, frame, scenery, platform or separate ground-shadow patch. A prayer-related object, not a mosque.",
+      "mode": "built-in image_gen",
+      "transparent_background": true
+    }
+  ]
+}

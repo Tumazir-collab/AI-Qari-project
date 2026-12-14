@@ -1,0 +1,332 @@
+AI.QARI | 2026-12-12 | before = f0868bb | after = local changes
+PERF_ENTRY index cold snapshot elapsed_ms requests
+PERF_PRACTICE index cold list_ms elapsed_ms requests
+PERF_SCROLL pass elapsed_ms median_us p95_us
+
+[web after-1]
+PERF_ENTRY 0 true true 1153 10
+PERF_ENTRY 1 false true 473 9
+PERF_PRACTICE 2 true 117 436 6
+PERF_PRACTICE 3 false 113 276 4
+PERF_ENTRY 4 true true 498 10
+PERF_ENTRY 5 false true 439 9
+PERF_PRACTICE 6 true 120 367 6
+PERF_PRACTICE 7 false 104 253 4
+PERF_ENTRY 8 true true 492 10
+PERF_ENTRY 9 false true 420 9
+PERF_PRACTICE 10 true 92 322 6
+PERF_PRACTICE 11 false 101 250 4
+PERF_ENTRY 12 true true 467 10
+PERF_ENTRY 13 false true 399 9
+PERF_PRACTICE 14 true 90 310 6
+PERF_PRACTICE 15 false 86 239 4
+PERF_ENTRY 16 true true 494 10
+PERF_ENTRY 17 false true 386 9
+PERF_PRACTICE 18 true 100 327 6
+PERF_PRACTICE 19 false 93 248 4
+PERF_ENTRY 20 true true 484 10
+PERF_ENTRY 21 false true 406 9
+PERF_PRACTICE 22 true 97 318 6
+PERF_PRACTICE 23 false 89 245 4
+PERF_ENTRY 24 true true 483 10
+PERF_ENTRY 25 false true 403 9
+PERF_PRACTICE 26 true 105 329 6
+PERF_PRACTICE 27 false 95 252 4
+PERF_ENTRY 28 true true 518 10
+PERF_ENTRY 29 false true 449 9
+PERF_PRACTICE 30 true 98 341 6
+PERF_PRACTICE 31 false 121 300 4
+visit=1 query=mercy results=144 ms=149
+visit=1 query=الرحمن results=48 ms=119
+visit=1 query=2:255 results=1 ms=20
+visit=2 query=mercy results=144 ms=118
+visit=2 query=الرحمن results=48 ms=99
+visit=2 query=2:255 results=1 ms=31
+visit=3 query=mercy results=144 ms=116
+visit=3 query=الرحمن results=48 ms=105
+visit=3 query=2:255 results=1 ms=21
+visit=4 query=mercy results=144 ms=113
+visit=4 query=الرحمن results=48 ms=107
+visit=4 query=2:255 results=1 ms=20
+visit=5 query=mercy results=144 ms=128
+visit=5 query=الرحمن results=48 ms=109
+visit=5 query=2:255 results=1 ms=16
+visit=6 query=mercy results=144 ms=126
+visit=6 query=الرحمن results=48 ms=122
+visit=6 query=2:255 results=1 ms=19
+visit=7 query=mercy results=144 ms=119
+visit=7 query=الرحمن results=48 ms=121
+visit=7 query=2:255 results=1 ms=21
+visit=8 query=mercy results=144 ms=116
+visit=8 query=الرحمن results=48 ms=109
+visit=8 query=2:255 results=1 ms=18
+
+[web before-1]
+PERF_ENTRY 0 true true 1557 10
+PERF_ENTRY 1 false true 649 9
+PERF_PRACTICE 2 true 265 708 7
+PERF_PRACTICE 3 false 182 429 5
+PERF_ENTRY 4 true true 553 10
+PERF_ENTRY 5 false true 488 9
+PERF_PRACTICE 6 true 207 592 7
+PERF_PRACTICE 7 false 200 438 5
+PERF_ENTRY 8 true true 534 10
+PERF_ENTRY 9 false true 447 9
+PERF_PRACTICE 10 true 171 540 7
+PERF_PRACTICE 11 false 200 438 5
+PERF_ENTRY 12 true true 594 10
+PERF_ENTRY 13 false true 502 9
+PERF_PRACTICE 14 true 178 562 7
+PERF_PRACTICE 15 false 198 451 5
+PERF_ENTRY 16 true true 566 10
+PERF_ENTRY 17 false true 491 9
+PERF_PRACTICE 18 true 188 570 7
+PERF_PRACTICE 19 false 183 429 5
+PERF_ENTRY 20 true true 564 10
+PERF_ENTRY 21 false true 440 9
+PERF_PRACTICE 22 true 161 534 7
+PERF_PRACTICE 23 false 178 405 5
+PERF_ENTRY 24 true true 489 10
+PERF_ENTRY 25 false true 419 9
+PERF_PRACTICE 26 true 179 543 7
+PERF_PRACTICE 27 false 167 387 5
+PERF_ENTRY 28 true true 498 10
+PERF_ENTRY 29 false true 431 9
+PERF_PRACTICE 30 true 162 519 7
+PERF_PRACTICE 31 false 176 401 5
+visit=1 query=mercy results=144 ms=280
+visit=1 query=الرحمن results=48 ms=279
+visit=1 query=2:255 results=1 ms=277
+visit=2 query=mercy results=144 ms=283
+visit=2 query=الرحمن results=48 ms=274
+visit=2 query=2:255 results=1 ms=281
+visit=3 query=mercy results=144 ms=281
+visit=3 query=الرحمن results=48 ms=271
+visit=3 query=2:255 results=1 ms=263
+visit=4 query=mercy results=144 ms=270
+visit=4 query=الرحمن results=48 ms=269
+visit=4 query=2:255 results=1 ms=260
+visit=5 query=mercy results=144 ms=271
+visit=5 query=الرحمن results=48 ms=264
+visit=5 query=2:255 results=1 ms=274
+visit=6 query=mercy results=144 ms=272
+visit=6 query=الرحمن results=48 ms=283
+visit=6 query=2:255 results=1 ms=261
+visit=7 query=mercy results=144 ms=282
+visit=7 query=الرحمن results=48 ms=271
+visit=7 query=2:255 results=1 ms=260
+visit=8 query=mercy results=144 ms=284
+visit=8 query=الرحمن results=48 ms=288
+visit=8 query=2:255 results=1 ms=263
+
+[web before-2]
+PERF_ENTRY 0 true true 1120 10
+PERF_ENTRY 1 false true 549 9
+PERF_PRACTICE 2 true 231 624 7
+PERF_PRACTICE 3 false 185 405 5
+PERF_ENTRY 4 true true 497 10
+PERF_ENTRY 5 false true 443 9
+PERF_PRACTICE 6 true 164 524 7
+PERF_PRACTICE 7 false 174 392 5
+PERF_ENTRY 8 true true 483 10
+PERF_ENTRY 9 false true 441 9
+PERF_PRACTICE 10 true 165 533 7
+PERF_PRACTICE 11 false 177 386 5
+PERF_ENTRY 12 true true 484 10
+PERF_ENTRY 13 false true 419 9
+PERF_PRACTICE 14 true 165 517 7
+PERF_PRACTICE 15 false 164 403 5
+PERF_ENTRY 16 true true 478 10
+PERF_ENTRY 17 false true 404 9
+PERF_PRACTICE 18 true 166 529 7
+PERF_PRACTICE 19 false 168 386 5
+PERF_ENTRY 20 true true 488 10
+PERF_ENTRY 21 false true 433 9
+PERF_PRACTICE 22 true 154 500 7
+PERF_PRACTICE 23 false 160 384 5
+PERF_ENTRY 24 true true 488 10
+PERF_ENTRY 25 false true 415 9
+PERF_PRACTICE 26 true 174 535 7
+PERF_PRACTICE 27 false 161 382 5
+PERF_ENTRY 28 true true 496 10
+PERF_ENTRY 29 false true 405 9
+PERF_PRACTICE 30 true 165 517 7
+PERF_PRACTICE 31 false 164 388 5
+visit=1 query=mercy results=144 ms=296
+visit=1 query=الرحمن results=48 ms=267
+visit=1 query=2:255 results=1 ms=286
+visit=2 query=mercy results=144 ms=279
+visit=2 query=الرحمن results=48 ms=275
+visit=2 query=2:255 results=1 ms=265
+visit=3 query=mercy results=144 ms=291
+visit=3 query=الرحمن results=48 ms=265
+visit=3 query=2:255 results=1 ms=269
+visit=4 query=mercy results=144 ms=278
+visit=4 query=الرحمن results=48 ms=266
+visit=4 query=2:255 results=1 ms=260
+visit=5 query=mercy results=144 ms=281
+visit=5 query=الرحمن results=48 ms=281
+visit=5 query=2:255 results=1 ms=292
+visit=6 query=mercy results=144 ms=287
+visit=6 query=الرحمن results=48 ms=274
+visit=6 query=2:255 results=1 ms=279
+visit=7 query=mercy results=144 ms=292
+visit=7 query=الرحمن results=48 ms=270
+visit=7 query=2:255 results=1 ms=276
+visit=8 query=mercy results=144 ms=296
+visit=8 query=الرحمن results=48 ms=266
+visit=8 query=2:255 results=1 ms=271
+
+[web after-2]
+PERF_ENTRY 0 true true 1392 10
+PERF_ENTRY 1 false true 654 9
+PERF_PRACTICE 2 true 141 487 6
+PERF_PRACTICE 3 false 114 295 4
+PERF_ENTRY 4 true true 548 10
+PERF_ENTRY 5 false true 494 9
+PERF_PRACTICE 6 true 122 370 6
+PERF_PRACTICE 7 false 122 302 4
+PERF_ENTRY 8 true true 516 10
+PERF_ENTRY 9 false true 458 9
+PERF_PRACTICE 10 true 99 354 6
+PERF_PRACTICE 11 false 117 283 4
+PERF_ENTRY 12 true true 516 10
+PERF_ENTRY 13 false true 421 9
+PERF_PRACTICE 14 true 102 375 6
+PERF_PRACTICE 15 false 107 320 4
+PERF_ENTRY 16 true true 577 10
+PERF_ENTRY 17 false true 480 9
+PERF_PRACTICE 18 true 126 365 6
+PERF_PRACTICE 19 false 116 279 4
+PERF_ENTRY 20 true true 512 10
+PERF_ENTRY 21 false true 448 9
+PERF_PRACTICE 22 true 117 350 6
+PERF_PRACTICE 23 false 111 306 4
+PERF_ENTRY 24 true true 562 10
+PERF_ENTRY 25 false true 436 9
+PERF_PRACTICE 26 true 118 361 6
+PERF_PRACTICE 27 false 97 282 4
+PERF_ENTRY 28 true true 517 10
+PERF_ENTRY 29 false true 449 9
+PERF_PRACTICE 30 true 111 369 6
+PERF_PRACTICE 31 false 126 311 4
+visit=1 query=mercy results=144 ms=134
+visit=1 query=الرحمن results=48 ms=135
+visit=1 query=2:255 results=1 ms=24
+visit=2 query=mercy results=144 ms=134
+visit=2 query=الرحمن results=48 ms=118
+visit=2 query=2:255 results=1 ms=22
+visit=3 query=mercy results=144 ms=132
+visit=3 query=الرحمن results=48 ms=112
+visit=3 query=2:255 results=1 ms=18
+visit=4 query=mercy results=144 ms=107
+visit=4 query=الرحمن results=48 ms=110
+visit=4 query=2:255 results=1 ms=20
+visit=5 query=mercy results=144 ms=113
+visit=5 query=الرحمن results=48 ms=120
+visit=5 query=2:255 results=1 ms=18
+visit=6 query=mercy results=144 ms=128
+visit=6 query=الرحمن results=48 ms=99
+visit=6 query=2:255 results=1 ms=16
+visit=7 query=mercy results=144 ms=115
+visit=7 query=الرحمن results=48 ms=119
+visit=7 query=2:255 results=1 ms=20
+visit=8 query=mercy results=144 ms=111
+visit=8 query=الرحمن results=48 ms=114
+visit=8 query=2:255 results=1 ms=16
+
+[web scrollbefore-1]
+PERF_SCROLL 0 639 700.5 1101
+PERF_SCROLL 1 521 900 1199
+PERF_SCROLL 2 536 900 1301
+PERF_SCROLL 3 558 901 1299
+
+[web scrollafter-1]
+PERF_SCROLL 0 636 900 2701
+PERF_SCROLL 1 510 801 2600
+PERF_SCROLL 2 507 799 2400
+PERF_SCROLL 3 565 801 2400
+
+[web scrollafter-2]
+PERF_SCROLL 0 743 1099 3400
+PERF_SCROLL 1 541 801 2500
+PERF_SCROLL 2 545 900.5 2500
+PERF_SCROLL 3 516 799 2299
+
+[web scrollbefore-2]
+PERF_SCROLL 0 705 1049.5 1701
+PERF_SCROLL 1 500 700 901
+PERF_SCROLL 2 503 799 1100
+PERF_SCROLL 3 507 899.5 1100
+
+[host before-1]
+PROFILE learn_mount n=20 median_us=46718.5 p95_us=62326
+PROFILE mounted_nodes=16
+PROFILE learn_scroll n=120 median_us=874.0 p95_us=1969
+PROFILE reader_mount n=20 median_us=103095.5 p95_us=152326
+PROFILE shuffle n=200 median_us=139.5 p95_us=266
+PROFILE puzzle_slide n=200 median_us=4066.0 p95_us=8671
+PROFILE puzzle_move n=20 median_us=65797.5 p95_us=136895
+PROFILE runner n=200 median_us=308.5 p95_us=1485
+PROFILE tree n=180 median_us=1220.0 p95_us=2198
+PROFILE navigation n=240 median_us=514.0 p95_us=866
+
+[host after-1]
+PROFILE learn_mount n=20 median_us=28457.0 p95_us=35057
+PROFILE mounted_nodes=6
+PROFILE learn_scroll n=120 median_us=866.0 p95_us=3329
+PROFILE reader_mount n=20 median_us=49758.0 p95_us=58440
+PROFILE shuffle n=200 median_us=9.5 p95_us=64
+PROFILE puzzle_slide n=200 median_us=1837.0 p95_us=3391
+PROFILE puzzle_move n=20 median_us=50189.5 p95_us=59049
+PROFILE runner n=200 median_us=260.5 p95_us=1401
+PROFILE tree n=180 median_us=865.0 p95_us=1439
+PROFILE navigation n=240 median_us=378.0 p95_us=522
+
+[host after-2]
+PROFILE learn_mount n=20 median_us=31201.5 p95_us=39636
+PROFILE mounted_nodes=6
+PROFILE learn_scroll n=120 median_us=880.0 p95_us=3273
+PROFILE reader_mount n=20 median_us=50634.0 p95_us=64632
+PROFILE shuffle n=200 median_us=17.0 p95_us=74
+PROFILE puzzle_slide n=200 median_us=1880.0 p95_us=4101
+PROFILE puzzle_move n=20 median_us=49949.5 p95_us=96927
+PROFILE runner n=200 median_us=245.0 p95_us=1722
+PROFILE tree n=180 median_us=1098.0 p95_us=2847
+PROFILE navigation n=240 median_us=411.0 p95_us=711
+
+[host before-2]
+PROFILE learn_mount n=20 median_us=46883.0 p95_us=59099
+PROFILE mounted_nodes=16
+PROFILE learn_scroll n=120 median_us=836.5 p95_us=1695
+PROFILE reader_mount n=20 median_us=92476.0 p95_us=144033
+PROFILE shuffle n=200 median_us=145.0 p95_us=308
+PROFILE puzzle_slide n=200 median_us=4268.5 p95_us=8550
+PROFILE puzzle_move n=20 median_us=70576.5 p95_us=134476
+PROFILE runner n=200 median_us=312.0 p95_us=1325
+PROFILE tree n=180 median_us=1310.0 p95_us=2419
+PROFILE navigation n=240 median_us=513.5 p95_us=974
+
+[host before-3]
+PROFILE learn_mount n=20 median_us=44808.0 p95_us=54540
+PROFILE mounted_nodes=16
+PROFILE learn_scroll n=120 median_us=807.5 p95_us=1869
+PROFILE reader_mount n=20 median_us=91562.0 p95_us=137563
+PROFILE shuffle n=200 median_us=129.5 p95_us=267
+PROFILE puzzle_slide n=200 median_us=3925.0 p95_us=7522
+PROFILE puzzle_move n=20 median_us=66336.5 p95_us=107484
+PROFILE runner n=200 median_us=327.5 p95_us=1401
+PROFILE tree n=180 median_us=1321.5 p95_us=2638
+PROFILE navigation n=240 median_us=528.0 p95_us=988
+
+[host after-3]
+PROFILE learn_mount n=20 median_us=48566.0 p95_us=70279
+PROFILE mounted_nodes=6
+PROFILE learn_scroll n=120 median_us=1130.5 p95_us=4453
+PROFILE reader_mount n=20 median_us=58243.5 p95_us=79883
+PROFILE shuffle n=200 median_us=11.0 p95_us=69
+PROFILE puzzle_slide n=200 median_us=2071.0 p95_us=3702
+PROFILE puzzle_move n=20 median_us=56506.0 p95_us=81688
+PROFILE runner n=200 median_us=255.5 p95_us=1606
+PROFILE tree n=180 median_us=964.0 p95_us=1788
+PROFILE navigation n=240 median_us=392.0 p95_us=564

@@ -1,6 +1,10 @@
+import '../../../core/parent_session.dart';
+import 'dart:async';
+import '../../../core/learning_date.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../models/child_profile.dart';
+import 'study_reminder_service.dart';
 import '../models/family_settings.dart';
 import '../models/study_plan_item.dart';
 import '../models/study_planner_state.dart';
@@ -12,44 +16,58 @@ class StudyPlannerService {
 
   final SupabaseClient _client;
 
-  String get currentParentId {
-    final id = _client.auth.currentUser?.id;
-    if (id == null) {
-      throw const AuthException('Parent session is required.');
-    }
-    return id;
-  }
+  String get currentParentId => _client.requireParentId;
 
   Future<StudyPlannerState> fetchPlanner(String childId) async {
     final parentId = currentParentId;
-    final childRow = await _client
-        .from('children')
-        .select()
-        .eq('id', childId)
-        .eq('parent_id', parentId)
-        .single();
-    final routineRow = await _client
-        .from('child_study_routines')
-        .select()
-        .eq('child_id', childId)
-        .eq('parent_id', parentId)
-        .maybeSingle();
-    final itemRows = await _client
-        .from('study_plan_items')
-        .select()
-        .eq('child_id', childId)
-        .eq('parent_id', parentId)
-        .order('lesson_date', ascending: true)
-        .order('session_time', ascending: true);
+    final (childRow, routineRow, itemRows) = await (
+      _client
+          .from('children')
+          .select()
+          .eq('id', childId)
+          .eq('parent_id', parentId)
+          .single(),
+      _client
+          .from('child_study_routines')
+          .select()
+          .eq('child_id', childId)
+          .eq('parent_id', parentId)
+          .maybeSingle(),
+      _client
+          .from('study_plan_items')
+          .select()
+          .eq('child_id', childId)
+          .eq('parent_id', parentId)
+          .order('lesson_date', ascending: true)
+          .order('session_time', ascending: true),
+    ).wait;
 
+    unawaited(StudyReminderService.shared.syncQuietly());
     return StudyPlannerState(
       child: ChildProfile.fromJson(Map<String, dynamic>.from(childRow)),
       routine: routineRow == null
           ? null
           : StudyRoutine.fromJson(Map<String, dynamic>.from(routineRow)),
-      planItems: itemRows
-          .map((row) => StudyPlanItem.fromJson(Map<String, dynamic>.from(row)))
-          .toList(),
+      planItems: visiblePlanItems(
+        itemRows
+            .map(
+              (row) => StudyPlanItem.fromJson(Map<String, dynamic>.from(row)),
+            )
+            .toList(),
+      ),
+    );
+  }
+
+  static List<StudyPlanItem> visiblePlanItems(List<StudyPlanItem> planItems) =>
+      planItems;
+
+  Future<void> refreshForecast(String childId) async {
+    await _client.rpc(
+      'refresh_study_forecast',
+      params: {
+        'p_child_id': childId,
+        'p_start_date': _dateOnlyString(LearningDate.today()),
+      },
     );
   }
 
@@ -66,7 +84,7 @@ class StudyPlannerService {
     return StudyRoutineInput(
       childId: childId,
       studyDays: _firstWeekdays(settings.studyDaysPerWeek),
-      sessionTime: settings.reminderTime ?? '17:00:00',
+      sessionTime: '17:00:00',
       sessionMinutes: settings.sessionMinutes,
       reminderMinutesBefore: 60,
     );
@@ -78,51 +96,17 @@ class StudyPlannerService {
     required LearningPace learningPace,
     DateTime? startDate,
   }) async {
-    final parentId = currentParentId;
-    final normalizedInput = StudyRoutineInput(
-      childId: input.childId,
-      studyDays: input.normalizedStudyDays,
-      sessionTime: _normalizeTime(input.sessionTime),
-      sessionMinutes: input.sessionMinutes,
-      reminderMinutesBefore: input.reminderMinutesBefore,
+    await _client.rpc(
+      'save_study_routine',
+      params: {
+        'p_child_id': input.childId,
+        'p_days': input.normalizedStudyDays,
+        'p_time': _normalizeTime(input.sessionTime),
+        'p_minutes': input.sessionMinutes,
+        'p_reminder': input.reminderMinutesBefore,
+        'p_start_date': _dateOnlyString(startDate ?? LearningDate.today()),
+      },
     );
-    final routineRow = await _client
-        .from('child_study_routines')
-        .upsert(
-          normalizedInput.toUpsertJson(parentId),
-          onConflict: 'child_id,parent_id',
-        )
-        .select()
-        .single();
-    final routine = StudyRoutine.fromJson(
-      Map<String, dynamic>.from(routineRow),
-    );
-    final firstDate = _dateOnly(startDate ?? DateTime.now());
-    final finalDate = firstDate.add(const Duration(days: 90));
-
-    // Only drops future *scheduled* rows so parent-tagged completed/missed/etc.
-    // history from manual updates stays in the plan list.
-    await _client
-        .from('study_plan_items')
-        .delete()
-        .eq('child_id', input.childId)
-        .eq('parent_id', parentId)
-        .eq('status', StudyPlanItemStatus.scheduled.value)
-        .gte('lesson_date', _dateOnlyString(firstDate));
-
-    final generatedRows = _generatePlanRows(
-      routine: routine,
-      parentId: parentId,
-      startTakhti: startTakhti,
-      startDate: firstDate,
-      endDate: finalDate,
-      learningPace: learningPace,
-    );
-
-    if (generatedRows.isNotEmpty) {
-      await _client.from('study_plan_items').insert(generatedRows);
-    }
-
     return fetchPlanner(input.childId);
   }
 
@@ -156,53 +140,6 @@ class StudyPlannerService {
         .eq('id', itemId)
         .eq('child_id', childId)
         .eq('parent_id', parentId);
-  }
-
-  List<Map<String, dynamic>> _generatePlanRows({
-    required StudyRoutine routine,
-    required String parentId,
-    required int startTakhti,
-    required DateTime startDate,
-    required DateTime endDate,
-    required LearningPace learningPace,
-  }) {
-    final rows = <Map<String, dynamic>>[];
-    var takhtiNumber = startTakhti;
-    var cursor = startDate;
-    final activeDays = routine.studyDays.toSet();
-    var relaxedSlotsBeforeAdvance = 0;
-
-    while (!cursor.isAfter(endDate)) {
-      if (activeDays.contains(cursor.weekday)) {
-        rows.add(
-          StudyPlanItem.createJson(
-            routineId: routine.id,
-            childId: routine.childId,
-            parentId: parentId,
-            takhtiNumber: takhtiNumber,
-            lessonDate: cursor,
-            sessionTime: routine.sessionTime,
-            sessionMinutes: routine.sessionMinutes,
-            reminderMinutesBefore: routine.reminderMinutesBefore,
-          ),
-        );
-        switch (learningPace) {
-          case LearningPace.relaxed:
-            relaxedSlotsBeforeAdvance += 1;
-            if (relaxedSlotsBeforeAdvance >= 2) {
-              takhtiNumber += 1;
-              relaxedSlotsBeforeAdvance = 0;
-            }
-          case LearningPace.standard:
-            takhtiNumber += 1;
-          case LearningPace.accelerated:
-            takhtiNumber += 2;
-        }
-      }
-      cursor = cursor.add(const Duration(days: 1));
-    }
-
-    return rows;
   }
 
   static List<int> _firstWeekdays(int count) {

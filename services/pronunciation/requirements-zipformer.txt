@@ -1,0 +1,5 @@
+# Optional local Zipformer comparison.
+onnxruntime==1.30.0
+kaldi-native-fbank==1.22.3
+flatbuffers==25.12.19
+protobuf==7.36.2

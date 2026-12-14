@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 import 'app_card.dart';
 
-/// A stat/info display card for showing metrics and values.
-/// Replaces FamilyStatTile, _InfoBox, and _SummaryBox patterns.
 class AppStatCard extends StatelessWidget {
   const AppStatCard({
     required this.label,
@@ -40,10 +38,7 @@ class AppStatCard extends StatelessWidget {
       child: icon != null
           ? Row(
               children: [
-                Icon(
-                  icon,
-                  color: iconColor ?? AppColors.primary,
-                ),
+                Icon(icon, color: iconColor ?? AppColors.primary),
                 const SizedBox(width: AppSpacing.buttonIconSpacing),
                 Expanded(
                   child: Column(
@@ -51,16 +46,16 @@ class AppStatCard extends StatelessWidget {
                     children: [
                       Text(
                         label,
-                        style: AppTextStyles.statLabel(context).copyWith(
-                          color: labelColor ?? AppColors.textMuted,
-                        ),
+                        style: AppTextStyles.statLabel(
+                          context,
+                        ).copyWith(color: labelColor ?? AppColors.textMuted),
                       ),
                       const SizedBox(height: AppSpacing.xs),
                       Text(
                         value,
-                        style: AppTextStyles.statValue(context).copyWith(
-                          color: valueColor ?? AppColors.textPrimary,
-                        ),
+                        style: AppTextStyles.statValue(
+                          context,
+                        ).copyWith(color: valueColor ?? AppColors.textPrimary),
                       ),
                     ],
                   ),
@@ -72,16 +67,14 @@ class AppStatCard extends StatelessWidget {
               children: [
                 Text(
                   value,
-                  style: AppTextStyles.statValue(context).copyWith(
-                    color: valueColor ?? AppColors.textPrimary,
-                  ),
+                  style: AppTextStyles.statValue(
+                    context,
+                  ).copyWith(color: valueColor ?? AppColors.textPrimary),
                 ),
                 const SizedBox(height: AppSpacing.xs),
                 Text(
                   label,
-                  style: TextStyle(
-                    color: labelColor ?? AppColors.textBody,
-                  ),
+                  style: TextStyle(color: labelColor ?? AppColors.textBody),
                 ),
               ],
             ),
@@ -89,7 +82,6 @@ class AppStatCard extends StatelessWidget {
   }
 }
 
-/// A compact stat card for grid layouts (e.g., plan summaries).
 class AppCompactStatCard extends StatelessWidget {
   const AppCompactStatCard({
     required this.label,
@@ -113,60 +105,9 @@ class AppCompactStatCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            value,
-            style: AppTextStyles.statValue(context),
-          ),
+          Text(value, style: AppTextStyles.statValue(context)),
           const SizedBox(height: AppSpacing.xs),
-          Text(label),
-        ],
-      ),
-    );
-  }
-}
-
-/// A horizontal stat tile for list items.
-class AppStatTile extends StatelessWidget {
-  const AppStatTile({
-    required this.icon,
-    required this.label,
-    required this.value,
-    this.onTap,
-    this.trailing,
-    super.key,
-  });
-
-  final IconData icon;
-  final String label;
-  final String value;
-  final VoidCallback? onTap;
-  final Widget? trailing;
-
-  @override
-  Widget build(BuildContext context) {
-    return AppCard(
-      onTap: onTap,
-      child: Row(
-        children: [
-          Icon(icon, color: AppColors.primary),
-          const SizedBox(width: AppSpacing.buttonIconSpacing),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  label,
-                  style: AppTextStyles.statLabel(context),
-                ),
-                const SizedBox(height: AppSpacing.xs),
-                Text(
-                  value,
-                  style: AppTextStyles.statValue(context),
-                ),
-              ],
-            ),
-          ),
-          if (trailing != null) trailing!,
+          Text(label, style: AppTextStyles.statLabel(context)),
         ],
       ),
     );

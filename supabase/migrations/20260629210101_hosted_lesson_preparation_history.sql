@@ -1,0 +1,2 @@
+-- Hosted create_lesson_preparation was applied under this timestamp. The
+-- canonical schema migration is 20260430020000_create_lesson_preparation.sql.

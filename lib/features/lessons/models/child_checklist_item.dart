@@ -15,6 +15,17 @@ class ChildChecklistItem {
   final int sortOrder;
   final bool isActive;
 
+  ChildChecklistItem copyWith({String? label}) {
+    return ChildChecklistItem(
+      id: id,
+      parentId: parentId,
+      childId: childId,
+      label: label ?? this.label,
+      sortOrder: sortOrder,
+      isActive: isActive,
+    );
+  }
+
   factory ChildChecklistItem.fromJson(Map<String, dynamic> json) {
     return ChildChecklistItem(
       id: json['id'] as String,

@@ -7,8 +7,7 @@ extension StudyPlanItemStatusLocalization on StudyPlanItemStatus {
       StudyPlanItemStatus.scheduled => strings.text('planStatusScheduled'),
       StudyPlanItemStatus.completed => strings.text('planStatusCompleted'),
       StudyPlanItemStatus.missed => strings.text('planStatusMissed'),
-      StudyPlanItemStatus.rescheduled =>
-        strings.text('planStatusRescheduled'),
+      StudyPlanItemStatus.rescheduled => strings.text('planStatusRescheduled'),
       StudyPlanItemStatus.skipped => strings.text('planStatusSkipped'),
     };
   }

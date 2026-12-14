@@ -1,0 +1,2 @@
+-- Hosted create_profiles was applied under this timestamp. The canonical
+-- schema migration is 20260427000000_create_profiles.sql.

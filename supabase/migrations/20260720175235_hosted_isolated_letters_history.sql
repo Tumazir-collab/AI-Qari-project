@@ -1,0 +1,2 @@
+-- Hosted replace_takhti_one_isolated_letters was applied under this timestamp.
+-- The canonical data migration is 20260707000000_replace_takhti_one_isolated_letters.sql.

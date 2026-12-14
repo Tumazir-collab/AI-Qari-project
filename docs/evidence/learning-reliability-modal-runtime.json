@@ -1,0 +1,32 @@
+{
+  "function_id": "fu-mHOEfnVCnBnLlL125nsfAR",
+  "autoscaler_configuration": {
+    "settings": {
+      "min_containers": 1,
+      "max_containers": 4,
+      "scaledown_window": 300
+    },
+    "default_settings": {
+      "scaledown_window": 60
+    },
+    "static_settings": {
+      "min_containers": 1,
+      "max_containers": 4,
+      "buffer_containers": 0,
+      "scaledown_window": 300
+    },
+    "override_settings": {}
+  },
+  "deployment_version": 2,
+  "deployed_at_pkt": "2026-10-13T21:08:18+05:00",
+  "tag": "reliability-20261013",
+  "model_file_hashes": {
+    "zipformer_p_arabic_v3.onnx": "65e5077932160ba9b5e4f418cf315d31dddf42210db4fea3113bf64359462cf2",
+    "tokens.txt": "252c10687e442aa9291973065fae19fa39bcd681c4f5612ec496a647e20b43a1",
+    "LICENSE": "77526bdbfac94132e5114c3a34492c33f915e4b7f310f00b9995500d3610cab5"
+  },
+  "health_status": 200,
+  "warm_health_seconds": 0.859,
+  "cuda_ready": true,
+  "zipformer_ready": true
+}

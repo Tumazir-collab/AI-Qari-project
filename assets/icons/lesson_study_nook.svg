@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 152" width="480" height="152">
+  <defs><clipPath id="frame"><rect width="480" height="152" rx="21"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+  <path fill="#edf7f8" d="M0 0h480v152H0z"/>
+  <!-- Open sky through the two scalloped windows. -->
+  <path fill="#d2e9dc" d="M185 0h295v127H185z"/>
+  <circle cx="350" cy="32" r="16" fill="#ffebbd"/>
+  <path d="M175 83q65-39 127-13t121-6q33-20 64-15v79H175z" fill="#a2cbb7"/>
+  <path d="M176 97q78-31 145-7t119-4q32-17 51-9v49H176z" fill="#80b39c"/>
+  <g fill="#ede4cd" fill-rule="evenodd">
+    <path d="M0 0h480v117H0z M210 106h106V61q0-16-14-24-2-12-20-15l-19-11-19 11q-17 3-20 15-14 8-14 24z M337 106h105V61q0-16-14-24-2-12-20-15l-18-11-20 11q-17 3-20 15-13 8-13 24z"/>
+  </g>
+  <g fill="none" stroke="#ccbda2" stroke-width="2.4">
+    <path d="M207 106V61q0-17 15-26 3-12 21-16l20-12 20 12q18 4 21 16 15 9 15 26v45"/>
+    <path d="M334 106V61q0-17 14-26 3-12 21-16l21-12 19 12q18 4 21 16 15 9 15 26v45"/>
+  </g>
+  <path d="M169 103h311v6H169z" fill="#f7ebce"/>
+  <path d="M159 109h321v5H159z" fill="#bda583"/>
+  <path d="M0 114h480v38H0z" fill="#d8e8df"/>
+  <path d="M195 150l45-36m-1 38 40-38m59 38 12-38m45 38-10-38m-198 17h292" fill="none" stroke="#b8d2c5" stroke-width="1.2"/>
+  <!-- A child's canvas satchel, with a stitched flap, rests on the window seat. -->
+  <ellipse cx="366" cy="106" rx="30" ry="5" fill="#a8ba9e"/>
+  <path d="M352 68q-2-13 9-14 11-1 12 12" fill="none" stroke="#317e72" stroke-width="4"/>
+  <path d="M345 68q17-5 35-1 5 1 6 7l2 22q1 8-6 10l-34 1q-8-1-8-8l1-24q0-5 4-7z" fill="#428b7b"/>
+  <path d="M344 69q15-4 34-2 4 0 4 5l-1 8q-2 8-18 10-17 0-21-9l-1-6q0-5 3-6z" fill="#83bf9f"/>
+  <path d="M344 80q6 7 18 7 12 0 17-6" fill="none" stroke="#c5ddaa" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="359" y="84" width="7" height="10" rx="3" fill="#f2c366"/>
+  <path d="M344 101q17 3 37-1" fill="none" stroke="#69aa92" stroke-width="2"/>
+  <!-- A sprig and two pencils echo the school and garden motifs. -->
+  <path d="M418 97q3-17-4-25m5 15 10-9" fill="none" stroke="#44816d" stroke-width="2"/>
+  <path d="M416 79q-13 1-15-12 12-1 15 12z" fill="#87b899"/>
+  <path d="M419 87q0-12 15-13-1 11-15 13z" fill="#62a389"/>
+  <path d="M409 91h19l-2 11q-1 4-7 4-7 0-8-4z" fill="#c48c70"/><path d="M408 90h21v4h-21z" fill="#ddb294"/>
+  <g stroke-linecap="round"><path d="M308 103l20-2" stroke="#ce9e4a" stroke-width="3"/><path d="M311 106l18-1" stroke="#518d86" stroke-width="2.5"/></g>
+  </g>
+</svg>

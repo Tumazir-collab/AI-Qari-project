@@ -2,6 +2,26 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../services/auth_service.dart';
+import '../services/account_access_service.dart';
+import '../models/account_access.dart';
+
+final accountAccessServiceProvider = Provider<AccountAccessService>(
+  (ref) => AccountAccessService(),
+);
+
+// Refresh the server role even for existing sessions.
+final accountAccessProvider = FutureProvider<AccountAccess>((ref) async {
+  final session = ref.watch(currentAuthSessionProvider);
+  if (session == null) return const AccountAccess();
+  return ref.read(accountAccessServiceProvider).fetch();
+});
+
+final isDeveloperAccountProvider = Provider<bool>((ref) {
+  final access = ref.watch(accountAccessProvider);
+  return !access.isLoading &&
+      !access.hasError &&
+      access.value?.isDeveloper == true;
+});
 
 final authServiceProvider = Provider<AuthService>((ref) {
   return AuthService();
@@ -115,7 +135,7 @@ class LoginViewModel extends Notifier<AuthActionState> {
 
       if (response.session == null) {
         const message = 'Please verify your email before signing in.';
-        state = state.copyWith(errorMessage: message);
+        if (ref.mounted) state = state.copyWith(errorMessage: message);
         return const LoginSubmitResult(
           LoginSubmitStatus.emailVerificationRequired,
           message: message,
@@ -125,10 +145,10 @@ class LoginViewModel extends Notifier<AuthActionState> {
       return const LoginSubmitResult(LoginSubmitStatus.signedIn);
     } catch (error) {
       final message = AuthService.mapAuthError(error, 'sign_in');
-      state = state.copyWith(errorMessage: message);
+      if (ref.mounted) state = state.copyWith(errorMessage: message);
       return LoginSubmitResult(LoginSubmitStatus.failed, message: message);
     } finally {
-      state = state.copyWith(isSubmitting: false);
+      if (ref.mounted) state = state.copyWith(isSubmitting: false);
     }
   }
 
@@ -140,15 +160,15 @@ class LoginViewModel extends Notifier<AuthActionState> {
       return const PasswordResetResult(sent: true);
     } catch (error) {
       final message = AuthService.mapAuthError(error, 'password_reset');
-      state = state.copyWith(errorMessage: message);
+      if (ref.mounted) state = state.copyWith(errorMessage: message);
       return PasswordResetResult(sent: false, message: message);
     } finally {
-      state = state.copyWith(isResettingPassword: false);
+      if (ref.mounted) state = state.copyWith(isResettingPassword: false);
     }
   }
 
   void setValidationError(String message) {
-    state = state.copyWith(errorMessage: message);
+    if (ref.mounted) state = state.copyWith(errorMessage: message);
   }
 }
 
@@ -176,7 +196,7 @@ class SignupViewModel extends Notifier<AuthActionState> {
 
       if (response.user == null) {
         const message = 'Could not create account right now.';
-        state = state.copyWith(errorMessage: message);
+        if (ref.mounted) state = state.copyWith(errorMessage: message);
         return const SignupSubmitResult(
           SignupSubmitStatus.failed,
           message: message,
@@ -186,7 +206,6 @@ class SignupViewModel extends Notifier<AuthActionState> {
       if (response.session == null) {
         const message =
             'Account created. Please check your email to verify and continue.';
-        state = state.copyWith(errorMessage: message);
         return const SignupSubmitResult(
           SignupSubmitStatus.emailVerificationRequired,
           message: message,
@@ -196,10 +215,10 @@ class SignupViewModel extends Notifier<AuthActionState> {
       return const SignupSubmitResult(SignupSubmitStatus.signedIn);
     } catch (error) {
       final message = AuthService.mapAuthError(error, 'sign_up');
-      state = state.copyWith(errorMessage: message);
+      if (ref.mounted) state = state.copyWith(errorMessage: message);
       return SignupSubmitResult(SignupSubmitStatus.failed, message: message);
     } finally {
-      state = state.copyWith(isSubmitting: false);
+      if (ref.mounted) state = state.copyWith(isSubmitting: false);
     }
   }
 }
@@ -216,10 +235,10 @@ class HomeAuthViewModel extends Notifier<AuthActionState> {
       return const AuthOperationResult(success: true);
     } catch (error) {
       final message = AuthService.mapAuthError(error, 'sign_out');
-      state = state.copyWith(errorMessage: message);
+      if (ref.mounted) state = state.copyWith(errorMessage: message);
       return AuthOperationResult(success: false, message: message);
     } finally {
-      state = state.copyWith(isSubmitting: false);
+      if (ref.mounted) state = state.copyWith(isSubmitting: false);
     }
   }
 }

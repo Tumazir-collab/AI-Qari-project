@@ -1,0 +1,69 @@
+{
+  "tool": "built-in image_gen",
+  "palette": "#EDF7F8",
+  "images": [
+    {
+      "key": "courtyard-masthead-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the arch, lantern, foliage, transparent left and central area, and silhouette.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-621a97c5-3f66-49de-b0a8-879313ae79ab.png",
+      "destination": "assets/images/courtyard-masthead-mint.png",
+      "transparent_background": true
+    },
+    {
+      "key": "courtyard-practice-frame-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the decorative arch frame, columns, plants, lantern and huge fully transparent centre. Do not fill the middle.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-fb46ef1a-8c69-4331-8295-bdb372618dea.png",
+      "destination": "assets/images/courtyard-practice-frame-mint.png",
+      "transparent_background": true
+    },
+    {
+      "key": "courtyard-lesson-art-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the courtyard and book cutout, Arabic arch and wooden stand. Book pages remain white. Maintain full transparency outside the cutout.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-dd6af25f-7774-4bfd-9718-694bbc8e10b8.png",
+      "destination": "assets/images/courtyard-lesson-art-mint.png",
+      "transparent_background": true
+    },
+    {
+      "key": "family-welcome-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the adult female teacher and the two girl learners, their faces, clothing shapes, poses and expressions. Only adjust pale mint architecture, pots, paving, clothing and rug details to the new cool #EDF7F8 palette.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-8c4f5420-e877-4d64-abff-39578a2fd5e5.png",
+      "destination": "assets/images/family-welcome-mint.png",
+      "transparent_background": false
+    },
+    {
+      "key": "qaria-tumazir",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Keep Qaria Tumazir's face, eyes, mouth, nose, age, expression, proportions, pose, emerald hijab, hands and closed green book EXACTLY unchanged. Change only her pale mint abaya to cool light #EDF7F8, preserving fabric shading. Do not redesign her face or outfit. Background remains genuinely transparent.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-c22be438-9bdf-4895-b39e-e581de47958a.png",
+      "destination": "assets/images/qaria-tumazir.png",
+      "transparent_background": true
+    },
+    {
+      "key": "courtyard-daylight-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Remove the girl learner completely and reconstruct the courtyard behind her, with no people anywhere. This image will be a background behind a separate identical portrait in the app. Keep the left 60% clear for native text, preserve right arches, fountain, foliage and lantern.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-588d69df-60ec-4189-a040-a4d0642395c0.png",
+      "destination": "assets/images/courtyard-daylight-mint.png",
+      "transparent_background": false
+    },
+    {
+      "key": "streak-night-garden-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the indigo night sky, gold stars, gold crescent and lantern light, composition and plant life. Architecture, planters and pale carpet patterns shift to #EDF7F8 with cool moonlit shadows, not bright flat white. Left remains dark for white app text.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-abecd143-3bae-41d4-980b-b0b57fcf73e3.png",
+      "destination": "assets/images/streak-night-garden-mint.png",
+      "transparent_background": false
+    },
+    {
+      "key": "lesson-ready-mint",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the book, headphones, checklist, colours and arrangement. Change only the pale mint background and pale mint paper/decorative details to #EDF7F8. Pure white book pages remain white.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-84d55ec8-4761-4658-b533-1c7dbe86d283.png",
+      "destination": "assets/images/lesson-ready-mint.png",
+      "transparent_background": false
+    },
+    {
+      "key": "qari-mint-master",
+      "prompt": "Use case: precise-object-edit. Edit the referenced app asset, preserving the entire existing composition, quality and illustration style. Replace pale mint base colours #E2F9F3 with the very pale cool green-blue #EDF7F8 where appropriate, with natural subtle cool shading. Keep dark emerald, natural skin, dark wood, foliage, sky and metallic gold unchanged. No beige/yellow colour cast, no text, no watermark. Preserve the exact supplied circular dark emerald qaf logo, white calligraphy, both bright mint diamond dots and bright mint sweep. Change ONLY the square background outside the dark emerald circle to completely opaque uniform #EDF7F8. The entire dark circle remains opaque with no holes or highlights. No text.",
+      "source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-583d0af2-ee30-453e-8ef3-13b555d8b623.png",
+      "destination": "assets/images/qari-mint-master.png",
+      "transparent_background": false
+    }
+  ]
+}

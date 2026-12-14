@@ -1,0 +1,64 @@
+{
+  "no_learning_records_written": true,
+  "results": [
+    {
+      "clip": "142723",
+      "responses": [
+        {
+          "noise": {
+            "status": "ok",
+            "method": "gemini-audio-v1",
+            "model": "gemini-3.6-flash",
+            "noise_score": 0,
+            "noise_level": "low",
+            "has_background_noise": false,
+            "noise_types": [],
+            "description": "No noticeable background noise."
+          },
+          "recovered": false,
+          "inference_seconds": 1.847,
+          "seconds": 20.55,
+          "muaalem_verdict": "match",
+          "zipformer_verdict": "match"
+        },
+        {
+          "noise": {
+            "status": "ok",
+            "method": "gemini-audio-v1",
+            "model": "gemini-3.6-flash",
+            "noise_score": 0,
+            "noise_level": "low",
+            "has_background_noise": false,
+            "noise_types": [],
+            "description": "No noticeable background noise."
+          },
+          "recovered": true,
+          "inference_seconds": 1.847,
+          "seconds": 1.17,
+          "muaalem_verdict": "match",
+          "zipformer_verdict": "match"
+        }
+      ]
+    },
+    {
+      "clip": "143459",
+      "responses": [
+        {
+          "noise": {
+            "status": "unavailable",
+            "method": "gemini-audio-v1",
+            "model": "gemini-3.6-flash",
+            "noise_score": null,
+            "noise_level": null,
+            "has_background_noise": null
+          },
+          "recovered": false,
+          "inference_seconds": 0.07,
+          "seconds": 1.5,
+          "muaalem_verdict": "different",
+          "zipformer_verdict": "different"
+        }
+      ]
+    }
+  ]
+}

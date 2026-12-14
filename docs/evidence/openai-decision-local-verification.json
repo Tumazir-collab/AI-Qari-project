@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-13",
+  "status": "local_complete_backend_deployed_verified",
+  "deployment_evidence": "docs/evidence/openai-decision-deployment.json",
+  "passing_score": 70,
+  "color_bands": {
+    "green": "70-100",
+    "yellow": "50 to below 70",
+    "red": "below 50"
+  },
+  "exact_matches_skip_openai": true,
+  "validation": {
+    "flutter_tests_passed": 532,
+    "flutter_tests_skipped": 3,
+    "flutter_analysis_issues": 0,
+    "deno_tests_passed": 29,
+    "edge_functions_typecheck": "passed",
+    "database_harnesses": [
+      "verify_openai_decision.mjs",
+      "verify_learning_reliability.mjs",
+      "verify_modal_migration.mjs"
+    ],
+    "database_checks": "passed",
+    "whitespace_check": "passed"
+  },
+  "live_openai": {
+    "synthetic_text_only": true,
+    "http_statuses": [
+      200,
+      200
+    ],
+    "baa_alif_boundary_score": 78.78,
+    "thaa_seen_substitution_score": 43.11,
+    "exact_match_api_calls": 0,
+    "earlier_transient_admission_timeout": 503
+  },
+  "apk": {
+    "path": "output/apk/AI-QARI-openai-decision-arm64-v8023-2026-10-13.apk",
+    "version_code": 8023,
+    "bytes": 98589657,
+    "sha256": "997fc3ea945c9eeb789087e92b959f76b2dfedc972e80e521a1409d11f69083e",
+    "app_abis": [
+      "arm64-v8a"
+    ],
+    "v2_signature_verified": true,
+    "alignment_verified": true,
+    "zip_integrity_verified": true,
+    "env_bundled": false,
+    "openai_key_bundled": false
+  },
+  "server_env_git_ignored": true,
+  "supplied_key_in_non_ignored_source": false,
+  "physical_device_tested": false,
+  "pending_rollout": []
+}

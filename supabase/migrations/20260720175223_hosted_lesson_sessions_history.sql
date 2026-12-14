@@ -1,0 +1,2 @@
+-- Hosted create_lesson_sessions was applied under this timestamp. The
+-- canonical schema migration is 20260702000000_create_lesson_sessions.sql.

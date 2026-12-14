@@ -1,0 +1,234 @@
+{
+  "assets": [
+    {
+      "slug": "leaving-home",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A cozy pale-mint and ivory house with a clearly open front door, a small emerald key beside the doorway, and one simple physical satin-gold arrow pointing away from the open door to show leaving home. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, religious figures, or extra props.",
+      "source_original_path": "output/imagegen/duas/leaving-home.png",
+      "production_path": "assets/explore/duas/leaving-home.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1572093,
+      "production_transparent_pixel_count": 146532,
+      "production_size_bytes": 29786,
+      "production_sha256": "0192f04cbb99ad5cf35baccd3b0b0863a9d5b3cc12494092f1cc2019db75fad9",
+      "source_original_size_bytes": 1515038,
+      "source_original_sha256": "76631bc28d046a1a198c1ce9d708ad7e8541a6102f706ec77c4cf3fe3999d89c",
+      "provenance": "assets/explore/duas/leaving-home.webp.json"
+    },
+    {
+      "slug": "entering-home",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A cozy pale-mint and ivory house with an inviting open front door, warm light visibly glowing from inside the doorway, and one simple physical satin-gold arrow pointing into the open door to show entering home. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, religious figures, or extra props.",
+      "source_original_path": "output/imagegen/duas/entering-home.png",
+      "production_path": "assets/explore/duas/entering-home.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1572088,
+      "production_transparent_pixel_count": 146572,
+      "production_size_bytes": 33316,
+      "production_sha256": "99f5fce3401f168c119c9576f69013ccb345e1dda117a0e0d478dc2e609b2f0a",
+      "source_original_size_bytes": 1610485,
+      "source_original_sha256": "8f517e29b38ca434a5987d7dae726c98c0e816d1bd926657d91bc83a3e6db196",
+      "provenance": "assets/explore/duas/entering-home.webp.json"
+    },
+    {
+      "slug": "entering-mosque",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A simple elegant pale-mint and ivory mosque entrance with one small emerald dome and a slender minaret as clear mosque cues, a welcoming open arched doorway, and one satin-gold physical arrow pointing toward the entrance to show entering. Keep the architecture quiet and sparse. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "source_original_path": "output/imagegen/duas/entering-mosque.png",
+      "production_path": "assets/explore/duas/entering-mosque.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571450,
+      "production_transparent_pixel_count": 146257,
+      "production_size_bytes": 29776,
+      "production_sha256": "2d6554deec78edde280cd4c20865f7be09e9c918535400892cf7a6ff3b15d705",
+      "source_original_size_bytes": 1241304,
+      "source_original_sha256": "47a311c89dc25c45f312855a69b8f520ca7ff490712a74565b03be0bccf5fa03",
+      "provenance": "assets/explore/duas/entering-mosque.webp.json"
+    },
+    {
+      "slug": "leaving-mosque",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A simple elegant pale-mint and ivory mosque entrance with one small emerald dome and a slender minaret as clear mosque cues, its arched doorway visibly open, and one satin-gold physical arrow pointing outward and away from the entrance to show leaving. Keep the same recognizable mosque silhouette from a companion entry illustration while making the outward direction unmistakable. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "source_original_path": "output/imagegen/duas/leaving-mosque.png",
+      "production_path": "assets/explore/duas/leaving-mosque.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571927,
+      "production_transparent_pixel_count": 146471,
+      "production_size_bytes": 28538,
+      "production_sha256": "e43bf04698bd660324f144a2235107e51e0f070a1a38f81af2d75efbe69c7904",
+      "source_original_size_bytes": 1153138,
+      "source_original_sha256": "a25fac3aced375680bff15d8a371c2420411f406d03aa980618be4bae5de11e0",
+      "provenance": "assets/explore/duas/leaving-mosque.webp.json"
+    },
+    {
+      "slug": "after-adhan",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A small elegant emerald mosque minaret with a tiny simple speaker near the top, accompanied by three gentle sculpted satin-ivory sound-wave arcs visibly radiating outward, clearly cueing the call to prayer has just been heard. No mosque complex, just the minaret and waves. Centered composition fills about 80% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "source_original_path": "output/imagegen/duas/after-adhan.png",
+      "production_path": "assets/explore/duas/after-adhan.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571964,
+      "production_transparent_pixel_count": 146355,
+      "production_size_bytes": 24374,
+      "production_sha256": "e3efc12d520ea612b3a7be86bc11ffd1de29f29cd25090b1497fcf5d04dbf7fe",
+      "source_original_size_bytes": 755480,
+      "source_original_sha256": "3e85da08bf2e0ca3c799ab78f6e21a424be79d236dce44b2d82d835044e0c3b2",
+      "provenance": "assets/explore/duas/after-adhan.webp.json"
+    },
+    {
+      "slug": "boarding-transport",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A friendly small emerald green bus with a clearly open passenger door, visible low boarding step, and one tiny gold directional arrow rising toward the doorway to show beginning to board for a journey. Use ivory window frames and pale-mint details. Three-quarter front view, no passengers. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, route signs, logos, watermark, people, or extra props.",
+      "source_original_path": "output/imagegen/duas/boarding-transport.png",
+      "production_path": "assets/explore/duas/boarding-transport.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571950,
+      "production_transparent_pixel_count": 146492,
+      "production_size_bytes": 39950,
+      "production_sha256": "0e61859aa2f379eb51c5b7ab4af5853385b78153e6e0a59da61842e6bc440c27",
+      "source_original_size_bytes": 1737199,
+      "source_original_sha256": "ef07872efa21266bebd9da559295fda996124d0bf13ff938d3f71cd2e3ec0fe5",
+      "provenance": "assets/explore/duas/boarding-transport.webp.json"
+    },
+    {
+      "slug": "travelling",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: an emerald satin suitcase standing upright beside a short simple winding ivory path that ends at one small gold destination pin, clearly showing a journey in progress. Keep only suitcase, short path and pin, with generous visual separation. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, map, globe, logo, watermark, people, or extra props.",
+      "source_original_path": "output/imagegen/duas/travelling.png",
+      "production_path": "assets/explore/duas/travelling.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571340,
+      "production_transparent_pixel_count": 146090,
+      "production_size_bytes": 26062,
+      "production_sha256": "1b9a8862c1b348732ae62f478b99157e6b56599a85cea9b0a89ab070c5532986",
+      "source_original_size_bytes": 1073572,
+      "source_original_sha256": "02f0d80de3cb9e884a7ce69e5552599ca83b77c2c6d878d31de4e9c3dd726e0a",
+      "provenance": "assets/explore/duas/travelling.webp.json"
+    },
+    {
+      "slug": "returning-travel",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: one emerald satin suitcase resting beside a familiar cozy pale-mint and ivory house front door, warmly lit and clearly recognizable as home, showing the traveler has returned home. Keep the suitcase and one doorway as the only main objects. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, map, globe, logo, watermark, people, or extra props.",
+      "source_original_path": "output/imagegen/duas/returning-travel.png",
+      "production_path": "assets/explore/duas/returning-travel.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571936,
+      "production_transparent_pixel_count": 146469,
+      "production_size_bytes": 26520,
+      "production_sha256": "6d0d3ddb49cfc181dfe16489f6c3704bd9339acf0ad4738b3350164512812849",
+      "source_original_size_bytes": 1421777,
+      "source_original_sha256": "34c88b3c78da4411456ee004a70d23a16cd79ebd08f85b3061f2d46f3dc97c6a",
+      "provenance": "assets/explore/duas/returning-travel.webp.json"
+    },
+    {
+      "slug": "entering-town",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: a small welcoming cluster of exactly three simple pale-mint and ivory town houses with emerald roofs, seen from a short curved ivory road approaching the little town; one small restrained gold directional arrow on the road points toward the houses to show entering town. Keep the village compact and readable, no landscape. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, world globe, map, logo, watermark, people, or extra props.",
+      "source_original_path": "output/imagegen/duas/entering-town.png",
+      "production_path": "assets/explore/duas/entering-town.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571842,
+      "production_transparent_pixel_count": 146384,
+      "production_size_bytes": 33788,
+      "production_sha256": "6587ef12fc07ab07c429e620bae4f9145872a73a9b401e0619b4629c81606f51",
+      "source_original_size_bytes": 1395472,
+      "source_original_sha256": "aff210424a18cdef6fd6da2121b4a231f4ba8966351a26c7cb96aabc048694b8",
+      "provenance": "assets/explore/duas/entering-town.webp.json"
+    },
+    {
+      "slug": "market",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: one small friendly bazaar stall with a soft pale-mint and ivory striped awning, a neat emerald basket holding a few simple fresh produce shapes (one red apple, one yellow pear, two green leaves), and a clean compact wooden counter. Keep this as a small sparse market scene, no people and no other stalls. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, price labels, signs, logos, watermark, people, or extra props.",
+      "source_original_path": "output/imagegen/duas/market.png",
+      "production_path": "assets/explore/duas/market.webp",
+      "original_dimensions_px": [
+        1254,
+        1254
+      ],
+      "production_dimensions_px": [
+        384,
+        384
+      ],
+      "original_mode": "RGBA",
+      "production_mode": "RGBA",
+      "source_transparent_pixel_count": 1571726,
+      "production_transparent_pixel_count": 145495,
+      "production_size_bytes": 39082,
+      "production_sha256": "68ce822348ad82130fceaabae9dfd16a61ec9bc7674cbb2d346e367506b3a436",
+      "source_original_size_bytes": 1894309,
+      "source_original_sha256": "548412546c1d46498675e7ccd2ce742c17857db079aad059552d6ece7ce6ea05",
+      "provenance": "assets/explore/duas/market.webp.json"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "tool": "built-in image_gen",
+  "palette": "#E2F9F3",
+  "images": [
+    {
+      "key": "qaria-tumazir",
+      "prompt": "Use case: precise-object-edit. Edit the referenced portrait for AI.QARI, replacing the male teacher with one friendly adult female Quran teacher, Qaria Tumazir. Preserve this polished gentle illustrated character style, waist-up framing, pose, hands and closed emerald book, and clean silhouette. She wears a modest emerald hijab and a light mint green abaya based on #E2F9F3. Expressive kind face, natural medium skin tone. No man, no beard, no cap, no beige or cream clothing, no text or logo. Completely transparent background, not a checkerboard. Output one complete waist-up female portrait cutout at high resolution.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-94bcea4a-629a-4023-b71a-9c6b260381b9.png",
+      "saved_source": "assets/images/qaria-tumazir.png",
+      "transparent_background": true,
+      "selected": true
+    },
+    {
+      "key": "family-welcome-mint",
+      "prompt": "Use case: precise-object-edit. Edit this AI.QARI family welcome banner. Replace the adult male teacher with a friendly adult female Quran teacher in an emerald hijab and light mint #E2F9F3 abaya. Replace the boy on the left with a young girl wearing a mint hijab and emerald modest dress. Keep the existing girl on the right, now two girl learners with the female teacher reading together. Preserve the painterly polished family illustration style, composition, open book on wooden stand, courtyard arches, plants and light. Recolour every beige/cream architectural surface, floor, pot and fabric to very light mint green #E2F9F3 with natural cool green shadows. Book pages white, wood natural dark brown, accent gold remains restrained, no beige colour casts. No male character, no text, no watermark. Landscape banner.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-66c80318-7d15-4fef-8a6d-4e6417c319f7.png",
+      "saved_source": "assets/images/family-welcome-mint.png",
+      "transparent_background": false,
+      "selected": true
+    },
+    {
+      "key": "supplied-logo",
+      "prompt": "Use case: background-extraction. Use the supplied image as the exact logo source. Produce a clean high-resolution square transparent PNG containing ONLY the dark emerald circular emblem and its distinctive Arabic qaf calligraphy. Faithfully preserve the supplied qaf silhouette, exactly two light green diamond-shaped dots, and light green accent sweep in the lower bowl. Keep the dark emerald circle. Change the pale cream calligraphy to pure white so there is no beige. Remove ALL surrounding background, shadow and the AI.QARI text below the circle. Do not invent a different qaf, do not add any letters or text. Center the full complete circle with small transparent margin; sharp clean antialiasing. Output genuinely transparent background.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-2f8bd83f-5451-4b0f-87f4-e4cb697c385e.png",
+      "saved_source": "assets/images/qari-mint-master.png",
+      "transparent_background": true,
+      "selected": false
+    },
+    {
+      "key": "courtyard-masthead-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: the landscape transparent courtyard masthead. Preserve its right-side arch, lantern and leaves, the little lower-left leaves and wide clear transparent left/central area for native text. Preserve the silhouette and transparency. Pale mint walls, floors, bench and pots; no people.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-1b778318-9829-4114-883a-4e637800c3c0.png",
+      "saved_source": "assets/images/courtyard-masthead-mint.png",
+      "transparent_background": true,
+      "selected": true
+    },
+    {
+      "key": "courtyard-practice-frame-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: transparent decorative frame. Preserve the arch outline and columns around the outside, huge empty transparent central region, right-hand lantern and leaf accents. Mint-green arch and columns instead of beige. Truly transparent centre/background. Do not fill the middle with scenery or people.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-08d7dfc4-ad24-4e7d-bdc9-7177602f9d81.png",
+      "saved_source": "assets/images/courtyard-practice-frame-mint.png",
+      "transparent_background": true,
+      "selected": true
+    },
+    {
+      "key": "courtyard-lesson-art-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: portrait-shaped standalone courtyard and book illustration. Preserve arch, mosque, palms and open book on dark wooden stand; recolour architecture, pots, floors and cream rug accents pale mint. The open book pages must be white, no fake Arabic text. Preserve transparent cutout silhouette.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-f66a9552-f895-4058-8cc6-ba8226917a80.png",
+      "saved_source": "assets/images/courtyard-lesson-art-mint.png",
+      "transparent_background": true,
+      "selected": true
+    },
+    {
+      "key": "courtyard-daylight-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: wide readiness/lesson banner. Preserve courtyard arches and fountain on right, leafy canopy and hanging lantern, but all walls, columns and floor pale mint. Add a small friendly girl learner aged about eight in emerald dress and light mint hijab, holding a closed green Qaida book at far right near the arch, within the rightmost fifth of the banner. Keep left 60% clear for native app text. Gentle softly illustrated character harmonious with scenery. No boy or adult male.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-7b000e14-5e02-41d2-b9e1-9cf0e7e30402.png",
+      "saved_source": "assets/images/courtyard-daylight-mint.png",
+      "transparent_background": false,
+      "selected": true
+    },
+    {
+      "key": "streak-night-garden-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: night streak banner. Keep the indigo night sky, gold crescent lantern and gold stars, plants and composition. Recolour beige/terracotta architecture, paving, planters and cream carpet patterns into pale mint green #E2F9F3 adapted to cool moonlit shadows. Night lighting remains dark on the left for white app copy. No people, no added text.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-1ec1d1d2-91c3-482b-82c6-24883970ccc8.png",
+      "saved_source": "assets/images/streak-night-garden-mint.png",
+      "transparent_background": false,
+      "selected": true
+    },
+    {
+      "key": "lesson-ready-mint",
+      "prompt": "Use case: precise-object-edit. Recolour every beige, cream, ivory, tan architectural and decorative surface to pale mint green based on #E2F9F3, with cool mint highlights/shadows and no yellow/beige casts. Pure white book pages where present. Preserve natural dark wood, plant greenery, sky and restrained metallic gold details. Preserve the existing polished illustration/composition and make no text or logos. Edit target: readiness illustration with book, headphones and checklist. Preserve object arrangement and charming dimensional style, but replace cream background with uniform light mint green #E2F9F3 and cream/beige book pages with white. Keep emerald, blue, coral and gold objects. No text, no characters.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-34e80978-fa43-423c-9c22-2715eec32c11.png",
+      "saved_source": "assets/images/lesson-ready-mint.png",
+      "transparent_background": false,
+      "selected": true
+    },
+    {
+      "key": "supplied-logo-final",
+      "prompt": "Use case: precise-object-edit. Correct this extracted logo only. Keep the exact qaf calligraphy shape, two mint diamonds and mint sweep unchanged. The entire emerald circular disc MUST be completely solid opaque flat dark emerald #0B4E42, with NO hole, transparent patch, stain, black spot, grain or texture anywhere inside it, especially at the upper-left. Outside the circular disc remains genuinely transparent. The calligraphy is crisp solid white, dots and accent solid light mint green. Preserve circle size and full logo silhouette. Absolutely no text. Clean flat production app icon, no shadows or gradients.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-243e4111-9029-4270-b853-5effcf301b84.png",
+      "saved_source": "assets/images/qari-mint-master.png",
+      "transparent_background": true,
+      "selected": false
+    },
+    {
+      "key": "supplied-logo-opaque",
+      "prompt": "Use case: precise-object-edit. Make the final production logo matching the supplied first reference. Use second image only for the already cleaned qaf glyph shape. Render the entire square image on a completely opaque uniform light mint #E2F9F3 background. In the centre, a completely opaque solid flat dark emerald #0B4E42 circle with the exact supplied white Arabic qaf silhouette, exactly two bright mint diamond dots and mint bowl sweep. The circle must be uniform solid dark emerald: no hole, no white or pale patch at upper left, no reflections, no highlights, no texture, no transparency inside it. Entire output is opaque, including all dark emerald areas. Keep the full circular emblem centered and occupying about 90% of the square. No text, no wordmark, no shadows, no gradient. Simple flat high-resolution app emblem faithfully matching the reference.",
+      "generated_source": "C:\\Users\\shzal\\.codex\\generated_images\\01a11be3-f475-7a63-927f-d1750b0918e7\\exec-4f5a1c37-1255-45b1-9bd6-199b6b9dce5a.png",
+      "saved_source": "assets/images/qari-mint-master.png",
+      "transparent_background": false,
+      "selected": true
+    }
+  ]
+}

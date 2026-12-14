@@ -1,0 +1,22 @@
+{
+  "previous": {
+    "apk_bytes": 109645226,
+    "image_count": 22,
+    "image_bytes": 21419338,
+    "image_zip_bytes": 21419338,
+    "wav_count": 421
+  },
+  "optimized": {
+    "apk_bytes": 97753793,
+    "image_count": 12,
+    "image_bytes": 9503364,
+    "image_zip_bytes": 9503364,
+    "wav_count": 421,
+    "path": "output/apk/AI-QARI-optimized-arm64-v6009-2026-10-07.apk",
+    "version_code": 6009,
+    "sha256": "4c73bbbe1eff8feb70cdd1111465722090a64313916e33699392d539e6385ee2",
+    "matches_previous_signing_certificate": true,
+    "zipalign_16k_passed": true,
+    "all_421_wavs_byte_identical": true
+  }
+}

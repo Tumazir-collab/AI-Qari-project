@@ -1,0 +1,15 @@
+{
+  "apk": "output/apk/AI-QARI-child-greeting-arm64-v8020-2026-10-13.apk",
+  "package": "com.example.ai_qari_project",
+  "version_code": 8020,
+  "abi": "arm64-v8a",
+  "sha256": "d8a1d0933001964a9c82a16c7e8aad3de282fb549f46faf5aaf726c3d28f4c77",
+  "bytes": 98563266,
+  "signature_verified": true,
+  "zip_alignment_verified": true,
+  "runtime_voice_files_verified": 7,
+  "all_voice_bytes_match_source": true,
+  "focused_tests_passed": 67,
+  "flutter_analysis": "No issues found",
+  "physical_device_tested": false
+}

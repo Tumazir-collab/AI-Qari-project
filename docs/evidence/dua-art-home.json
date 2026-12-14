@@ -1,0 +1,254 @@
+{
+  "assets": [
+    {
+      "slug": "waking-up",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: cozy ivory bed, tucked emerald blanket and pillow, beside a softly glowing muted-gold rising sun cue; peaceful morning. Centered compact object group filling 80-85% of square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No floor/platform/frame/backdrop; transparent. No people, text, letters, Arabic, logos, watermark.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\waking-up.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-f04ad853-ae1b-4ed3-bf15-c099a12f2026.png",
+      "production_path": "assets/explore/duas/waking-up.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "8280a10f5ffd0ca7ea18044145c8ae9c796d87ffc9dc3498ce783abcccdb4663",
+      "source_sha256": "0b7269d17507d3e053f44795da1d5ed795373e46be0b5b40d51687432173755a",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 35022,
+      "provenance": "assets/explore/duas/waking-up.webp.json"
+    },
+    {
+      "slug": "bedtime",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: cozy ivory bed with pillow and folded deep emerald blanket, gentle muted-gold crescent moon floating above as night cue; calm bedtime. Centered compact object group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No floor/platform/frame/backdrop; transparent. No people, text, letters, Arabic, logos, watermark.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\bedtime.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-d20494d8-e34a-4b4a-b2fb-dc152b403517.png",
+      "production_path": "assets/explore/duas/bedtime.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "8db4f2466857e3800fd316dd30db2f02c1b4ef3d2bb64692f849361428441d85",
+      "source_sha256": "b6f931922d1d47c604163a75ca70d344c005d79e25b3f0848061964c5ea7301b",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 32370,
+      "provenance": "assets/explore/duas/bedtime.webp.json"
+    },
+    {
+      "slug": "before-eating",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: small ivory plate holding a simple full meal, piece of bread and clear cup beside it, visibly ready to eat; appetizing, orderly. Centered compact group filling 80-85% square, readable at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No table/floor/platform/frame/backdrop; transparent. No hands, people, text, letters, Arabic, logos, watermark.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\before-eating.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-6b1f1ded-c617-445e-89de-5b4475c3ef4f.png",
+      "production_path": "assets/explore/duas/before-eating.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "e73aca6051800d7de964ecd1359556df2dc14a5c225cd237589796ccd8c5cd2c",
+      "source_sha256": "09ff4c52dac53a173ec5faca10ab2857621f68036125f370caa3442fe34696b2",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 54144,
+      "provenance": "assets/explore/duas/before-eating.webp.json"
+    },
+    {
+      "slug": "after-eating",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: finished meal cue, mostly empty ivory plate with only a few crumbs, neatly placed small fork and spoon, and nearly empty clear cup. Clearly different from a full meal; calm orderly scene.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\after-eating.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-fe9a05e0-32f7-477b-965a-d3a9c1d29c22.png",
+      "production_path": "assets/explore/duas/after-eating.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "3e2642e3a92b78e92f43bffe9bd93138908503871411c74c37b9dd7f5eaf8016",
+      "source_sha256": "a544ca3b2491fec72091ca16a52a6952a3a01f8ce3cb7103a13f9ba81d176e92",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 42158,
+      "provenance": "assets/explore/duas/after-eating.webp.json"
+    },
+    {
+      "slug": "entering-toilet",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: clean closed ivory bathroom door, small washbasin cue visible beside door, and a simple dimensional emerald arrow clearly pointing IN toward the door. View from outside. No person, no toilet depiction.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\entering-toilet.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-4e4901b1-01d1-408f-a856-29459649b4a1.png",
+      "production_path": "assets/explore/duas/entering-toilet.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "6d163545a07d09f78b7878e67f7d0ec6b5755f6177bb2c71172a2939df3eadc3",
+      "source_sha256": "b24b9667ef7fad77a7fd5131f165fb4147b07315c813449b60bb8033b7bce82c",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 24348,
+      "provenance": "assets/explore/duas/entering-toilet.webp.json"
+    },
+    {
+      "slug": "leaving-toilet",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: same clean closed ivory bathroom door and small washbasin cue, a simple dimensional emerald arrow clearly pointing OUT away from the door, and a small clean folded towel. View from outside. Distinct from entering scene. No person, no toilet depiction.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\leaving-toilet.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-b290b3a2-ecd8-4848-a4f7-f7dbf8b442d3.png",
+      "production_path": "assets/explore/duas/leaving-toilet.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "f9cd1989fd13f029cc43f1ba574ea3d53f650842482afdafac175869e1663b65",
+      "source_sha256": "ad28c0d1dbe652d646da061477f433edfc9c4e9ed6a8dd690d89cc0e7d79b2fb",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 28574,
+      "provenance": "assets/explore/duas/leaving-toilet.webp.json"
+    },
+    {
+      "slug": "before-wudu",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: elegant small ivory washbasin with gold faucet and fresh clear water beginning to flow into basin, a few gentle water droplets; cue to start washing, no full ritual tutorial or person.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\before-wudu.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-2bdeb248-11e7-404d-8927-0e6810088fbb.png",
+      "production_path": "assets/explore/duas/before-wudu.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "f02d930e545c5a968b2243d2f7627cf41948298dd57020a0b5218f874fc3fbae",
+      "source_sha256": "41893e46045d012b701e807e94f0c5ad10b1132fccd22c51a7912b53a27d0b6b",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 40936,
+      "provenance": "assets/explore/duas/before-wudu.webp.json"
+    },
+    {
+      "slug": "after-wudu",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: neatly folded clean slightly damp mint washcloth and ivory towel beside a small gold faucet and basin edge, a few tiny water droplets cue completed washing; no physical ritual prescription or person.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\after-wudu.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-3a73b13e-9855-4120-ad42-b103c1c8eabd.png",
+      "production_path": "assets/explore/duas/after-wudu.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "b01af8f5b802e34741b70092a3f7f24915952320f551d336b5269c05d88ae602",
+      "source_sha256": "684b428543dea72751e91bf2580da2666ad0e6b925310f33fb5dcb5d630886f2",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 43400,
+      "provenance": "assets/explore/duas/after-wudu.webp.json"
+    },
+    {
+      "slug": "getting-dressed",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: simple everyday emerald shirt hanging neatly on a wooden hanger, with folded ivory pants beside it; clear clothing preparation cue, clean compact grouping.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\getting-dressed.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-d034e83d-b0f0-4b02-9725-75d55915a00c.png",
+      "production_path": "assets/explore/duas/getting-dressed.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "f7a26b532ef684fc350b3ad2a20d2d6fd26b622737852516628e2766defb10fb",
+      "source_sha256": "8f9c351886afa80e958f881b410bd4c6340c08bae0e5f97aa5d4f4f899b5bf58",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 27576,
+      "provenance": "assets/explore/duas/getting-dressed.webp.json"
+    },
+    {
+      "slug": "new-clothes",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: fresh folded ivory and emerald shirt inside a small open unlabeled ivory gift box with muted gold ribbon, clear new clothing cue. No words, no tags.",
+      "style_prompt": "Polished realistic painterly 3D miniature; matte satin subtle texture; emerald #126B5B/#0B4E42, soft mint, ivory, muted warm gold #D9A441; soft upper-left studio light; transparent background; no text, letters, Arabic, logo or watermark.",
+      "source_path": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\output\\imagegen\\duas\\new-clothes.png",
+      "generated_source_path": "C:\\Users\\shzal\\.codex\\generated_images\\01a16922-ebe7-7250-8185-d21d386013bd\\exec-288faeea-9546-438a-9ca0-6e6401ce6ba6.png",
+      "production_path": "assets/explore/duas/new-clothes.webp",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "source_alpha_extrema": [
+        0,
+        255
+      ],
+      "production_sha256": "41db74baeefdedc9aa7cf0dd4f33f1f1c5c200d37fbe7f68fba790c43140c3dd",
+      "source_sha256": "f395ee768ad8a9939c86c7fe655df1576ecb7749894b489261cc3890accd2ab2",
+      "generator": "built-in image_gen",
+      "production_size_bytes": 33270,
+      "provenance": "assets/explore/duas/new-clothes.webp.json"
+    }
+  ]
+}

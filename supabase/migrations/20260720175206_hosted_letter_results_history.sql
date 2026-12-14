@@ -1,0 +1,2 @@
+-- Hosted create_pronunciation_letter_results was applied under this timestamp.
+-- The canonical schema migration is 20260701223611_create_pronunciation_letter_results.sql.

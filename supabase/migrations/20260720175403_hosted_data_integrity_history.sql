@@ -1,0 +1,2 @@
+-- Hosted repair_data_integrity was applied under this timestamp. The canonical
+-- schema migration is 20260719090446_repair_data_integrity.sql.

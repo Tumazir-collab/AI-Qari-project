@@ -1,0 +1,2 @@
+-- Hosted add_child_qari_guide_preference was applied under this timestamp.
+-- The canonical schema migration is 20260505000000_add_child_qari_guide_preference.sql.

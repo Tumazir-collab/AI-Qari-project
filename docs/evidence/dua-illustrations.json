@@ -1,0 +1,641 @@
+{
+  "date": "2026-10-23",
+  "scope": "30 daily duas; list, detail and saved library",
+  "generator": "built-in image_gen",
+  "processing": "Original PNGs preserved in output/imagegen/duas; production WebP max 384px, quality90, alpha retained. No runtime generation or new dependency. Exact prompts also accompany each WebP in an Impeccable provenance sidecar.",
+  "count": 30,
+  "production_bytes": 1049888,
+  "assets": [
+    {
+      "dua_id": 1,
+      "slug": "waking-up",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: cozy ivory bed, tucked emerald blanket and pillow, beside a softly glowing muted-gold rising sun cue; peaceful morning. Centered compact object group filling 80-85% of square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No floor/platform/frame/backdrop; transparent. No people, text, letters, Arabic, logos, watermark.",
+      "original": "output/imagegen/duas/waking-up.png",
+      "asset": "assets/explore/duas/waking-up.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 35022,
+      "sha256": "8280a10f5ffd0ca7ea18044145c8ae9c796d87ffc9dc3498ce783abcccdb4663",
+      "original_sha256": "0b7269d17507d3e053f44795da1d5ed795373e46be0b5b40d51687432173755a",
+      "provenance": "assets/explore/duas/waking-up.webp.json"
+    },
+    {
+      "dua_id": 105,
+      "slug": "bedtime",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: cozy ivory bed with pillow and folded deep emerald blanket, gentle muted-gold crescent moon floating above as night cue; calm bedtime. Centered compact object group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No floor/platform/frame/backdrop; transparent. No people, text, letters, Arabic, logos, watermark.",
+      "original": "output/imagegen/duas/bedtime.png",
+      "asset": "assets/explore/duas/bedtime.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 32370,
+      "sha256": "8db4f2466857e3800fd316dd30db2f02c1b4ef3d2bb64692f849361428441d85",
+      "original_sha256": "b6f931922d1d47c604163a75ca70d344c005d79e25b3f0848061964c5ea7301b",
+      "provenance": "assets/explore/duas/bedtime.webp.json"
+    },
+    {
+      "dua_id": 178,
+      "slug": "before-eating",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Primary request: small ivory plate holding a simple full meal, piece of bread and clear cup beside it, visibly ready to eat; appetizing, orderly. Centered compact group filling 80-85% square, readable at 64px. Polished realistic painterly 3D product miniature, matte satin subtle texture, emerald #126B5B/#0B4E42, soft mint and ivory, muted warm gold #D9A441; soft upper-left studio light. No table/floor/platform/frame/backdrop; transparent. No hands, people, text, letters, Arabic, logos, watermark.",
+      "original": "output/imagegen/duas/before-eating.png",
+      "asset": "assets/explore/duas/before-eating.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 54144,
+      "sha256": "e73aca6051800d7de964ecd1359556df2dc14a5c225cd237589796ccd8c5cd2c",
+      "original_sha256": "09ff4c52dac53a173ec5faca10ab2857621f68036125f370caa3442fe34696b2",
+      "provenance": "assets/explore/duas/before-eating.webp.json"
+    },
+    {
+      "dua_id": 180,
+      "slug": "after-eating",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: finished meal cue, mostly empty ivory plate with only a few crumbs, neatly placed small fork and spoon, and nearly empty clear cup. Clearly different from a full meal; calm orderly scene.",
+      "original": "output/imagegen/duas/after-eating.png",
+      "asset": "assets/explore/duas/after-eating.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 42158,
+      "sha256": "3e2642e3a92b78e92f43bffe9bd93138908503871411c74c37b9dd7f5eaf8016",
+      "original_sha256": "a544ca3b2491fec72091ca16a52a6952a3a01f8ce3cb7103a13f9ba81d176e92",
+      "provenance": "assets/explore/duas/after-eating.webp.json"
+    },
+    {
+      "dua_id": 10,
+      "slug": "entering-toilet",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: clean closed ivory bathroom door, small washbasin cue visible beside door, and a simple dimensional emerald arrow clearly pointing IN toward the door. View from outside. No person, no toilet depiction.",
+      "original": "output/imagegen/duas/entering-toilet.png",
+      "asset": "assets/explore/duas/entering-toilet.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 24348,
+      "sha256": "6d163545a07d09f78b7878e67f7d0ec6b5755f6177bb2c71172a2939df3eadc3",
+      "original_sha256": "b24b9667ef7fad77a7fd5131f165fb4147b07315c813449b60bb8033b7bce82c",
+      "provenance": "assets/explore/duas/entering-toilet.webp.json"
+    },
+    {
+      "dua_id": 11,
+      "slug": "leaving-toilet",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square and readable at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces, subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441, soft studio light from upper left. Transparent background with no floor/platform/frame. No people, text, letters, Arabic, logos or watermark. Primary request: same clean closed ivory bathroom door and small washbasin cue, a simple dimensional emerald arrow clearly pointing OUT away from the door, and a small clean folded towel. View from outside. Distinct from entering scene. No person, no toilet depiction.",
+      "original": "output/imagegen/duas/leaving-toilet.png",
+      "asset": "assets/explore/duas/leaving-toilet.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 28574,
+      "sha256": "f9cd1989fd13f029cc43f1ba574ea3d53f650842482afdafac175869e1663b65",
+      "original_sha256": "ad28c0d1dbe652d646da061477f433edfc9c4e9ed6a8dd690d89cc0e7d79b2fb",
+      "provenance": "assets/explore/duas/leaving-toilet.webp.json"
+    },
+    {
+      "dua_id": 12,
+      "slug": "before-wudu",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: elegant small ivory washbasin with gold faucet and fresh clear water beginning to flow into basin, a few gentle water droplets; cue to start washing, no full ritual tutorial or person.",
+      "original": "output/imagegen/duas/before-wudu.png",
+      "asset": "assets/explore/duas/before-wudu.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 40936,
+      "sha256": "f02d930e545c5a968b2243d2f7627cf41948298dd57020a0b5218f874fc3fbae",
+      "original_sha256": "41893e46045d012b701e807e94f0c5ad10b1132fccd22c51a7912b53a27d0b6b",
+      "provenance": "assets/explore/duas/before-wudu.webp.json"
+    },
+    {
+      "dua_id": 13,
+      "slug": "after-wudu",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: neatly folded clean slightly damp mint washcloth and ivory towel beside a small gold faucet and basin edge, a few tiny water droplets cue completed washing; no physical ritual prescription or person.",
+      "original": "output/imagegen/duas/after-wudu.png",
+      "asset": "assets/explore/duas/after-wudu.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 43400,
+      "sha256": "b01af8f5b802e34741b70092a3f7f24915952320f551d336b5269c05d88ae602",
+      "original_sha256": "684b428543dea72751e91bf2580da2666ad0e6b925310f33fb5dcb5d630886f2",
+      "provenance": "assets/explore/duas/after-wudu.webp.json"
+    },
+    {
+      "dua_id": 5,
+      "slug": "getting-dressed",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: simple everyday emerald shirt hanging neatly on a wooden hanger, with folded ivory pants beside it; clear clothing preparation cue, clean compact grouping.",
+      "original": "output/imagegen/duas/getting-dressed.png",
+      "asset": "assets/explore/duas/getting-dressed.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 27576,
+      "sha256": "f7a26b532ef684fc350b3ad2a20d2d6fd26b622737852516628e2766defb10fb",
+      "original_sha256": "8f9c351886afa80e958f881b410bd4c6340c08bae0e5f97aa5d4f4f899b5bf58",
+      "provenance": "assets/explore/duas/getting-dressed.webp.json"
+    },
+    {
+      "dua_id": 6,
+      "slug": "new-clothes",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: UI thumbnail for a dua learning app. Asset type: transparent cutout mini-scene. Centered compact group filling 80-85% square, clear at 64px. Polished realistic painterly 3D product miniature, matte satin surfaces and subtle texture, emerald #126B5B/#0B4E42, soft mint, ivory and muted warm gold #D9A441; soft upper-left studio light. Transparent background; no floor/platform/frame. No people, text, Arabic, letters, logos, watermark. Primary request: fresh folded ivory and emerald shirt inside a small open unlabeled ivory gift box with muted gold ribbon, clear new clothing cue. No words, no tags.",
+      "original": "output/imagegen/duas/new-clothes.png",
+      "asset": "assets/explore/duas/new-clothes.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 33270,
+      "sha256": "41db74baeefdedc9aa7cf0dd4f33f1f1c5c200d37fbe7f68fba790c43140c3dd",
+      "original_sha256": "f395ee768ad8a9939c86c7fe655df1576ecb7749894b489261cc3890accd2ab2",
+      "provenance": "assets/explore/duas/new-clothes.webp.json"
+    },
+    {
+      "dua_id": 16,
+      "slug": "leaving-home",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A cozy pale-mint and ivory house with a clearly open front door, a small emerald key beside the doorway, and one simple physical satin-gold arrow pointing away from the open door to show leaving home. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, religious figures, or extra props.",
+      "original": "output/imagegen/duas/leaving-home.png",
+      "asset": "assets/explore/duas/leaving-home.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 29786,
+      "sha256": "0192f04cbb99ad5cf35baccd3b0b0863a9d5b3cc12494092f1cc2019db75fad9",
+      "original_sha256": "76631bc28d046a1a198c1ce9d708ad7e8541a6102f706ec77c4cf3fe3999d89c",
+      "provenance": "assets/explore/duas/leaving-home.webp.json"
+    },
+    {
+      "dua_id": 18,
+      "slug": "entering-home",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A cozy pale-mint and ivory house with an inviting open front door, warm light visibly glowing from inside the doorway, and one simple physical satin-gold arrow pointing into the open door to show entering home. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, religious figures, or extra props.",
+      "original": "output/imagegen/duas/entering-home.png",
+      "asset": "assets/explore/duas/entering-home.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 33316,
+      "sha256": "99f5fce3401f168c119c9576f69013ccb345e1dda117a0e0d478dc2e609b2f0a",
+      "original_sha256": "8f517e29b38ca434a5987d7dae726c98c0e816d1bd926657d91bc83a3e6db196",
+      "provenance": "assets/explore/duas/entering-home.webp.json"
+    },
+    {
+      "dua_id": 20,
+      "slug": "entering-mosque",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A simple elegant pale-mint and ivory mosque entrance with one small emerald dome and a slender minaret as clear mosque cues, a welcoming open arched doorway, and one satin-gold physical arrow pointing toward the entrance to show entering. Keep the architecture quiet and sparse. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "original": "output/imagegen/duas/entering-mosque.png",
+      "asset": "assets/explore/duas/entering-mosque.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 29776,
+      "sha256": "2d6554deec78edde280cd4c20865f7be09e9c918535400892cf7a6ff3b15d705",
+      "original_sha256": "47a311c89dc25c45f312855a69b8f520ca7ff490712a74565b03be0bccf5fa03",
+      "provenance": "assets/explore/duas/entering-mosque.webp.json"
+    },
+    {
+      "dua_id": 21,
+      "slug": "leaving-mosque",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A simple elegant pale-mint and ivory mosque entrance with one small emerald dome and a slender minaret as clear mosque cues, its arched doorway visibly open, and one satin-gold physical arrow pointing outward and away from the entrance to show leaving. Keep the same recognizable mosque silhouette from a companion entry illustration while making the outward direction unmistakable. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "original": "output/imagegen/duas/leaving-mosque.png",
+      "asset": "assets/explore/duas/leaving-mosque.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 28538,
+      "sha256": "e43bf04698bd660324f144a2235107e51e0f070a1a38f81af2d75efbe69c7904",
+      "original_sha256": "a25fac3aced375680bff15d8a371c2420411f406d03aa980618be4bae5de11e0",
+      "provenance": "assets/explore/duas/leaving-mosque.webp.json"
+    },
+    {
+      "dua_id": 25,
+      "slug": "after-adhan",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A small elegant emerald mosque minaret with a tiny simple speaker near the top, accompanied by three gentle sculpted satin-ivory sound-wave arcs visibly radiating outward, clearly cueing the call to prayer has just been heard. No mosque complex, just the minaret and waves. Centered composition fills about 80% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, logos, watermark, people, prophets, God, or extra props.",
+      "original": "output/imagegen/duas/after-adhan.png",
+      "asset": "assets/explore/duas/after-adhan.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 24374,
+      "sha256": "e3efc12d520ea612b3a7be86bc11ffd1de29f29cd25090b1497fcf5d04dbf7fe",
+      "original_sha256": "3e85da08bf2e0ca3c799ab78f6e21a424be79d236dce44b2d82d835044e0c3b2",
+      "provenance": "assets/explore/duas/after-adhan.webp.json"
+    },
+    {
+      "dua_id": 206,
+      "slug": "boarding-transport",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature scene, transparent-background app illustration. A friendly small emerald green bus with a clearly open passenger door, visible low boarding step, and one tiny gold directional arrow rising toward the doorway to show beginning to board for a journey. Use ivory window frames and pale-mint details. Three-quarter front view, no passengers. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, route signs, logos, watermark, people, or extra props.",
+      "original": "output/imagegen/duas/boarding-transport.png",
+      "asset": "assets/explore/duas/boarding-transport.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 39950,
+      "sha256": "0e61859aa2f379eb51c5b7ab4af5853385b78153e6e0a59da61842e6bc440c27",
+      "original_sha256": "ef07872efa21266bebd9da559295fda996124d0bf13ff938d3f71cd2e3ec0fe5",
+      "provenance": "assets/explore/duas/boarding-transport.webp.json"
+    },
+    {
+      "dua_id": 207,
+      "slug": "travelling",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: an emerald satin suitcase standing upright beside a short simple winding ivory path that ends at one small gold destination pin, clearly showing a journey in progress. Keep only suitcase, short path and pin, with generous visual separation. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, map, globe, logo, watermark, people, or extra props.",
+      "original": "output/imagegen/duas/travelling.png",
+      "asset": "assets/explore/duas/travelling.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 26062,
+      "sha256": "1b9a8862c1b348732ae62f478b99157e6b56599a85cea9b0a89ab070c5532986",
+      "original_sha256": "02f0d80de3cb9e884a7ce69e5552599ca83b77c2c6d878d31de4e9c3dd726e0a",
+      "provenance": "assets/explore/duas/travelling.webp.json"
+    },
+    {
+      "dua_id": 217,
+      "slug": "returning-travel",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: one emerald satin suitcase resting beside a familiar cozy pale-mint and ivory house front door, warmly lit and clearly recognizable as home, showing the traveler has returned home. Keep the suitcase and one doorway as the only main objects. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, map, globe, logo, watermark, people, or extra props.",
+      "original": "output/imagegen/duas/returning-travel.png",
+      "asset": "assets/explore/duas/returning-travel.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 26520,
+      "sha256": "6d0d3ddb49cfc181dfe16489f6c3704bd9339acf0ad4738b3350164512812849",
+      "original_sha256": "34c88b3c78da4411456ee004a70d23a16cd79ebd08f85b3061f2d46f3dc97c6a",
+      "provenance": "assets/explore/duas/returning-travel.webp.json"
+    },
+    {
+      "dua_id": 208,
+      "slug": "entering-town",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: a small welcoming cluster of exactly three simple pale-mint and ivory town houses with emerald roofs, seen from a short curved ivory road approaching the little town; one small restrained gold directional arrow on the road points toward the houses to show entering town. Keep the village compact and readable, no landscape. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, world globe, map, logo, watermark, people, or extra props.",
+      "original": "output/imagegen/duas/entering-town.png",
+      "asset": "assets/explore/duas/entering-town.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 33788,
+      "sha256": "6587ef12fc07ab07c429e620bae4f9145872a73a9b401e0619b4629c81606f51",
+      "original_sha256": "aff210424a18cdef6fd6da2121b4a231f4ba8966351a26c7cb96aabc048694b8",
+      "provenance": "assets/explore/duas/entering-town.webp.json"
+    },
+    {
+      "dua_id": 209,
+      "slug": "market",
+      "generator": "built-in image_gen",
+      "prompt": "A single child-friendly 3D miniature transparent-background app illustration: one small friendly bazaar stall with a soft pale-mint and ivory striped awning, a neat emerald basket holding a few simple fresh produce shapes (one red apple, one yellow pear, two green leaves), and a clean compact wooden counter. Keep this as a small sparse market scene, no people and no other stalls. Centered composition fills about 82% of a square canvas. Original calm painterly 3D mini-object style, deep emerald #126B5B and #0B4E42, pale mint, ivory, restrained gold #D9A441, soft upper-left studio light, matte satin surfaces and tiny tactile texture, simple readable silhouettes at 64px. Genuine transparent background, no floor, platform, frame, text, letters, numbers, Arabic writing, price labels, signs, logos, watermark, people, or extra props.",
+      "original": "output/imagegen/duas/market.png",
+      "asset": "assets/explore/duas/market.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 39082,
+      "sha256": "68ce822348ad82130fceaabae9dfd16a61ec9bc7674cbb2d346e367506b3a436",
+      "original_sha256": "548412546c1d46498675e7ccd2ce742c17857db079aad059552d6ece7ce6ea05",
+      "provenance": "assets/explore/duas/market.webp.json"
+    },
+    {
+      "dua_id": 172,
+      "slug": "rain",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small soft rain cloud with visible gentle raindrops falling onto a fresh green leaf; unmistakable rain occurring now.",
+      "original": "output/imagegen/duas/rain.png",
+      "asset": "assets/explore/duas/rain.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 36140,
+      "sha256": "46789c7d2580733af48ccacbb7758aafdf53832087c92d18902cbeb3553286c3",
+      "original_sha256": "a5fe04aab1f0713388590ffc3516f0de61e07b534c11183e8e31d3401e19d022",
+      "provenance": "assets/explore/duas/rain.webp.json"
+    },
+    {
+      "dua_id": 173,
+      "slug": "after-rain",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A soft cloud parting to reveal warm sunshine over a small clear puddle and a fresh leaf with a few remaining droplets; rain has ended, no falling rain.",
+      "original": "output/imagegen/duas/after-rain.png",
+      "asset": "assets/explore/duas/after-rain.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 45294,
+      "sha256": "647fd3717b1d60e925f9f1363e018bfa36912d3f96862292ed8153ed87a0baee",
+      "original_sha256": "5e8ccd13f8fe8a8c8f77a2c423cbfb727d69e510a1812fe2a379181ea7452c8b",
+      "provenance": "assets/explore/duas/after-rain.webp.json"
+    },
+    {
+      "dua_id": 166,
+      "slug": "wind",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: One graceful leafy branch bending gently in a breeze, with two loose leaves carried by soft sculpted air ribbons; a calm windy day, not a storm.",
+      "original": "output/imagegen/duas/wind.png",
+      "asset": "assets/explore/duas/wind.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 58356,
+      "sha256": "86e2d54ca4d50487e8920d18edd110ca98affe4d199de080416bcbbabd9efbaf",
+      "original_sha256": "b5ccfb939f988e2a71bbe9bf6f195563a1d5d3c70727f9e059250709ee8b333f",
+      "provenance": "assets/explore/duas/wind.webp.json"
+    },
+    {
+      "dua_id": 188,
+      "slug": "sneezing",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A friendly modestly dressed child holding a white tissue over their own nose while gently sneezing, small soft air puff. Simple warm face, believable hands, no distress, no germs, no writing.",
+      "original": "output/imagegen/duas/sneezing.png",
+      "asset": "assets/explore/duas/sneezing.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 31688,
+      "sha256": "2d30fcf546cd29fbdd6786c16d7315dc58bb3cb37aff0df535cb205cef13eac2",
+      "original_sha256": "9c45c400b2b6ea1e67c6b5085cf02108a24644d7c3004ec6e024862d478b1f4b",
+      "provenance": "assets/explore/duas/sneezing.webp.json"
+    },
+    {
+      "dua_id": -188,
+      "slug": "reply-sneeze",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: Two friendly modestly dressed children in a compact scene: one holding a tissue over their nose after sneezing, the other beside them responding supportively with an open hand. One clear tissue, no speech bubbles or text; make the two-person response different from a single sneeze.",
+      "original": "output/imagegen/duas/reply-sneeze.png",
+      "asset": "assets/explore/duas/reply-sneeze.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 46880,
+      "sha256": "a7247ec40a475ede3d3e7c91193b717def98d544359e74c7e0cdd9660481b97e",
+      "original_sha256": "54afee8ad027094d7e37b7a7bc177970af33e1ee7bba4521b6e14da2836a5d6c",
+      "provenance": "assets/explore/duas/reply-sneeze.webp.json"
+    },
+    {
+      "dua_id": 147,
+      "slug": "visiting-sick",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small cozy bed with a peacefully resting person under a pale mint blanket and a visitor's hand offering a small cup of warm drink beside the bed. Gentle supportive care, no medical machinery, no pills, no distress.",
+      "original": "output/imagegen/duas/visiting-sick.png",
+      "asset": "assets/explore/duas/visiting-sick.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 39616,
+      "sha256": "02511fbac1dc83a820ad5f459194436b459b465e8f11dcbfddea939302825d7a",
+      "original_sha256": "72c5440ceb987031e50a89c31daca614201f577e7ab211de5fab5b85fe64cfab",
+      "provenance": "assets/explore/duas/visiting-sick.webp.json"
+    },
+    {
+      "dua_id": 243,
+      "slug": "bodily-pain",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: One natural forearm with a clean small soft bandage around the wrist, supported gently by the other hand. Warm skin and modest ivory sleeve, no wound, injury details, red glow, blood or medical claims.",
+      "original": "output/imagegen/duas/bodily-pain.png",
+      "asset": "assets/explore/duas/bodily-pain.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 20342,
+      "sha256": "8fffb3dcf8100a99c07db6ce8dc5305711062fc48ffcdc0aefe68885ffe6bef1",
+      "original_sha256": "d1e00c661f2b7c3455c21bad47d1e8be85b88e30cce335476208445f91b30718",
+      "provenance": "assets/explore/duas/bodily-pain.webp.json"
+    },
+    {
+      "dua_id": 121,
+      "slug": "worry-sadness",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A small friendly child in modest emerald clothing sitting with knees gently drawn up, holding a soft ivory cushion for comfort, with a mild worried expression. Compassionate and reassuring, no tears, darkness, scary scene or extreme distress.",
+      "original": "output/imagegen/duas/worry-sadness.png",
+      "asset": "assets/explore/duas/worry-sadness.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 29420,
+      "sha256": "a52418d2214ea0d0a6d90cf3888f3ccee562b79ca97d8b535a30b1b498aa7023",
+      "original_sha256": "618939cd9b237838e06e60b84c55dd641ed5d5bef939548e17edc0447ea189e3",
+      "provenance": "assets/explore/duas/worry-sadness.webp.json"
+    },
+    {
+      "dua_id": 250,
+      "slug": "forgiveness",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A natural pair of gently open hands in modest ivory cuffs supporting one small warm gold heart with a subtle mended seam. A gentle request for forgiveness and a fresh start, no halo or magical effect.",
+      "original": "output/imagegen/duas/forgiveness.png",
+      "asset": "assets/explore/duas/forgiveness.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 29948,
+      "sha256": "0af2c70c7661f1c528c1fa1f14679dd98b87b80fcd6813ab95b81f5c10850c8d",
+      "original_sha256": "af31e5b54c1dbb7dcc2aea9c8fb244b110e97f720dcc5e0d735c373fb56dd089",
+      "provenance": "assets/explore/duas/forgiveness.webp.json"
+    },
+    {
+      "dua_id": -1724,
+      "slug": "parents",
+      "generator": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset type: one purpose-specific thumbnail for a Daily Dua in a family Islamic learning app. Original polished painterly 3D illustration with softly rounded natural forms, matte satin materials and subtle texture, soft upper-left studio lighting. Deep emerald #126B5B/#0B4E42, pale mint, ivory and restrained muted warm gold #D9A441, natural warm skin where needed. One compact centered subject/mini-scene filling 80-85% of a square canvas, clear at 64px. Genuine transparent background with clean alpha edges. No backdrop, frame, floor, platform or separate ground-shadow patch. No letters, numbers, Arabic text, logos, watermark, divine figures or sacred text. No unrelated props. Child-friendly, calm, not neon. Subject: A warm compact family group of two caring parents and one child standing close together, father in ivory and emerald clothing, mother in a modest emerald headscarf, child between them. Friendly simple faces, natural proportions, family care and respect, no text or props.",
+      "original": "output/imagegen/duas/parents.png",
+      "asset": "assets/explore/duas/parents.webp",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "production_dimensions": [
+        384,
+        384
+      ],
+      "has_alpha": true,
+      "bytes": 39214,
+      "sha256": "e574ae88e0be6e39f8eb7b517a8b1759b470b4b1ee4f50ea361245ed5de1a9ab",
+      "original_sha256": "1aaa55dbbe0252f556f2111f9452aa678cd97d5e2bdfb7a72055a984e3772541",
+      "provenance": "assets/explore/duas/parents.webp.json"
+    }
+  ],
+  "provenance_bytes": 25790
+}

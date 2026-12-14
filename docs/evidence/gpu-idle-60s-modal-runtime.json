@@ -1,0 +1,19 @@
+{
+  "function_id": "fu-mHOEfnVCnBnLlL125nsfAR",
+  "autoscaler_configuration": {
+    "settings": {
+      "max_containers": 4,
+      "scaledown_window": 60
+    },
+    "default_settings": {
+      "scaledown_window": 60
+    },
+    "static_settings": {
+      "min_containers": 0,
+      "max_containers": 4,
+      "buffer_containers": 0,
+      "scaledown_window": 60
+    },
+    "override_settings": {}
+  }
+}

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 
-/// A slider field with label and value display.
 class AppSliderField extends StatelessWidget {
   const AppSliderField({
     required this.label,
@@ -21,7 +20,7 @@ class AppSliderField extends StatelessWidget {
   final double max;
   final int divisions;
   final String suffix;
-  final ValueChanged<double> onChanged;
+  final ValueChanged<double>? onChanged;
   final bool showValue;
 
   @override
@@ -34,18 +33,13 @@ class AppSliderField extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text(
-                  label,
-                  style: AppTextStyles.titleSmall(context),
-                ),
+                child: Text(label, style: AppTextStyles.titleSmall(context)),
               ),
               if (showValue)
-                Text(
-                  suffix,
-                  style: AppTextStyles.bodyMedium(context),
-                ),
+                Text(suffix, style: AppTextStyles.bodyMedium(context)),
             ],
           ),
+          const SizedBox(height: AppSpacing.xs),
           Slider(
             value: value,
             min: min,
@@ -53,8 +47,6 @@ class AppSliderField extends StatelessWidget {
             divisions: divisions,
             label: suffix,
             onChanged: onChanged,
-            activeColor: AppColors.primary,
-            inactiveColor: AppColors.neutral200,
           ),
         ],
       ),
@@ -62,7 +54,6 @@ class AppSliderField extends StatelessWidget {
   }
 }
 
-/// A compact slider field for inline use.
 class AppCompactSliderField extends StatelessWidget {
   const AppCompactSliderField({
     required this.value,
@@ -100,9 +91,9 @@ class AppCompactSliderField extends StatelessWidget {
         const SizedBox(width: AppSpacing.sm),
         Text(
           suffix,
-          style: AppTextStyles.bodyMedium(context).copyWith(
-            fontWeight: FontWeight.w600,
-          ),
+          style: AppTextStyles.bodyMedium(
+            context,
+          ).copyWith(fontWeight: FontWeight.w600),
         ),
       ],
     );

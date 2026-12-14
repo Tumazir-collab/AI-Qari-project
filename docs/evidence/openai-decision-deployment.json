@@ -1,0 +1,181 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "migration": "20261013163234",
+  "status": "deployed_verified",
+  "started_at_utc": "2026-10-13T18:10:31.125289+00:00",
+  "migration_sha256": "251cdbf69cfeddae50a75289e74c737345e39b680361889e7ca2e08dea1946f9",
+  "prior_migration_status": [
+    {
+      "name": "learning_reliability_and_guidance",
+      "version": "20261013152830"
+    }
+  ],
+  "baseline_counts": {
+    "attempts": 0,
+    "completions": 0,
+    "progress": 0,
+    "results": 0,
+    "rewards": 0,
+    "sessions": 2
+  },
+  "security_advisors_before": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ],
+  "functions_before": [
+    {
+      "slug": "assess-recitation",
+      "version": 13,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 2,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "backup_folder": "D:\\Study\\Tumazir-fyp\\AI.QARI-project\\build\\openai-decision-deployment",
+  "migration_result": [
+    {
+      "applied_version": "20261013163234",
+      "preserved_counts": {
+        "attempts": 0,
+        "completions": 0,
+        "progress": 0,
+        "results": 0,
+        "rewards": 0,
+        "sessions": 2
+      }
+    }
+  ],
+  "openai_secret_configured": true,
+  "deployed_functions": [
+    "assess-recitation",
+    "model-pronunciation"
+  ],
+  "verified_at_utc": "2026-10-13T18:18:40.607257+00:00",
+  "functions_after": [
+    {
+      "slug": "assess-recitation",
+      "version": 15,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 4,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "verification": {
+    "migration_history_matches": true,
+    "sql_source_matches": true,
+    "service_only_finalization": true,
+    "score_boundaries": [
+      {
+        "parsed": null,
+        "passed": false,
+        "score": "-1"
+      },
+      {
+        "parsed": "0",
+        "passed": false,
+        "score": "0"
+      },
+      {
+        "parsed": "49.99",
+        "passed": false,
+        "score": "49.99"
+      },
+      {
+        "parsed": "50",
+        "passed": false,
+        "score": "50"
+      },
+      {
+        "parsed": "69.99",
+        "passed": false,
+        "score": "69.99"
+      },
+      {
+        "parsed": "70",
+        "passed": true,
+        "score": "70"
+      },
+      {
+        "parsed": "100",
+        "passed": true,
+        "score": "100"
+      },
+      {
+        "parsed": null,
+        "passed": false,
+        "score": "101"
+      }
+    ],
+    "invalid_scores_rejected": true,
+    "deployed_source_matches": [
+      "_shared/openai_decision.ts",
+      "assess-recitation/index.ts",
+      "assess-recitation/assessment.ts",
+      "model-pronunciation/index.ts",
+      "model-pronunciation/handler.ts"
+    ],
+    "server_secret_digest_matches": true,
+    "authentication_gates": {
+      "assess-recitation:no_login": 401,
+      "assess-recitation:invalid_login": 401,
+      "model-pronunciation:no_login": 401,
+      "model-pronunciation:invalid_login": 401
+    },
+    "new_security_advisor_findings": [],
+    "read_only_checks": true,
+    "learning_counts_after": {
+      "attempts": 0,
+      "completions": 0,
+      "progress": 0,
+      "results": 0,
+      "rewards": 0,
+      "sessions": 2
+    },
+    "temporary_records_created": false,
+    "authenticated_audio_assessment_tested": false
+  },
+  "security_advisors_after": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ]
+}

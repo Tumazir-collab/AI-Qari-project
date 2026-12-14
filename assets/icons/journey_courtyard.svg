@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="325" viewBox="0 0 800 325">
+  <defs>
+    <radialGradient id="light" cx=".34" cy=".43" r=".62">
+      <stop stop-color="#FFF0CF"/><stop offset="1" stop-color="#EDF7F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lawn" x2="0" y2="1">
+      <stop stop-color="#C2E1C9"/><stop offset=".4" stop-color="#D9ECD8"/><stop offset="1" stop-color="#EDF7F8"/>
+    </linearGradient>
+    <linearGradient id="dome" x2=".94" y2=".42">
+      <stop stop-color="#D3E6C7"/><stop offset=".32" stop-color="#B5D7BA"/><stop offset="1" stop-color="#80B6AB"/>
+    </linearGradient>
+    <linearGradient id="plaster" x2="1" y2=".24">
+      <stop stop-color="#F5E4B9"/><stop offset=".65" stop-color="#EAD6AF"/><stop offset="1" stop-color="#D0BFA3"/>
+    </linearGradient>
+    <linearGradient id="edges">
+      <stop stop-color="#EDF7F8"/><stop offset=".1" stop-color="#EDF7F8" stop-opacity="0"/>
+      <stop offset=".9" stop-color="#EDF7F8" stop-opacity="0"/><stop offset="1" stop-color="#EDF7F8"/>
+    </linearGradient>
+    <g id="cypress"><path d="M0 0Q-18 24 -9 34Q-3 41 7 35Q16 24 0 0Z" fill="#85B7A4"/><path d="M0 4Q2 23 -5 35Q13 38 11 25Z" fill="#73A996"/><path d="M0 35v8" stroke="#91A98B" stroke-width="2.2"/></g>
+  </defs>
+  <ellipse cx="281" cy="106" rx="238" ry="104" fill="url(#light)"/>
+  <circle cx="263" cy="88" r="40" fill="#FFE4A5" opacity=".42"/>
+  <circle cx="263" cy="88" r="31" fill="#FFDC8E"/>
+  <path d="M385 78q13 -3 21 8q5 -13 20 -15M444 53q9 -2 15 6q4 -9 15 -10M493 89q7 -2 13 4q4 -7 12 -9" fill="none" stroke="#77A89E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 76Q24 65 36 62Q36 48 50 49Q65 46 70 60Q86 54 92 66Q106 66 108 76Z M560 38Q561 29 571 29Q578 13 591 21Q605 18 610 31Q621 28 625 38Z" fill="#DCEFF0"/>
+  <path d="M0 140Q72 113 139 132T277 127Q341 107 416 132T565 122T727 122L800 115V199H0Z" fill="#DDECE5"/>
+  <path d="M0 165Q102 127 241 152Q341 170 439 148Q527 121 608 141T800 132V212H0Z" fill="#D1E6DA"/>
+  <!-- A distant domed garden pavilion, with its lit facade and shaded arcade. -->
+  <path d="M28 146L104 138L164 148V185L31 194Z" fill="#BAAF95"/>
+  <path d="M26 145L103 144V190L26 196Z" fill="url(#plaster)"/>
+  <path d="M103 144L164 150V180L103 190Z" fill="#CFBDA1"/>
+  <path d="M26 142L99 138L166 146L164 150L103 145L26 148Z" fill="#F0DFB8"/>
+  <path d="M42 142V134Q42 124 54 116Q67 109 72 99Q80 108 89 113Q108 123 107 136V140Z" fill="url(#dome)"/>
+  <path d="M72 101Q62 119 62 139M72 101Q81 116 84 138" stroke="#DBE8CD" opacity=".76" stroke-width="1.4" fill="none"/>
+  <path d="M72 100V90" stroke="#BAA778" stroke-width="2"/><circle cx="72" cy="89" r="2.2" fill="#BAA778"/>
+  <path d="M36 194V169Q36 161 45 156Q54 162 54 170V192ZM64 191V167Q65 159 74 155Q83 160 83 168V190ZM116 186V166Q116 159 124 156Q131 161 131 168V184ZM143 182V165Q143 160 149 157Q155 162 155 167V181Z" fill="#9EB9A9"/>
+  <g opacity=".83">
+    <use href="#cypress" transform="translate(12 148) scale(.8)"/><use href="#cypress" transform="translate(180 144) scale(.93)"/>
+    <use href="#cypress" transform="translate(198 158) scale(.59)"/><use href="#cypress" transform="translate(651 132) scale(.72)"/>
+    <use href="#cypress" transform="translate(670 122) scale(.85)"/><use href="#cypress" transform="translate(693 132) scale(.54)"/>
+  </g>
+  <path d="M0 194Q114 164 220 176T414 178Q507 162 581 170Q700 183 800 145V325H0Z" fill="url(#lawn)"/>
+  <path d="M0 213Q81 176 188 187Q253 194 297 190Q250 203 172 194Q78 187 0 219Z" fill="#B9D6BB" opacity=".66"/>
+  <path d="M506 190Q587 175 659 183T800 167V178Q743 194 668 190Q591 181 506 190Z" fill="#C0DAC2"/>
+  <rect width="800" height="325" fill="url(#edges)"/>
+</svg>

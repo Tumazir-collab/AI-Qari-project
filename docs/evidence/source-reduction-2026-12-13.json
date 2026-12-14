@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-13",
+  "source": {
+    "tmp/reduction_1213/original/lib": {
+      "files": 189,
+      "sha256": "605442e26ed196b76a18c08b624fcd1a62d2ec13fd9727a6d2ff093118431931",
+      "physical": 44494,
+      "nonblank_excluding_line_comments": 42241,
+      "utf8_bytes_lf": 1435084,
+      "lessons": 19082,
+      "repeated_physical_lines": {
+        "4": {
+          "exact": 3340,
+          "mask_literals": 4913
+        },
+        "6": {
+          "exact": 2081,
+          "mask_literals": 4307
+        },
+        "10": {
+          "exact": 1193,
+          "mask_literals": 3238
+        }
+      }
+    },
+    "lib": {
+      "files": 194,
+      "sha256": "78fc330aff212e4cbf14a257f0e2baa41ee1a3daf059a6f19c59abff5521c402",
+      "physical": 39599,
+      "nonblank_excluding_line_comments": 37425,
+      "utf8_bytes_lf": 1315671,
+      "lessons": 14507,
+      "repeated_physical_lines": {
+        "4": {
+          "exact": 1608,
+          "mask_literals": 2594
+        },
+        "6": {
+          "exact": 552,
+          "mask_literals": 2012
+        },
+        "10": {
+          "exact": 82,
+          "mask_literals": 956
+        }
+      }
+    }
+  },
+  "dart_tokens": [
+    227679,
+    213195
+  ],
+  "default_formatter_physical_lines": [
+    44680,
+    39788
+  ],
+  "broader_source_physical_lines": [
+    101517,
+    97153
+  ],
+  "release": {
+    "before": {
+      "main.dart.js": 6819552,
+      "gzip_level_9": 1947507,
+      "sha256": "5fadb43ce9aa2839012abcceac3a388c798a17a189eac1a8e352cc5ee99bda06"
+    },
+    "after": {
+      "main.dart.js": 6798839,
+      "gzip_level_9": 1946335,
+      "sha256": "c502cb7371eb28e9a2908bd8da5073bfa99b62c97fa1c57641dacd0e99e27306"
+    },
+    "final": {
+      "main.dart.js": 6798833,
+      "gzip_level_9": 1946369,
+      "sha256": "24088312150df2ed0bfee3c3e1615e0f229e1c3a52659d4d3a426da21492cbbb"
+    }
+  },
+  "units": "Microseconds except navigation (ms), counts and bytes. Runtime profile uses 120 pumps per scenario. after denotes the first pass before the compatibility fixes and final optimizations.",
+  "runtime_controls": {
+    "lesson_scroll_offsets": [
+      200,
+      400,
+      600,
+      800,
+      905.2028985507247,
+      905.2028985507247
+    ],
+    "viewport": "390x844",
+    "runtime_dpr": 3,
+    "overview_dpr": 1
+  },
+  "round_one_separate_processes": {
+    "before": {
+      "catalog_first_us": [
+        32369,
+        32331,
+        35350
+      ],
+      "catalog_median_us": [
+        2465,
+        2484,
+        3066
+      ],
+      "catalog_p95_us": [
+        2811,
+        2779,
+        3433
+      ],
+      "lesson_navigation_ms": [
+        5889,
+        6276,
+        6336
+      ],
+      "first-explore_firstContentMicros": [
+        1320420,
+        451639,
+        431726
+      ],
+      "first-explore_medianPumpMicros": [
+        31,
+        28,
+        30
+      ],
+      "first-explore_p95PumpMicros": [
+        50,
+        53,
+        55
+      ],
+      "first-explore_scheduledFrameCount": [
+        0,
+        0,
+        0
+      ],
+      "first-explore_imageCacheBytes": [
+        1935600,
+        1935600,
+        1935600
+      ],
+      "lesson-scroll_firstContentMicros": [
+        589583,
+        613983,
+        574479
+      ],
+      "lesson-scroll_medianPumpMicros": [
+        1832,
+        1016,
+        1086
+      ],
+      "lesson-scroll_p95PumpMicros": [
+        5278,
+        3074,
+        3753
+      ],
+      "lesson-scroll_scheduledFrameCount": [
+        102,
+        102,
+        102
+      ],
+      "lesson-scroll_imageCacheBytes": [
+        7002320,
+        7002320,
+        7002320
+      ],
+      "mascot-animation_firstContentMicros": [
+        43957,
+        35855,
+        36369
+      ],
+      "mascot-animation_medianPumpMicros": [
+        442,
+        339,
+        346
+      ],
+      "mascot-animation_p95PumpMicros": [
+        1276,
+        1337,
+        1297
+      ],
+      "mascot-animation_scheduledFrameCount": [
+        120,
+        120,
+        120
+      ],
+      "mascot-animation_imageCacheBytes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "after": {
+      "catalog_first_us": [
+        62810,
+        38031,
+        55606
+      ],
+      "catalog_median_us": [
+        2992,
+        1998,
+        2377
+      ],
+      "catalog_p95_us": [
+        4093,
+        3428,
+        3295
+      ],
+      "lesson_navigation_ms": [
+        6060,
+        6908,
+        6971
+      ],
+      "first-explore_firstContentMicros": [
+        863019,
+        789762,
+        859007
+      ],
+      "first-explore_medianPumpMicros": [
+        51,
+        28,
+        46
+      ],
+      "first-explore_p95PumpMicros": [
+        111,
+        63,
+        100
+      ],
+      "first-explore_scheduledFrameCount": [
+        0,
+        0,
+        0
+      ],
+      "first-explore_imageCacheBytes": [
+        1935600,
+        1935600,
+        1935600
+      ],
+      "lesson-scroll_firstContentMicros": [
+        906290,
+        937963,
+        937421
+      ],
+      "lesson-scroll_medianPumpMicros": [
+        1960,
+        2027,
+        2578
+      ],
+      "lesson-scroll_p95PumpMicros": [
+        5735,
+        5275,
+        6508
+      ],
+      "lesson-scroll_scheduledFrameCount": [
+        102,
+        102,
+        102
+      ],
+      "lesson-scroll_imageCacheBytes": [
+        7002320,
+        7002320,
+        7002320
+      ],
+      "mascot-animation_firstContentMicros": [
+        34398,
+        36197,
+        34615
+      ],
+      "mascot-animation_medianPumpMicros": [
+        751,
+        713,
+        892
+      ],
+      "mascot-animation_p95PumpMicros": [
+        2717,
+        2457,
+        2857
+      ],
+      "mascot-animation_scheduledFrameCount": [
+        120,
+        120,
+        120
+      ],
+      "mascot-animation_imageCacheBytes": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "final_order": "F B B F F B B F F B B F",
+  "final_comparison": {
+    "before": {
+      "catalog_first_us": [
+        47705,
+        48204,
+        61557,
+        62085,
+        37276,
+        72707
+      ],
+      "catalog_median_us": [
+        3814,
+        3270,
+        4465,
+        4693,
+        2898,
+        2857
+      ],
+      "catalog_p95_us": [
+        7950,
+        4375,
+        5352,
+        7671,
+        3412,
+        3910
+      ],
+      "lesson_navigation_ms": [
+        4530,
+        6702,
+        5458,
+        4824,
+        4496,
+        3461
+      ],
+      "first-explore_firstContentMicros": [
+        585959,
+        616847,
+        823278,
+        827253,
+        418950,
+        438938
+      ],
+      "first-explore_medianPumpMicros": [
+        34,
+        37,
+        55,
+        31,
+        30,
+        28
+      ],
+      "first-explore_p95PumpMicros": [
+        57,
+        110,
+        139,
+        72,
+        98,
+        64
+      ],
+      "first-explore_scheduledFrameCount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first-explore_imageCacheBytes": [
+        1935600,
+        1935600,
+        1935600,
+        1935600,
+        1935600,
+        1935600
+      ],
+      "lesson-scroll_firstContentMicros": [
+        796638,
+        861253,
+        810132,
+        906754,
+        799775,
+        762436
+      ],
+      "lesson-scroll_medianPumpMicros": [
+        1390,
+        2147,
+        2001,
+        1880,
+        1010,
+        1078
+      ],
+      "lesson-scroll_p95PumpMicros": [
+        4635,
+        4990,
+        4446,
+        5710,
+        3567,
+        3467
+      ],
+      "lesson-scroll_scheduledFrameCount": [
+        102,
+        102,
+        102,
+        102,
+        102,
+        102
+      ],
+      "lesson-scroll_imageCacheBytes": [
+        7002320,
+        7002320,
+        7002320,
+        7002320,
+        7002320,
+        7002320
+      ],
+      "mascot-animation_firstContentMicros": [
+        27347,
+        32984,
+        42513,
+        32419,
+        34365,
+        36883
+      ],
+      "mascot-animation_medianPumpMicros": [
+        443,
+        519,
+        841,
+        564,
+        454,
+        323
+      ],
+      "mascot-animation_p95PumpMicros": [
+        1521,
+        2142,
+        2655,
+        1947,
+        1336,
+        1175
+      ],
+      "mascot-animation_scheduledFrameCount": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "mascot-animation_imageCacheBytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "final": {
+      "catalog_first_us": [
+        33971,
+        32910,
+        34295,
+        27894,
+        29057,
+        43911
+      ],
+      "catalog_median_us": [
+        200,
+        182,
+        173,
+        150,
+        163,
+        196
+      ],
+      "catalog_p95_us": [
+        606,
+        423,
+        413,
+        390,
+        430,
+        519
+      ],
+      "lesson_navigation_ms": [
+        3984,
+        4205,
+        4956,
+        4556,
+        3710,
+        3836
+      ],
+      "first-explore_firstContentMicros": [
+        773087,
+        535188,
+        817202,
+        551475,
+        468538,
+        459436
+      ],
+      "first-explore_medianPumpMicros": [
+        60,
+        33,
+        50,
+        31,
+        29,
+        32
+      ],
+      "first-explore_p95PumpMicros": [
+        125,
+        54,
+        117,
+        59,
+        52,
+        80
+      ],
+      "first-explore_scheduledFrameCount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first-explore_imageCacheBytes": [
+        1935600,
+        1935600,
+        1935600,
+        1935600,
+        1935600,
+        1935600
+      ],
+      "lesson-scroll_firstContentMicros": [
+        818753,
+        836483,
+        847309,
+        862882,
+        829679,
+        787542
+      ],
+      "lesson-scroll_medianPumpMicros": [
+        1524,
+        1519,
+        2140,
+        1398,
+        1075,
+        1003
+      ],
+      "lesson-scroll_p95PumpMicros": [
+        4386,
+        4540,
+        5716,
+        5809,
+        2846,
+        3588
+      ],
+      "lesson-scroll_scheduledFrameCount": [
+        102,
+        102,
+        102,
+        102,
+        102,
+        102
+      ],
+      "lesson-scroll_imageCacheBytes": [
+        7002320,
+        7002320,
+        7002320,
+        7002320,
+        7002320,
+        7002320
+      ],
+      "mascot-animation_firstContentMicros": [
+        26584,
+        47139,
+        28927,
+        27387,
+        43215,
+        40008
+      ],
+      "mascot-animation_medianPumpMicros": [
+        564,
+        579,
+        511,
+        606,
+        350,
+        433
+      ],
+      "mascot-animation_p95PumpMicros": [
+        1600,
+        1891,
+        2211,
+        2387,
+        1080,
+        1227
+      ],
+      "mascot-animation_scheduledFrameCount": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "mascot-animation_imageCacheBytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "deduplication_experiment": {
+    "hypothetical_lines_kept_per_ui_call": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "ui_covered": [
+      2655,
+      2104,
+      1553,
+      1057
+    ],
+    "ui_union_with_masked_four_line_repeats": [
+      4816,
+      4356,
+      3901,
+      3493
+    ]
+  }
+}

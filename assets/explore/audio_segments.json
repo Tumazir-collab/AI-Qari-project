@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "source": "https://www.hisnmuslim.com/",
+  "verified_date": "2026-10-23",
+  "verification": "Downloaded original publisher files. Checked Arabic word timestamps with local faster-whisper base, speech boundaries with Silero VAD, and retranscribed the selected start of every chapter-opening clip. Offsets skip the spoken chapter heading and leading instructions, retaining a short lead-in before the first recitation. These checks are acoustic and text checks, not a scholarly content review.",
+  "scope": "40 chapter-opening recordings. Original files are kept intact for streaming and downloads; the same start offset applies to seek, replay, repeat, duration and checkpoints. Other clips retain their original start.",
+  "limitations": [
+    "Some source recordings contain instructions or repetition counts between or after formulas; a leading offset does not remove those internal or trailing spoken instructions.",
+    "Entry 75 starts at the complete Ayat al-Kursi after the source speaker announces its name. The earlier istiadhah is before that spoken announcement.",
+    "The publisher may replace files at the same URL. Reaudit source hashes and offsets when refreshing the corpus.",
+    "Some source clips are instructions rather than complete recitations, for example entry 4 tells the listener to read Quran 3:190-200. No unsupported cut is applied to those clips."
+  ],
+  "recordings": {
+    "https://www.hisnmuslim.com/audio/ar/1.mp3": {
+      "start_ms": 6300,
+      "source_sha256": "d63f0c06418eb5df7deb7f98168cc0d133f1cb79a0009d35ebcf3ba520529412",
+      "first_recitation_words": "الحمد لله الذي أحيانا"
+    },
+    "https://www.hisnmuslim.com/audio/ar/5.mp3": {
+      "start_ms": 5300,
+      "source_sha256": "f547b76ffe76f13c5a4a2a612e0f5fca676ca666a4d8cd6a4de87d14634eb699",
+      "first_recitation_words": "الحمد لله الذي كساني"
+    },
+    "https://www.hisnmuslim.com/audio/ar/6.mp3": {
+      "start_ms": 6100,
+      "source_sha256": "9e99bc67a8694fd8e038d75d84f26b09ed9ce2c3695a7e01c5a09de71e19d3e7",
+      "first_recitation_words": "اللهم لك الحمد أنت"
+    },
+    "https://www.hisnmuslim.com/audio/ar/10.mp3": {
+      "start_ms": 5400,
+      "source_sha256": "61d2463d6bf5b7848dc1bb445004069f876c0859f0b6ca2ea91c7b4a704d2c6a",
+      "first_recitation_words": "بسم الله اللهم إني"
+    },
+    "https://www.hisnmuslim.com/audio/ar/11.mp3": {
+      "start_ms": 4800,
+      "source_sha256": "b30b274f6459fc3c3bb66f6b881931448f1ea52c5e187428e2171832a80918b7",
+      "first_recitation_words": "غفرانك"
+    },
+    "https://www.hisnmuslim.com/audio/ar/12.mp3": {
+      "start_ms": 5350,
+      "source_sha256": "6f6b716b533d3ac984002011cc18eb2219d8905da92d128c56fb0fea402d5552",
+      "first_recitation_words": "بسم الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/13.mp3": {
+      "start_ms": 7050,
+      "source_sha256": "18db47d0cd2fe1ed481d8948304f45b615b874ff679b718782e994a3f59a305e",
+      "first_recitation_words": "أشهد أن لا إله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/16.mp3": {
+      "start_ms": 6250,
+      "source_sha256": "d082def86385868392c6cd3e07c3e1d02b29308282bfa64b05ef8c09e7c79580",
+      "first_recitation_words": "بسم الله توكلت على"
+    },
+    "https://www.hisnmuslim.com/audio/ar/18.mp3": {
+      "start_ms": 6300,
+      "source_sha256": "542fc4c3515277efdd7d60f75f013ab7ca50a6e305f8371270a1895ddbe99123",
+      "first_recitation_words": "بسم الله ولجنا وبسم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/20.mp3": {
+      "start_ms": 5300,
+      "source_sha256": "406c711ff04cbe0775ec72fdf8a894337a53f9ca24983f2ae8b049cb765b2291",
+      "first_recitation_words": "أعوذ بالله العظيم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/21.mp3": {
+      "start_ms": 5350,
+      "source_sha256": "f588144fc327a4fb517a2fac0d14319047904f2c5d25e5ab6a8445708f34cb28",
+      "first_recitation_words": "بسم الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/22.mp3": {
+      "start_ms": 14700,
+      "source_sha256": "f06a1544478191cecf5b48d2c388ade08f8f08db0b60470da747c65cc017c032",
+      "first_recitation_words": "لا حول ولا قوة إلا بالله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/27.mp3": {
+      "start_ms": 5900,
+      "source_sha256": "57d19e83a452cbc7970123ea18bd0e92a47710d5d563c63d4150a8631ad734d1",
+      "first_recitation_words": "اللهم باعد بيني وبين"
+    },
+    "https://www.hisnmuslim.com/audio/ar/33.mp3": {
+      "start_ms": 5050,
+      "source_sha256": "f55484719560dc63d6daeac6dc1a46bd0ef81cf2712d4624c1656f118ba744d6",
+      "first_recitation_words": "سبحان ربي العظيم ثلاث"
+    },
+    "https://www.hisnmuslim.com/audio/ar/38.mp3": {
+      "start_ms": 5150,
+      "source_sha256": "a7c369d995517f1bbeb455ce4df448d27f9717b7d290ae29f32b6ad7edd43858",
+      "first_recitation_words": "سمع الله لمن حمده"
+    },
+    "https://www.hisnmuslim.com/audio/ar/41.mp3": {
+      "start_ms": 4650,
+      "source_sha256": "e26368fbbeb4d363c0f621644da1ab56ce38de5f6e90c23a1c9a6bbe43fea624",
+      "first_recitation_words": "سبحان ربي الأعلى ثلاث"
+    },
+    "https://www.hisnmuslim.com/audio/ar/48.mp3": {
+      "start_ms": 6800,
+      "source_sha256": "300e9f78edb4a7fea521be1a95f1a80cb6675e93a99a16ff50a8c11496a23610",
+      "first_recitation_words": "رب اغفر لي رب"
+    },
+    "https://www.hisnmuslim.com/audio/ar/52.mp3": {
+      "start_ms": 6900,
+      "source_sha256": "4a0017363fc6138198ca5b0ed9eecda20840e3f96984daa2cd0dce7d6bb2ee6b",
+      "first_recitation_words": "التحيات لله والصلوات والطيبات"
+    },
+    "https://www.hisnmuslim.com/audio/ar/53.mp3": {
+      "start_ms": 9050,
+      "source_sha256": "eb86f16ff5ab91b70ad1f0b342f5e80c8160e8edfcc30d525db70845977af125",
+      "first_recitation_words": "اللهم صل على محمد"
+    },
+    "https://www.hisnmuslim.com/audio/ar/55.mp3": {
+      "start_ms": 8350,
+      "source_sha256": "d25a120a072d07ab3a28842f1f5eb85924167d1fdb30a1767b85866a0e7775d7",
+      "first_recitation_words": "اللهــم إني أعوذ بك"
+    },
+    "https://www.hisnmuslim.com/audio/ar/66.mp3": {
+      "start_ms": 8500,
+      "source_sha256": "89f26483c51e9a7f5efcb40793e5fb6c400e01742d43de4466720c317aad6d0b",
+      "first_recitation_words": "أستغفر الله ثلاثا اللهم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/75.mp3": {
+      "start_ms": 18250,
+      "source_sha256": "f4013b5035e4108afd8d1a47376a11520cb74a7da0b307e8555a0d744392359b",
+      "first_recitation_words": "الله لا إله إلا هو الحي القيوم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/99.mp3": {
+      "start_ms": 10550,
+      "source_sha256": "57d9be074d4d46830d1846105da27d6a9cd692e5d439b6ef9c694e5db204fae6",
+      "first_recitation_words": "بسم الله الرحمن الرحيم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/116.mp3": {
+      "start_ms": 5000,
+      "source_sha256": "0436a8eb64f1192972f997494de5c2a9fe6ac4a52e41b81da3838aa9849863d8",
+      "first_recitation_words": "اللهم اهدني فيمن هديت"
+    },
+    "https://www.hisnmuslim.com/audio/ar/120.mp3": {
+      "start_ms": 5050,
+      "source_sha256": "fe28ffe44fb2d4ea67e307054070d6a0f6841c925e0c20be457a8d791c48f706",
+      "first_recitation_words": "اللهم إني عبدك ابن"
+    },
+    "https://www.hisnmuslim.com/audio/ar/147.mp3": {
+      "start_ms": 5750,
+      "source_sha256": "8b2179671464ef1e32436751a4dde8eb0d88b1e4e3e84f723a78993c1140a382",
+      "first_recitation_words": "لا بأس طهور إن"
+    },
+    "https://www.hisnmuslim.com/audio/ar/166.mp3": {
+      "start_ms": 7150,
+      "source_sha256": "1c5d4223503ec7a112c7708eeafcce7c4929217c77770c6cb0545560d5efd8df",
+      "first_recitation_words": "اللهم إني أســــــألك خيرها"
+    },
+    "https://www.hisnmuslim.com/audio/ar/172.mp3": {
+      "start_ms": 5750,
+      "source_sha256": "ddbe724592a1d861ca9e59e2fe2ffe1dbe098a2613fa69f8c278fdf201d880c4",
+      "first_recitation_words": "اللهم صيبا نافعا"
+    },
+    "https://www.hisnmuslim.com/audio/ar/173.mp3": {
+      "start_ms": 5100,
+      "source_sha256": "48d71150d8a5ec494f5ca6e138faa1480108e8763503eb4b16baf3ee5d90126c",
+      "first_recitation_words": "مطرنا بفضل الله ورحمته"
+    },
+    "https://www.hisnmuslim.com/audio/ar/178.mp3": {
+      "start_ms": 6600,
+      "source_sha256": "943ea5d058939094364691f2bcd3b159057094396192542e5652b1b8b7fd4b33",
+      "first_recitation_words": "بسم الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/180.mp3": {
+      "start_ms": 6550,
+      "source_sha256": "fe6b1c49519545d0c397a0cce3f86120aad42d03d41273a26733c13cfb595618",
+      "first_recitation_words": "الحمد لله الذي أطعمني"
+    },
+    "https://www.hisnmuslim.com/audio/ar/188.mp3": {
+      "start_ms": 5500,
+      "source_sha256": "04d552c2ce164602b12b3310ff47b51e0c11f85aec3090727377959db59e68e4",
+      "first_recitation_words": "الحمد لله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/189.mp3": {
+      "start_ms": 6600,
+      "source_sha256": "982f0cd1604372d3ec4ac718e35e5be4edbd8b3eabff7754d6de9c73408be606",
+      "first_recitation_words": "يهديكم الله ويصلح بالكم"
+    },
+    "https://www.hisnmuslim.com/audio/ar/206.mp3": {
+      "start_ms": 7400,
+      "source_sha256": "7c449b12ac105fb7f70cc9a94dcc8e23a9a4f03234ead075c090563be40739f1",
+      "first_recitation_words": "بسم الله والحمد لله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/207.mp3": {
+      "start_ms": 5100,
+      "source_sha256": "5bd6796919ee77f40b333cd47eca0355537279ed2554e0af3e51e5aecb361bc9",
+      "first_recitation_words": "الله أكبر الله أكبر"
+    },
+    "https://www.hisnmuslim.com/audio/ar/208.mp3": {
+      "start_ms": 5400,
+      "source_sha256": "c134f2b098081d7145ccf0cf47c1e1c33312179348c5e365ff5d8c435e87fe69",
+      "first_recitation_words": "اللهم رب السموات السبع"
+    },
+    "https://www.hisnmuslim.com/audio/ar/209.mp3": {
+      "start_ms": 5550,
+      "source_sha256": "8482fb61e248718f1c05f2f225cb0d39c348fc67eef707d92e0c82e2629c0f67",
+      "first_recitation_words": "لا إله إلا الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/217.mp3": {
+      "start_ms": 11050,
+      "source_sha256": "3afa75c78e9686b47949f5ab35453106e654a8c9d9731a1df5a1cb9cca54bbd0",
+      "first_recitation_words": "لا إله إلا الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/243.mp3": {
+      "start_ms": 8600,
+      "source_sha256": "236311f4855ecc517e4bcc5a1f16785197b77071c5e199719896ab2ac7fc0b56",
+      "first_recitation_words": "بسم الله"
+    },
+    "https://www.hisnmuslim.com/audio/ar/248.mp3": {
+      "start_ms": 7750,
+      "source_sha256": "24160dfbc37aacb752572bc58cdf300cb0cf812a4b59ea5a4fb813aa8ebd5a3c",
+      "first_recitation_words": "والله إني لأستغفر الله"
+    }
+  }
+}

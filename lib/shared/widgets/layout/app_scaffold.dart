@@ -1,56 +1,193 @@
+import 'courtyard_home_header.dart';
+import 'flowing_scene_header.dart';
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
+import 'app_background.dart';
 
-/// A base scaffold wrapper with consistent styling and optional refresh indicator.
-class AppScaffold extends StatelessWidget {
-  const AppScaffold({
+class AppScreenScaffold extends StatelessWidget {
+  const AppScreenScaffold({
     required this.title,
-    required this.body,
+    required this.children,
+    this.subtitle,
     this.actions,
+    this.headerTrailing,
     this.onRefresh,
     this.bottomNavigationBar,
     this.floatingActionButton,
-    this.backgroundColor = AppColors.authBackground,
+    this.padding = const EdgeInsets.all(AppSpacing.screenPadding),
+    this.scrollController,
+    this.scrollStorageKey,
+    this.showHeader = true,
+    this.scrollable = true,
+    this.footer,
+    this.embedded = false,
+    this.maxContentWidth,
     super.key,
   });
 
   final String title;
-  final Widget body;
+  final String? subtitle;
   final List<Widget>? actions;
+  final Widget? headerTrailing;
   final Future<void> Function()? onRefresh;
   final Widget? bottomNavigationBar;
   final Widget? floatingActionButton;
-  final Color backgroundColor;
+  final EdgeInsetsGeometry padding;
+  final ScrollController? scrollController;
+  final PageStorageKey<String>? scrollStorageKey;
+  final bool showHeader;
+  final bool scrollable;
+  final Widget? footer;
+  final bool embedded;
+  final double? maxContentWidth;
+  final List<Widget> children;
 
   @override
   Widget build(BuildContext context) {
-    final refreshCallback = onRefresh;
-    final scaffoldBody = refreshCallback != null
-        ? RefreshIndicator(
-            onRefresh: refreshCallback,
-            child: body,
-          )
-        : body;
+    final toolbarHeight = BrandedPageTitle.toolbarHeight(context);
+    final content = <Widget>[
+      if (showHeader &&
+          (embedded || subtitle != null || headerTrailing != null)) ...[
+        AppWelcomeHeader(
+          title: embedded ? title : null,
+          subtitle: subtitle,
+          trailing: headerTrailing,
+        ),
+        const SizedBox(height: AppSpacing.sectionSpacingLarge),
+      ],
+      ...children,
+    ];
+    final body = SafeArea(
+      top: false,
+      bottom: footer == null,
+      child: scrollable
+          ? ListView(
+              key: scrollStorageKey,
+              primary: false,
+              controller: scrollController,
+              physics: onRefresh == null
+                  ? const ClampingScrollPhysics()
+                  : const AlwaysScrollableScrollPhysics(),
+              padding: padding,
+              children: content,
+            )
+          : Padding(
+              padding: padding,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: content,
+              ),
+            ),
+    );
+
+    final decoratedBody = AppBackground(
+      showPattern: !embedded,
+      child: onRefresh == null || !scrollable
+          ? body
+          : RefreshIndicator(onRefresh: onRefresh!, child: body),
+    );
+    final pinnedFooter = footer == null
+        ? bottomNavigationBar
+        : Padding(
+            padding: EdgeInsets.only(
+              bottom: MediaQuery.viewInsetsOf(context).bottom,
+            ),
+            child: Material(
+              color: AppColors.appBackground,
+              child: Center(
+                heightFactor: 1,
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(
+                    maxWidth: maxContentWidth ?? double.infinity,
+                  ),
+                  child: SafeArea(
+                    top: false,
+                    minimum: const EdgeInsets.fromLTRB(
+                      AppSpacing.screenPadding,
+                      AppSpacing.sm,
+                      AppSpacing.screenPadding,
+                      AppSpacing.sm,
+                    ),
+                    child: footer!,
+                  ),
+                ),
+              ),
+            ),
+          );
+
+    if (embedded) {
+      return Align(
+        alignment: Alignment.topCenter,
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxWidth: maxContentWidth ?? 1040),
+          child: decoratedBody,
+        ),
+      );
+    }
 
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: AppColors.appBackground,
       appBar: AppBar(
-        title: Text(title),
+        backgroundColor: AppColors.appBackground,
+        centerTitle: false,
+        toolbarHeight: toolbarHeight,
+        title: BrandedPageTitle(title),
         actions: actions,
       ),
-      body: scaffoldBody,
-      bottomNavigationBar: bottomNavigationBar,
+      body: Center(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxWidth: maxContentWidth ?? 1040),
+          child: decoratedBody,
+        ),
+      ),
+      bottomNavigationBar: pinnedFooter,
       floatingActionButton: floatingActionButton,
     );
   }
 }
 
-/// A scaffold specifically for auth screens with centered content.
+class AppWelcomeHeader extends StatelessWidget {
+  const AppWelcomeHeader({this.title, this.subtitle, this.trailing, super.key});
+
+  final String? title, subtitle;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(AppSpacing.cardPaddingLarge),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (title != null)
+                  Text(title!, style: AppTextStyles.headlineSmall(context)),
+                if (subtitle != null) ...[
+                  if (title != null) const SizedBox(height: AppSpacing.sm),
+                  Text(subtitle!, style: AppTextStyles.bodyMedium(context)),
+                ],
+              ],
+            ),
+          ),
+          if (trailing != null) ...[
+            const SizedBox(width: AppSpacing.md),
+            trailing!,
+          ],
+        ],
+      ),
+    );
+  }
+}
+
 class AppAuthScaffold extends StatelessWidget {
   const AppAuthScaffold({
     required this.title,
     required this.subtitle,
     required this.child,
+    this.illustrationAsset = AppAssets.authWelcome,
     this.backgroundColor = AppColors.authBackground,
     super.key,
   });
@@ -58,60 +195,53 @@ class AppAuthScaffold extends StatelessWidget {
   final String title;
   final String subtitle;
   final Widget child;
+  final String illustrationAsset;
   final Color backgroundColor;
 
   @override
   Widget build(BuildContext context) {
+    final keyboardVisible = MediaQuery.viewInsetsOf(context).bottom > 0;
     return Scaffold(
       backgroundColor: backgroundColor,
-      body: SafeArea(
-        child: LayoutBuilder(
-          builder: (context, constraints) {
-            return SingleChildScrollView(
-              padding: EdgeInsets.only(
-                left: AppSpacing.authScreenPadding,
-                right: AppSpacing.authScreenPadding,
-                bottom: MediaQuery.viewInsetsOf(context).bottom + AppSpacing.xxl,
-              ),
-              child: ConstrainedBox(
-                constraints: BoxConstraints(minHeight: constraints.maxHeight),
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    SizedBox(
-                      height: constraints.maxHeight < 700 ? AppSpacing.lg : AppSpacing.xxxl,
-                    ),
-                    Text(
-                      title,
-                      textAlign: TextAlign.center,
-                      style: AppTextStyles.authTitle(context),
-                    ),
-                    const SizedBox(height: AppSpacing.md),
-                    Text(
-                      subtitle,
-                      textAlign: TextAlign.center,
-                      style: AppTextStyles.authSubtitle(context),
-                    ),
-                    const SizedBox(height: AppSpacing.lg + AppSpacing.sm),
-                    AppAuthCard(child: child),
-                    const SizedBox(height: AppSpacing.xxxl),
-                  ],
+      body: AppBackground(
+        child: SafeArea(
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              return SingleChildScrollView(
+                padding: EdgeInsets.only(
+                  left: AppSpacing.authScreenPadding,
+                  right: AppSpacing.authScreenPadding,
+                  bottom: AppSpacing.xxl,
                 ),
-              ),
-            );
-          },
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                  child: Column(
+                    children: [
+                      const Padding(
+                        padding: EdgeInsets.symmetric(vertical: 16),
+                        child: CourtyardBrand(),
+                      ),
+                      _AuthResponsiveLayout(
+                        keyboardVisible: keyboardVisible,
+                        title: title,
+                        subtitle: subtitle,
+                        illustrationAsset: illustrationAsset,
+                        child: child,
+                      ),
+                    ],
+                  ),
+                ),
+              );
+            },
+          ),
         ),
       ),
     );
   }
 }
 
-/// A styled card for auth screen content.
 class AppAuthCard extends StatelessWidget {
-  const AppAuthCard({
-    required this.child,
-    super.key,
-  });
+  const AppAuthCard({required this.child, super.key});
 
   final Widget child;
 
@@ -138,7 +268,94 @@ class AppAuthCard extends StatelessWidget {
           ),
         ],
       ),
-      child: child,
+      child: Material(type: MaterialType.transparency, child: child),
+    );
+  }
+}
+
+class _AuthResponsiveLayout extends StatelessWidget {
+  const _AuthResponsiveLayout({
+    required this.keyboardVisible,
+    required this.title,
+    required this.subtitle,
+    required this.illustrationAsset,
+    required this.child,
+  });
+
+  final bool keyboardVisible;
+  final String title;
+  final String subtitle;
+  final String illustrationAsset;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final wide = constraints.maxWidth >= 760;
+        final intro = _AuthIntro(
+          title: title,
+          subtitle: subtitle,
+          illustrationAsset: illustrationAsset,
+          compact: !wide,
+          keyboardVisible: keyboardVisible,
+        );
+        final form = AppAuthCard(child: child);
+
+        if (wide) {
+          return Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Flexible(child: intro),
+              const SizedBox(width: AppSpacing.xxxl),
+              Flexible(child: form),
+            ],
+          );
+        }
+
+        return Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const SizedBox(height: AppSpacing.lg),
+            intro,
+            const SizedBox(height: AppSpacing.lg),
+            form,
+            const SizedBox(height: AppSpacing.xxxl),
+          ],
+        );
+      },
+    );
+  }
+}
+
+class _AuthIntro extends StatelessWidget {
+  const _AuthIntro({
+    required this.keyboardVisible,
+    required this.title,
+    required this.subtitle,
+    required this.illustrationAsset,
+    required this.compact,
+  });
+
+  final bool keyboardVisible;
+  final String title;
+  final String subtitle;
+  final String illustrationAsset;
+  final bool compact;
+
+  @override
+  Widget build(BuildContext context) {
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 460),
+      child: FlowingSceneHeader(
+        title: title,
+        subtitle: subtitle,
+        guideAsset: illustrationAsset == AppAssets.authWelcome
+            ? AppAssets.qariaTumazir
+            : illustrationAsset,
+        minHeight: compact ? 210 : 320,
+        compact: keyboardVisible,
+      ),
     );
   }
 }

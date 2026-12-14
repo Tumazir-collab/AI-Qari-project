@@ -1,0 +1,783 @@
+{
+  "checked_at_utc": "2026-10-16T15:38:54.002350Z",
+  "catalog_items": 782,
+  "available_recordings": 642,
+  "missing_recordings": 140,
+  "takhti8_missing_by_part": {
+    "part_1": 84,
+    "part_2": 56
+  },
+  "takhtis": [
+    {
+      "takhti": 1,
+      "items": 30,
+      "available": 30,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 2,
+      "items": 127,
+      "available": 127,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 3,
+      "items": 15,
+      "available": 15,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 4,
+      "items": 84,
+      "available": 84,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 5,
+      "items": 84,
+      "available": 84,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 6,
+      "items": 54,
+      "available": 54,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 7,
+      "items": 99,
+      "available": 99,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 8,
+      "items": 140,
+      "available": 0,
+      "missing_count": 140,
+      "missing": [
+        {
+          "id": "t8_p1_item_001-0",
+          "arabic": "بَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_002-0",
+          "arabic": "بُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_003-0",
+          "arabic": "بِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_004-0",
+          "arabic": "تَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_005-0",
+          "arabic": "تُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_006-0",
+          "arabic": "تِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_007-0",
+          "arabic": "ثَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_008-0",
+          "arabic": "ثُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_009-0",
+          "arabic": "ثِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_010-0",
+          "arabic": "حَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_011-0",
+          "arabic": "حُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_012-0",
+          "arabic": "حِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_013-0",
+          "arabic": "خَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_014-0",
+          "arabic": "خُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_015-0",
+          "arabic": "خِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_016-0",
+          "arabic": "رَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_017-0",
+          "arabic": "رُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_018-0",
+          "arabic": "رِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_019-0",
+          "arabic": "زَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_020-0",
+          "arabic": "زُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_021-0",
+          "arabic": "زِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_022-0",
+          "arabic": "طَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_023-0",
+          "arabic": "طُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_024-0",
+          "arabic": "طِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_025-0",
+          "arabic": "ظَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_026-0",
+          "arabic": "ظُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p1_item_027-0",
+          "arabic": "ظِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_001-0",
+          "arabic": "فَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_002-0",
+          "arabic": "فُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_003-0",
+          "arabic": "فِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_004-0",
+          "arabic": "هَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_005-0",
+          "arabic": "هُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_006-0",
+          "arabic": "هِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_007-0",
+          "arabic": "یَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_008-0",
+          "arabic": "یُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_009-0",
+          "arabic": "یِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_010-0",
+          "arabic": "ءَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_011-0",
+          "arabic": "اُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_012-0",
+          "arabic": "اِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_013-0",
+          "arabic": "جَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_014-0",
+          "arabic": "جُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_015-0",
+          "arabic": "جِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_016-0",
+          "arabic": "دَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_017-0",
+          "arabic": "دُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_018-0",
+          "arabic": "دِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_019-0",
+          "arabic": "ذَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_020-0",
+          "arabic": "ذُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_021-0",
+          "arabic": "ذِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_022-0",
+          "arabic": "سَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_023-0",
+          "arabic": "سُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_024-0",
+          "arabic": "سِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_025-0",
+          "arabic": "شَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_026-0",
+          "arabic": "شُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_027-0",
+          "arabic": "شِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_028-0",
+          "arabic": "صَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_029-0",
+          "arabic": "صُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_030-0",
+          "arabic": "صِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_001-0",
+          "arabic": "ضَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_002-0",
+          "arabic": "ضُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_003-0",
+          "arabic": "ضِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_004-0",
+          "arabic": "عَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_005-0",
+          "arabic": "عُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_006-0",
+          "arabic": "عِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_007-0",
+          "arabic": "غَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_008-0",
+          "arabic": "غُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_009-0",
+          "arabic": "غِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_010-0",
+          "arabic": "قَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_011-0",
+          "arabic": "قُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_012-0",
+          "arabic": "قِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_013-0",
+          "arabic": "كَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_014-0",
+          "arabic": "كُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_015-0",
+          "arabic": "كِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_016-0",
+          "arabic": "لَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_017-0",
+          "arabic": "لُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_018-0",
+          "arabic": "لِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_019-0",
+          "arabic": "مَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_020-0",
+          "arabic": "مُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_021-0",
+          "arabic": "مِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_022-0",
+          "arabic": "نَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_023-0",
+          "arabic": "نُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_024-0",
+          "arabic": "نِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_025-0",
+          "arabic": "وَا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_026-0",
+          "arabic": "وُوۡا",
+          "asset": null
+        },
+        {
+          "id": "t8_p3_item_027-0",
+          "arabic": "وِیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_001-0",
+          "arabic": "تَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_002-0",
+          "arabic": "تَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_003-0",
+          "arabic": "ثَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_004-0",
+          "arabic": "ثَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_005-0",
+          "arabic": "دَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_006-0",
+          "arabic": "دَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_007-0",
+          "arabic": "ذَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_008-0",
+          "arabic": "ذَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_009-0",
+          "arabic": "رَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_010-0",
+          "arabic": "رَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_011-0",
+          "arabic": "زَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_012-0",
+          "arabic": "زَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_013-0",
+          "arabic": "سَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_014-0",
+          "arabic": "سَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_015-0",
+          "arabic": "شَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_016-0",
+          "arabic": "شَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_017-0",
+          "arabic": "صَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_018-0",
+          "arabic": "صَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_019-0",
+          "arabic": "ضَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_020-0",
+          "arabic": "ضَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_021-0",
+          "arabic": "طَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_022-0",
+          "arabic": "طَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_023-0",
+          "arabic": "ظَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_024-0",
+          "arabic": "ظَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_025-0",
+          "arabic": "لَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_026-0",
+          "arabic": "لَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_027-0",
+          "arabic": "نَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_028-0",
+          "arabic": "نَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_029-0",
+          "arabic": "اَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_part2_item_030-0",
+          "arabic": "اَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_031-0",
+          "arabic": "بَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_032-0",
+          "arabic": "بَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_033-0",
+          "arabic": "جَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_034-0",
+          "arabic": "جَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_035-0",
+          "arabic": "حَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_036-0",
+          "arabic": "حَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_037-0",
+          "arabic": "خَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_038-0",
+          "arabic": "خَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_039-0",
+          "arabic": "عَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_040-0",
+          "arabic": "عَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_041-0",
+          "arabic": "غَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_042-0",
+          "arabic": "غَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_043-0",
+          "arabic": "فَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_044-0",
+          "arabic": "فَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_045-0",
+          "arabic": "قَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_046-0",
+          "arabic": "قَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_047-0",
+          "arabic": "كَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_048-0",
+          "arabic": "كَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_049-0",
+          "arabic": "مَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_050-0",
+          "arabic": "مَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_051-0",
+          "arabic": "وَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_052-0",
+          "arabic": "وَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_053-0",
+          "arabic": "هَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_054-0",
+          "arabic": "هَیۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_055-0",
+          "arabic": "یَوۡ",
+          "asset": null
+        },
+        {
+          "id": "t8_p2_item_056-0",
+          "arabic": "یَیۡ",
+          "asset": null
+        }
+      ]
+    },
+    {
+      "takhti": 9,
+      "items": 101,
+      "available": 101,
+      "missing_count": 0,
+      "missing": []
+    },
+    {
+      "takhti": 10,
+      "items": 48,
+      "available": 48,
+      "missing_count": 0,
+      "missing": []
+    }
+  ]
+}

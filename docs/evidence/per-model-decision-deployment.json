@@ -1,0 +1,128 @@
+{
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "status": "deployed_verified",
+  "scoring_method": "per-model-max-v1",
+  "started_at_utc": "2026-10-13T19:42:51.580202+00:00",
+  "source_sha256": {
+    "_shared/openai_decision.ts": "fed62a8e33d95344264d1b8ea1a33016c08c116ef49f7f4be94dff070bdf58ec",
+    "assess-recitation/index.ts": "307f634ba62a663fb4cb7eb4633cc63e852b642792605e2f81c9dd7c9523478f",
+    "assess-recitation/assessment.ts": "21dff778594cd7562aa1907f205ee786b2aab43cd8ba503d93b8f86afd86e3bc",
+    "model-pronunciation/index.ts": "9295bdbde2390abed32df7ad8a65f43046eae49afb8d0bf38067029bb26e3abd",
+    "model-pronunciation/handler.ts": "b1c8255e645f3a75b8844f16e25000a79f8bc919097cd95cfc75d698c056d6aa"
+  },
+  "functions_before": [
+    {
+      "slug": "assess-recitation",
+      "version": 16,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 5,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "schema_before": [
+    {
+      "name": "finalize_recitation",
+      "schema": "public",
+      "source_hash": "85459a369aacb31ed798c1754112e81f"
+    },
+    {
+      "name": "learner_dashboard_summary",
+      "schema": "public",
+      "source_hash": "55c7c4425094e149447f509a3664b8a0"
+    },
+    {
+      "name": "assessment_sound_score",
+      "schema": "qari_private",
+      "source_hash": "fc6f141816e771c3913bfe8772d31c0d"
+    },
+    {
+      "name": "decision_sound_score",
+      "schema": "qari_private",
+      "source_hash": "88f5a642be3990c9308b0863e4f7a1b4"
+    },
+    {
+      "name": "pronunciation_exception",
+      "schema": "qari_private",
+      "source_hash": "f9f5db004ba09361d644a5a6fee76f9b"
+    }
+  ],
+  "baseline_counts": {
+    "attempts": 17,
+    "completions": 0,
+    "progress": 5,
+    "results": 17,
+    "rewards": 2,
+    "sessions": 6
+  },
+  "security_advisors_before": [
+    {
+      "name": "auth_leaked_password_protection",
+      "title": "Leaked Password Protection Disabled",
+      "level": "WARN",
+      "facing": "EXTERNAL",
+      "categories": [
+        "SECURITY"
+      ],
+      "description": "Leaked password protection is currently disabled.",
+      "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+      "metadata": {
+        "entity": "Auth",
+        "type": "auth"
+      },
+      "cache_key": "auth_leaked_password_protection"
+    }
+  ],
+  "migration_applied": false,
+  "deployed_functions": [
+    "assess-recitation",
+    "model-pronunciation"
+  ],
+  "verified_at_utc": "2026-10-13T19:46:45.935505+00:00",
+  "functions_after": [
+    {
+      "slug": "assess-recitation",
+      "version": 17,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 6,
+      "verify_jwt": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "verification": {
+    "source_matches": [
+      "_shared/openai_decision.ts",
+      "assess-recitation/index.ts",
+      "assess-recitation/assessment.ts",
+      "model-pronunciation/index.ts",
+      "model-pronunciation/handler.ts"
+    ],
+    "schema_functions_unchanged": true,
+    "learning_counts_after": {
+      "attempts": 17,
+      "completions": 0,
+      "progress": 5,
+      "results": 17,
+      "rewards": 2,
+      "sessions": 6
+    },
+    "server_key_digest_matches": true,
+    "authentication_gates": {
+      "assess-recitation": 401,
+      "model-pronunciation": 401
+    },
+    "new_security_findings": 0,
+    "read_only_checks": true,
+    "temporary_records_created": false,
+    "authenticated_audio_assessment_tested": false
+  }
+}

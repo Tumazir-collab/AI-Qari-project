@@ -1,0 +1,34 @@
+{
+  "object_id": "fu-mHOEfnVCnBnLlL125nsfAR",
+  "app_id": "ap-ILj7SRLAdyYa69NdVTkiU8",
+  "cpu": 4.0,
+  "memory_mib": 8192,
+  "gpus": [
+    [
+      "L4",
+      1
+    ]
+  ],
+  "web_info": {
+    "web_url": "https://tumazir--ai-qari-pronunciation-review-web.modal.run",
+    "method": null,
+    "unauthenticated": false
+  },
+  "autoscaler_configuration": {
+    "settings": {
+      "max_containers": 4,
+      "scaledown_window": 60
+    },
+    "default_settings": {
+      "scaledown_window": 60
+    },
+    "static_settings": {
+      "min_containers": 0,
+      "max_containers": 4,
+      "buffer_containers": 0,
+      "scaledown_window": 60
+    },
+    "override_settings": {},
+    "override_events": {}
+  }
+}

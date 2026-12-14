@@ -1,0 +1,16 @@
+project_id = "gfqzpfcxjkvfubaauzvx"
+
+[functions.assess-recitation]
+verify_jwt = true
+
+[functions.model-pronunciation]
+verify_jwt = true
+
+[functions.delete-learner]
+verify_jwt = true
+
+[functions.admin-operation]
+verify_jwt = true
+
+[functions.audio-cleanup]
+verify_jwt = true

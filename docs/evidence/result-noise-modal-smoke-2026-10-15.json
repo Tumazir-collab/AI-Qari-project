@@ -1,0 +1,78 @@
+{
+  "url": "https://tumazir--ai-qari-pronunciation-review-web.modal.run",
+  "health": {
+    "ready": true,
+    "model": "obadx/muaalem-model-v3_2",
+    "service_version": "local-model-comparison-v7",
+    "browser_origins": [],
+    "noise_method": "webrtc-vad-dsp-v1",
+    "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+    "policy_version": "takhti1-letter-names-v1",
+    "device": "cuda",
+    "item_count": 10,
+    "lesson_item_count": 716,
+    "lesson_takhtis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "zipformer": {
+      "ready": true,
+      "model": "Quran-Lab/zipformer_p-arabic-v3",
+      "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+      "device": "cpu"
+    }
+  },
+  "cold_health_seconds": 19.641,
+  "muaalem_inference_seconds": 2.152,
+  "zipformer_inference_seconds": 0.151,
+  "synthetic_audio": true,
+  "authentication": true,
+  "paired_inference": true,
+  "cached_retry": true,
+  "changed_audio_rejected": true,
+  "review_saved": true,
+  "browser_origin_rejected": true,
+  "noise_advice": {
+    "method": "webrtc-vad-dsp-v1",
+    "speech_seconds": 0.1,
+    "background_seconds": 0.8,
+    "status": "insufficient_audio",
+    "noise_score": null,
+    "has_background_noise": null,
+    "noise_level": null,
+    "reason": "not_enough_speech"
+  },
+  "noise_synthetic_checks": [
+    {
+      "method": "webrtc-vad-dsp-v1",
+      "speech_seconds": 1.12,
+      "background_seconds": 0.88,
+      "status": "ok",
+      "noise_score": 0,
+      "has_background_noise": false,
+      "noise_level": "low",
+      "estimated_snr_db": 63.13,
+      "noise_rms_dbfs": -80.79
+    },
+    {
+      "method": "webrtc-vad-dsp-v1",
+      "speech_seconds": 1.2,
+      "background_seconds": 0.7,
+      "status": "ok",
+      "noise_score": 46,
+      "has_background_noise": true,
+      "noise_level": "moderate",
+      "estimated_snr_db": 16.07,
+      "noise_rms_dbfs": -33.72
+    }
+  ],
+  "noise_cached_retry": true
+}

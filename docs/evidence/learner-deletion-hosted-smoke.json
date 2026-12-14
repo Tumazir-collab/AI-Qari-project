@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-06T20:31:07.101Z",
+  "project_ref": "gfqzpfcxjkvfubaauzvx",
+  "checks": [
+    "All 13 learner-related tables populated before deletion",
+    "Unauthenticated and foreign-parent deletion rejected; target and recording preserved",
+    "Child and all 13 related tables deleted, nested and orphan recordings removed",
+    "Sibling, sibling recording, and parent account preserved"
+  ],
+  "before": {
+    "child_checklist_items": 1,
+    "child_study_routines": 1,
+    "learner_reward_events": 1,
+    "learner_reward_routines": 1,
+    "learning_sessions": 1,
+    "lesson_sessions": 1,
+    "pronunciation_letter_results": 1,
+    "pronunciation_results": 1,
+    "qaida_item_progress": 1,
+    "recitation_attempts": 1,
+    "study_plan_items": 1,
+    "study_session_checklists": 1,
+    "takhti_completions": 1
+  },
+  "after": {
+    "child_checklist_items": 0,
+    "child_study_routines": 0,
+    "learner_reward_events": 0,
+    "learner_reward_routines": 0,
+    "learning_sessions": 0,
+    "lesson_sessions": 0,
+    "pronunciation_letter_results": 0,
+    "pronunciation_results": 0,
+    "qaida_item_progress": 0,
+    "recitation_attempts": 0,
+    "study_plan_items": 0,
+    "study_session_checklists": 0,
+    "takhti_completions": 0
+  },
+  "storage_verification": {
+    "nested": {
+      "cached_status": 400,
+      "cached_cdn": "DYNAMIC",
+      "fresh_status": 400,
+      "fresh_cdn": "DYNAMIC"
+    },
+    "orphan": {
+      "cached_status": 400,
+      "cached_cdn": "DYNAMIC",
+      "fresh_status": 400,
+      "fresh_cdn": "DYNAMIC"
+    }
+  },
+  "temporary_users_removed": 2,
+  "synthetic_data_only": true
+}

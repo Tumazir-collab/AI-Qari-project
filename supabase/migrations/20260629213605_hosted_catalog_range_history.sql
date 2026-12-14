@@ -1,0 +1,2 @@
+-- Hosted enforce_catalog_takhti_range was applied under this timestamp. The
+-- canonical schema migration is 20260630000000_enforce_catalog_takhti_range.sql.

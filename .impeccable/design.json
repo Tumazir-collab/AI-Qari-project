@@ -1,0 +1,358 @@
+{
+  "platform": "android",
+  "mode": "operate",
+  "direction": "warm learning courtyard",
+  "approval": "User approved all three mockups and requested imagegen assets.",
+  "navigation": {
+    "parent": [
+      "Home",
+      "Plan",
+      "Progress",
+      "Explore",
+      "Settings"
+    ],
+    "child": [
+      "Learn",
+      "Practice",
+      "My stars"
+    ],
+    "railBreakpoint": 840,
+    "bottomBar": {
+      "style": "Shared emerald dock with raised gold circular active button and smooth shallow circular cutout; inset ends keep screen corners clear",
+      "geometry": "52dp active button with 26dp radius; 30dp cutout radius; 24dp dock top; cutout bottom at 56dp from component top; 18dp horizontal inset",
+      "motionMs": 380,
+      "textScaleFallback": 1.3,
+      "labels": true,
+      "evidence": ".impeccable/review/explore-v10038/"
+    }
+  },
+  "assets": {
+    "courtyard": "assets/images/courtyard-book.png",
+    "welcome": "assets/images/family-welcome.png",
+    "guides": [
+      "assets/images/qari-hamza-cream.png",
+      "assets/images/qari-blue.png",
+      "assets/images/qari-gold.png"
+    ],
+    "masthead": "assets/images/courtyard-masthead.png",
+    "practiceFrame": "assets/images/courtyard-practice-frame.png",
+    "lessonArt": "assets/images/courtyard-lesson-art.png"
+  },
+  "mockups": [
+    ".impeccable/mocks/child-learn.png",
+    ".impeccable/mocks/focused-practice.png",
+    ".impeccable/mocks/parent-home.png"
+  ],
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-23T00:00:00Z",
+  "title": "Design System: AI.QARI learning courtyard",
+  "extensions": {
+    "native": {
+      "unit": "Flutter logical pixels (dp)",
+      "framework": "Flutter Material 3",
+      "rendering": "Native widgets; web HTML/CSS snippets do not apply",
+      "primaryButtonMinHeight": 56,
+      "minimumTouchTarget": 48,
+      "tokenSource": "DESIGN.md frontmatter"
+    },
+    "breakpoints": [
+      {
+        "value": "840dp",
+        "name": "navigation-rail"
+      },
+      {
+        "name": "explore-extended-rail",
+        "value": "1180dp"
+      },
+      {
+        "name": "explore-compact-landscape-rail",
+        "value": "width >=600dp and height <500dp"
+      }
+    ],
+    "elevation": [
+      {
+        "value": 0,
+        "purpose": "Outlined tonal surfaces at rest",
+        "name": "card-default"
+      }
+    ],
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Courtyard teal"
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Warm ivory"
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Reward gold"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep green ink"
+      }
+    },
+    "exploreImplementation": {
+      "date": "2026-10-23",
+      "source": "lib/features/explore/; lib/shared/widgets/buttons/app_button_group.dart; lib/shared/widgets/navigation/",
+      "entry": "Parent Explore; available without a selected learner; child Learn, Practice and My stars remain focused",
+      "direction": "Approved mint, emerald and gold Islamic learning courtyard; bundled Roboto and Noto Naskh Arabic; original Quran and beads art; no new global tokens",
+      "navigation": "Shared rail from 840dp and extended rail from 1180dp, with a compact-phone rail exception at width >=600dp and height <500dp; smooth cubic dock shoulders and opaque emerald lower lip",
+      "compactViewport": "56dp toolbar and 68dp player on short layouts; reader remains scrollable and retains its manually chosen position during playback",
+      "quranActions": "One inline row for play, bookmark and continuous play; no popup or three-dot menu; Continue left and Download right in reader footer",
+      "audio": "Replay and repeat restart the prepared source with ReleaseMode.stop; logical duration and offset skip intros for 40 audited chapter recordings; original files unchanged and some internal/trailing publisher guidance remains",
+      "prayerAndQibla": "Prayer offsets use bounded tonal steppers from -30 through +30 minutes; Qibla keeps essential sensor status and omits verbose explanatory information",
+      "tasbih": "Tree height stays fixed through disclosures; editable preferences remain stable during save including Vibration; custom target 1 through 10000 and unlimited exact counting; 1000 rendered leaf slots, then individual leaves enlarge with each later count",
+      "performance": "Bitmap dirty-region cache above 256 counts for dense canopy with bounded disposal; SwiftShader cached 1000-count raster p95 fell from 97.554ms to 25.178ms (74.2%); does not establish physical GPU frame rate",
+      "review": "SHIP for the reviewed v10045 fixture scope. The sole documentation correction is closed; previous visual and behavior findings stand, with no visual/gameplay code fix required. Native runner and puzzle gameplay plus production APK package/install/cold-start checks passed; physical-device and signed-in workflow validation remain outside scope. Scoped to fixtures, not whole-app approval.",
+      "evidence": ".impeccable/review/explore-v10045/; sliding puzzle normal, scrambled, sliding and solved fixtures at phone, tablet, 320dp 2x text and 740dp landscape 2x text; runner ready, running, jump, duck, paused, arrival, entry and won fixtures at 320dp, 390dp, 1024dp and 740dp 2x text; docs/evidence/games-v10045-art.json",
+      "validation": "Production code passed 29 focused games tests and the full 870-test Flutter suite; whole-project analysis is clean. The additional default-constructor challenge test and seven sliding-puzzle tests passed, overlapping focused coverage; root native-plan export test passed. API36 fixture with no cloud client passed the runner course using 16 native Jump/Duck actions, retained three chances, reached actual gate win, and paused with frozen progress on backgrounding. Seeded puzzle solved with 160 legal taps, all 16 cells sorted, completion feedback and a different reshuffled picture. No fatal or unhandled errors. Fixture evidence: build/explore-v10045-native-games.json, build/explore-v10045-native-games-logcat.log, .impeccable/review/explore-v10045/native/. Separately, exact production APK installed and cold-started on API36; version10045 confirmed and process running without fatal or unhandled startup errors. This startup check does not establish signed-in workflows or production game interactions.",
+      "release": "v10045 universal production APK: 174003077 bytes (165.9 MiB), SHA-256 7d8c36a37ce2c521f67008727f156d303fb3f42c6707ee4cbc5649542c80b9ca. Package verification passed ZIP integrity, v2 signature and previous-certificate match, three ABIs, 16 KiB alignment, and exact source checks for 97 Explore files, 642 WAVs, 16 mascot files, seven guide files, 30 unchanged dua illustrations and 11 game-art assets; .env absent. Non-debuggable `lib/main.dart` release built in 67.3s. Named APK matches release output; fixture entry absent from all ABIs and runtime sources unchanged after build. Exact APK installed and cold-started on API36 with version10045 confirmed and process running without fatal or unhandled startup errors. output/apk/2026-10-23__AI-QARI__v10045__universal__sliding-puzzle-side-runner.apk; verification JSON and logs in output/apk/ and build/explore-v10045-*.log.",
+      "limits": "A separate API36 emulator fixture used the same feature source through a local entry with no cloud client and verifies game interactions; the production APK was independently installed and cold-started, which verifies startup only. Neither check validates signed-in workflows. Physical-phone appearance and performance, vibration feel, TalkBack, human usability, live family/auth flows and religious content accuracy remain unverified. Scoped visual review does not certify the whole app.",
+      "playbackButtons": "Single and continuous playback controls are mutually exclusive; green controls and the active card track actual playing state, clear on completion or pause, and return on resume. Tapping after completion replays the ayah.",
+      "actionGroups": "AppButtonGroup enforces equal width and height in both axes using intrinsic wrapped-label height; auth footer switches and prompt plus profile, learner, privacy, settings and completion actions use matched dimensions.",
+      "v10042HubArt": "Daily Duas uses cupped-hands illustration assets/explore/explore-dua.png; Qibla uses an emerald-and-gold compass with Kaaba mark in assets/explore/explore-qibla.png; Salah uses the prayer-mat image assets/explore/explore-salah.png on #E3F1EA with primaryDark title, textBody subtitle and primary arrow. The Prayer Times mosque is unchanged. Card geometry and routes are unchanged; Salah art remains omitted at text scale >=1.4.",
+      "duaArt": {
+        "coverage": "All 30 Daily Dua entries have topic-matched art in list, detail and Saved views; unmapped IDs retain their Material icon.",
+        "assets": "30 transparent RGBA WebP files, 384x384, total 1049888 bytes; generated PNG originals are preserved under output/imagegen/duas/.",
+        "decodeSizes": "List 64dp/cacheWidth 256; detail 128dp/cacheWidth 512; Saved 56dp/cacheWidth 224.",
+        "semantics": "Decorative images are wrapped in ExcludeSemantics; native titles and dua text remain the accessible content.",
+        "provenance": "docs/evidence/dua-illustrations.json contains exact prompts, source IDs, production paths and SHA-256 hashes.",
+        "design": "Ordinary extension of the established mint, emerald and gold courtyard; no new global tokens or changes to dua content, audio, IDs, storage or routes."
+      },
+      "prayerMonth": {
+        "layout": "Vertical day cards show weekday/date, Today status and six calculated times; three columns normally, two below 360dp or above 1.35 text scale.",
+        "navigation": "Scrollable month list; Jump to Today targets the current day and respects reduced motion.",
+        "preserved": "Existing PrayerService calculations and prayer data remain unchanged."
+      },
+      "games": {
+        "entry": "Games is reachable from the Explore hub and Tools; child Learn, Practice and My stars tabs are unchanged.",
+        "runner": "Original offline 2D side-view runner with a four-pose gait atlas, duck pose and friendly fictional devil; jump crates and duck banners using buttons, direction-correct swipes or keyboard. Parallax storybook garden, paving, three chances, pinned HUD and eager ticker. Pause follows lifecycle, focus and route coverage. A finite world ends at X=3500; camera clamps, pace slows for a walkthrough of the actual arch, and victory appears only after entering the gate. No elapsed-time victory.",
+        "puzzle": "Solvable 4x4 sliding puzzle with tiles 1–15 and one gap, using five new full-scene artworks. Only legal orthogonal taps or direction-correct swipes move a tile. Shuffle makes 160+ legal moves, requires Manhattan distance >=28 and <=4 correct tiles at start. 160ms slide, zero-duration reduced motion, move count, Preview, Reshuffle and New picture; fifteen image semantics and full-board images.",
+        "state": "Silent and offline; no cloud state, rewards, curriculum changes, child navigation changes or new dependencies. Route coverage, focus loss and backgrounding pause the runner.",
+        "provenance": "Ten generated full assets plus a derived runner preview are documented with exact built-in ImageGen prompts, WebP sidecars, source originals and hashes in docs/evidence/games-v10045-art.json; originals are under output/imagegen/games/v10045. Five full-scene puzzle artworks are under assets/explore/games/puzzles."
+      },
+      "gameArt": {
+        "asset": "assets/explore/games/runner-run.webp; 640x220 RGBA four-pose atlas with 160x220 frames; derived preview is 160x220.",
+        "provenance": "Generated source PNG and exact prompt are preserved under output/imagegen/games/v10045; docs/evidence/games-v10045-art.json records prompts, paths and hashes for ten generated assets and the derived preview."
+      }
+    },
+    "typographyMeta": {
+      "interface": {
+        "purpose": "Native interface text",
+        "displayName": "Bundled Roboto"
+      },
+      "arabic": {
+        "purpose": "Verified Arabic curriculum renderer",
+        "displayName": "Bundled Noto Naskh Arabic"
+      }
+    }
+  },
+  "components": [
+    {
+      "refersTo": "button-primary",
+      "description": "Native AppButton with wrapping label, growing height and Material focus/disabled/loading states",
+      "source": "lib/shared/widgets/buttons/app_button.dart",
+      "kind": "button",
+      "name": "Primary button"
+    },
+    {
+      "refersTo": "input",
+      "description": "Native filled outlined input with semantic focus and error borders",
+      "source": "lib/app/app_theme.dart",
+      "kind": "input",
+      "name": "Input"
+    },
+    {
+      "refersTo": "card",
+      "description": "Outlined white Material surface with native ink for tappable cards",
+      "source": "lib/shared/widgets/cards/app_card.dart",
+      "kind": "card",
+      "name": "Card"
+    },
+    {
+      "description": "Five parent destinations and three child destinations; bottom navigation becomes a rail at the documented breakpoint",
+      "source": "lib/app/main_shell_screen.dart",
+      "kind": "nav",
+      "name": "Mode navigation"
+    },
+    {
+      "description": "Native AppFilterChip with shared chip radius and Material states",
+      "source": "lib/shared/widgets/chips/app_filter_chip.dart",
+      "kind": "chip",
+      "name": "Filter chip"
+    },
+    {
+      "name": "Equal peer action group",
+      "kind": "custom",
+      "source": "lib/shared/widgets/buttons/app_button_group.dart",
+      "description": "Related native actions use equal-width peers and equal height in both axes, set by the longest wrapping label; they stack full width when space is limited and grow with large text."
+    }
+  ],
+  "narrative": {
+    "northStar": "Warm learning courtyard",
+    "overview": "Warm Islamic learning courtyard: ivory surfaces, deep teal controls, restrained gold rewards, subtle geometric borders and arches, friendly illustration. Calm reading areas and legible Arabic lead the experience. Parent screens use the same identity with less illustration and greater information density.",
+    "keyCharacteristics": [
+      "Native Material 3 controls and adaptive scrolling.",
+      "One clear next action in the child learning space.",
+      "Quiet reading panels with preserved instructional Arabic colours.",
+      "Shared parent and child identity with separate navigation."
+    ],
+    "rules": [
+      {
+        "body": "Keep existing Arabic instructional colour groups separate from branding. Never recolour curriculum to match generated mockup glyphs.",
+        "section": "colors",
+        "name": "The Curriculum Colour Rule"
+      }
+    ],
+    "dos": [
+      "Do preserve the approved courtyard mood and parent/child navigation topology.",
+      "Do render core text and controls as native widgets.",
+      "Do preserve curriculum text, order, harakat, instructional colours and existing data semantics.",
+      "Do label fixture-based review separately from live use."
+    ],
+    "donts": [
+      "Don't use sacred text as decoration or generated Arabic glyphs as curriculum assets.",
+      "Don't imply unavailable audio, assessment or other capabilities work.",
+      "Don't introduce reward currencies or competitive rankings."
+    ]
+  },
+  "fidelity": {
+    "date": "2026-09-30",
+    "review": "Passed independent visual review for native phone fixture scope",
+    "evidence": ".impeccable/review/fidelity/design-review.md",
+    "prompts": ".impeccable/fidelity-asset-prompts.json",
+    "learnJourney": "Three contextual stages; All Takhti expands all ten",
+    "headers": "Layered native scene headers; decoration simplifies for narrow and large-text layouts",
+    "practice": "Guide and bubble outside the canonical Arabic panel; microphone emphasis"
+  },
+  "refinement": {
+    "date": "2026-10-03",
+    "review": "SHIP for the reviewed phone/tablet fixture scope",
+    "evidence": ".impeccable/review/concise/design-review.md",
+    "headers": "Complete scene scrolls beneath opaque fixed app bar",
+    "copy": "One Learn Continue action; concise status labels retain assessment distinctions",
+    "footers": "Profile, settings and completion actions pinned above keyboard"
+  },
+  "playfulScenes": {
+    "date": "2026-10-07",
+    "direction": "Playful dimensional courtyard scenes; native legible text",
+    "assets": [
+      "assets/images/courtyard-daylight.png",
+      "assets/images/streak-night-garden.png"
+    ],
+    "motionMs": 320,
+    "reducedMotion": true,
+    "review": ".impeccable/review/playful-scenes/",
+    "navigation": "Inset parent dock with Account; focused child destinations retained"
+  },
+  "settingsFollowup": {
+    "date": "2026-10-07",
+    "groups": [
+      "Parent account",
+      "Learning",
+      "Your learners"
+    ],
+    "controls": "48dp bounded steppers; separate detail editors",
+    "learnerChooser": "Visual bottom sheet on Plan and Progress only",
+    "parentAccess": "Compact shield; existing hold and accessible confirmation",
+    "brand": "Shared Q and sound emblem",
+    "streak": "Planned-day reset explanation; earned and pending milestone goals",
+    "evidence": ".impeccable/review/settings-plan/"
+  },
+  "flowingHeaders": {
+    "style": "Warm courtyard composition with selected guide and flowing lower edge",
+    "actions": {
+      "home": "Open selected learner learning or setup",
+      "plan": "Open routine editor",
+      "standaloneProgress": "Refresh progress"
+    },
+    "evidence": ".impeccable/review/flowing-headers/",
+    "assets": "Existing courtyard and Qari illustrations"
+  },
+  "branding": {
+    "mark": "Original calligraphic qaf in ivory and gold on emerald",
+    "master": "assets/images/qari-calligraphy-master.png",
+    "runtime": "assets/images/qari-calligraphy-mark.png",
+    "wordmarkFont": "Merienda",
+    "largeText": "Mark with semantic AI.QARI label above 1.5x",
+    "exports": "docs/evidence/calligraphy-brand-assets.json",
+    "splash": "Branded real initialization; no artificial delay",
+    "evidence": ".impeccable/review/calligraphy-brand/"
+  },
+  "mascotIntegration": {
+    "date": "2026-10-10",
+    "character": "Tumazir Mini",
+    "identity": "Original miniature emerald-hijab presentation of Qaria Tumazir; existing female recordings and qari_guide_green ID retained",
+    "source": "lib/shared/widgets/misc/qari_mascot.dart",
+    "style": "Flat vector character with warm cheeks, pale tunic and an unlettered Qaida booklet; compact portrait crops and full-body variants",
+    "moods": [
+      "idle",
+      "happy",
+      "excited",
+      "celebration",
+      "sad",
+      "encouraging"
+    ],
+    "gentleConcern": "Sad is mild concern without tears or punitive anger; no separate angry asset",
+    "placements": [
+      "Lesson greetings; dormant Takhti overview header placements removed",
+      "Lower checklist guidance only, including compact and large-text layouts",
+      "Parent Home",
+      "Focused pronunciation: one retained guide moves between status header and feedback",
+      "My streak",
+      "Authentication and Practice landing shared headers",
+      "Static guide chooser portrait without duplicate chip avatar; existing success/daily lesson/Takhti completion"
+    ],
+    "motion": {
+      "durationMs": 3000,
+      "frames": 90,
+      "fps": 30,
+      "playback": "Current mood loops while visible, including continuous idle blinking and head movement",
+      "phaseRetention": "Ordinary rebuilds and same-mood checklist checks/unchecks preserve phase; only a mood change or deliberate replay resets it",
+      "streakReplay": "Passive full-page onTap advances replayKey; replayOnReturn handles page/tab activation via TickerMode and current route, without changing child gestures or reward data",
+      "scrollRetention": "AutomaticKeepAliveClientMixin retains the guide offscreen; viewport exit pauses and re-entry resumes phase without replay",
+      "reducedMotionFrame": 36,
+      "pauseWhen": [
+        "App backgrounded",
+        "Route covered",
+        "TickerMode disabled",
+        "Retained scroll content outside viewport"
+      ],
+      "fallback": "Six transparent exact-expression PNG posters during loading or decode failure"
+    },
+    "runtimeAssets": {
+      "dependency": "lottie 3.6.1",
+      "transitiveDependencies": [
+        "archive",
+        "posix"
+      ],
+      "directory": "assets/animations/tumazir_mini/",
+      "jsonCount": 6,
+      "posterCount": 6,
+      "authoringSourcesBundled": false
+    },
+    "reactions": {
+      "checklist": "All checked happy; any uncheck mild sad concern; existing readiness gating retained",
+      "practice": "Unique returned result IDs only: eligible match excited; first two consecutive model combined_verdict=different results encouraging; third or later mild sad concern",
+      "uncertainOrDemo": "Neutral idle and reset presentation miss streak",
+      "submissionOrServiceFailure": "Neutral idle; a later rewards-refresh error preserves a valid returned assessment reaction",
+      "historicalRecovery": "Looping happy when eligible for mastery, otherwise looping idle; does not count new misses or replay reward notices",
+      "streak": "Practice today celebration; otherwise positive current streak happy; otherwise encouraging"
+    },
+    "streakComposition": "Native mint/teal banner supersedes the former night-garden image; authoritative saved counts, dates and planned-day rules retained",
+    "accessibility": "Silent decorative character ignores pointer input and is excluded from semantics; native accessible feedback remains",
+    "preservedBehavior": "Existing assessment eligibility, attempts, Continue/readiness gating, rewards, progression and audio; no new voice or gamification",
+    "tokensChanged": false,
+    "composition": "One guide per relevant visible surface; no checklist banner or choice-chip duplicate; ten dormant overview header mascots, redundant success stars/trophies and blank completion spacers removed",
+    "feedbackTypography": "English empty-phoneme fallback uses body text and inherited direction; actual phonemes retain 26sp RTL Noto Naskh Arabic in comparison and local review",
+    "review": "SHIP: reviewer scored English fallback typography and playback-documentation fixes resolved",
+    "evidence": ".impeccable/review/mascot-motion-refinement/design-review.md",
+    "historicalEvidence": ".impeccable/review/mascot-integration/design-review.md; docs/evidence/mascot-integration-apk-verification.json (v8012)",
+    "releaseVerification": "ARM64 v8013 verified: signature, alignment, integrity and all12 runtime mascot files; docs/evidence/mascot-motion-apk-verification.json",
+    "documentation": "docs/mascot-integration.md",
+    "limits": "Native Flutter sample-data fixtures at 390/1000 widths and action captures; no web detector ran; physical Android frame rate/GPU cost, OS insets, hardware gestures and live microphone/assessment accuracy unmeasured; dark theme, all live family states and every individual route not certified; final release package verification separate"
+  }
+}

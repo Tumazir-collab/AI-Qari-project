@@ -1,0 +1,147 @@
+{
+  "character": "Tumazir Mini",
+  "description": "Original AI.QARI study companion, inspired by the current emerald-hijab Qaria guide.",
+  "canvas": [
+    512,
+    512
+  ],
+  "fps": 30,
+  "duration_seconds": 3.0,
+  "background": "transparent",
+  "palette": {
+    "emerald": "#126B5B",
+    "dark": "#0B4E42",
+    "light": "#328F7B",
+    "mint": "#EDF7F8",
+    "fold": "#D3E9EA",
+    "ink": "#203B35",
+    "gold": "#D9A441",
+    "gold_light": "#FFE4A0",
+    "skin": "#F6BF96",
+    "skin_light": "#FFD5B4",
+    "skin_shadow": "#EAA77F",
+    "coral": "#EE8B83",
+    "white": "#FFFFFF",
+    "mouth": "#703F43"
+  },
+  "states": [
+    {
+      "id": "idle",
+      "label": "Ready to learn",
+      "description": "A soft breath, blink and attentive tilt.",
+      "asset": "idle.json",
+      "editable": "source/idle.authoring.json",
+      "loop": true,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 37533
+    },
+    {
+      "id": "happy",
+      "label": "Happy",
+      "description": "A warm smile and a little appreciative nod.",
+      "asset": "happy.json",
+      "editable": "source/happy.authoring.json",
+      "loop": true,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 33111
+    },
+    {
+      "id": "excited",
+      "label": "Excited",
+      "description": "Bright eyes, lifted hands and two eager little bounces.",
+      "asset": "excited.json",
+      "editable": "source/excited.authoring.json",
+      "loop": false,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 42838
+    },
+    {
+      "id": "celebration",
+      "label": "Celebration",
+      "description": "A small hop, raised hands and golden starlets.",
+      "asset": "celebration.json",
+      "editable": "source/celebration.authoring.json",
+      "loop": false,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 42617
+    },
+    {
+      "id": "sad",
+      "label": "A little sad",
+      "description": "A brief gentle droop, without tears or blame.",
+      "asset": "sad.json",
+      "editable": "source/sad.authoring.json",
+      "loop": false,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 37758
+    },
+    {
+      "id": "encouraging",
+      "label": "Try together",
+      "description": "A wink, friendly wave and reassuring nod.",
+      "asset": "encouraging.json",
+      "editable": "source/encouraging.authoring.json",
+      "loop": false,
+      "rest_frame": 0,
+      "expression_frame": 36,
+      "bytes": 38220
+    }
+  ],
+  "scenes": [
+    {
+      "id": "butterfly",
+      "label": "Butterfly visitor",
+      "description": "A small visitor passes; Tumazir follows it, waves, then returns to learning.",
+      "asset": "butterfly.json",
+      "editable": "source/butterfly.authoring.json",
+      "loop": true,
+      "duration_seconds": 10,
+      "rest_frame": 0,
+      "expression_frame": 120,
+      "bytes": 65825
+    },
+    {
+      "id": "peek",
+      "asset": "peek.json",
+      "duration_seconds": 8,
+      "description": "Hidden pause, rise, two waves, hide; foreground bush is a Flutter SVG layer.",
+      "expression_frame": 96,
+      "editable": "source/peek.authoring.json"
+    },
+    {
+      "id": "listening",
+      "asset": "listening.json",
+      "duration_seconds": 3.0,
+      "description": "Leans in with raised brows and a hand beside her ear.",
+      "loop": true,
+      "expression_frame": 36,
+      "editable": "source/listening.authoring.json",
+      "bytes": 37890
+    },
+    {
+      "id": "thinking",
+      "asset": "thinking.json",
+      "duration_seconds": 3.0,
+      "description": "Looks up and to the side with her book lifted.",
+      "loop": true,
+      "expression_frame": 36,
+      "editable": "source/thinking.authoring.json",
+      "bytes": 37835
+    },
+    {
+      "id": "greeting",
+      "asset": "greeting.json",
+      "duration_seconds": 1.0,
+      "description": "A quick welcome wave and open smile.",
+      "loop": false,
+      "expression_frame": 12,
+      "editable": "source/greeting.authoring.json",
+      "bytes": 39024
+    }
+  ]
+}

@@ -6,44 +6,41 @@ class AuthFooterSwitch extends StatelessWidget {
     required this.prompt,
     required this.actionLabel,
     required this.onTap,
+    required this.primaryAction,
     super.key,
   });
 
   final String prompt;
   final String actionLabel;
   final VoidCallback onTap;
+  final Widget primaryAction;
 
   @override
   Widget build(BuildContext context) {
-    return Wrap(
-      alignment: WrapAlignment.center,
-      crossAxisAlignment: WrapCrossAlignment.center,
-      spacing: AppSpacing.xs,
-      runSpacing: AppSpacing.xs,
-      children: [
-        Icon(Icons.favorite_rounded, color: const Color(0xFFFF6F7F), size: 18),
-        Text(
-          prompt,
-          style: AppTextStyles.bodyMedium(context).copyWith(
-            fontWeight: FontWeight.w600,
+    return IntrinsicHeight(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(child: primaryAction),
+          const SizedBox(height: AppSpacing.xxl),
+          Text(
+            prompt,
+            textAlign: TextAlign.center,
+            style: AppTextStyles.bodyMedium(
+              context,
+            ).copyWith(fontWeight: FontWeight.w600),
           ),
-        ),
-        TextButton(
-          onPressed: onTap,
-          style: TextButton.styleFrom(
-            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.xs),
-            minimumSize: Size.zero,
-            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          ),
-          child: Text(
-            actionLabel,
-            style: AppTextStyles.titleMedium(context).copyWith(
-              color: const Color(0xFF7A4CE8),
-              fontWeight: FontWeight.w900,
+          const SizedBox(height: AppSpacing.sm),
+          Expanded(
+            child: AppButton(
+              label: actionLabel,
+              onPressed: onTap,
+              variant: AppButtonVariant.outlined,
+              fullWidth: true,
             ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../theme/index.dart';
 
-/// A base card component with consistent styling.
 class AppCard extends StatelessWidget {
   const AppCard({
     required this.child,
@@ -9,8 +8,8 @@ class AppCard extends StatelessWidget {
     this.margin,
     this.backgroundColor = AppColors.surfaceLight,
     this.borderColor = AppColors.borderLight,
-    this.borderRadius = AppRadius.std,
-    this.elevation = 0,
+    this.borderRadius = AppRadius.card,
+    this.elevation = 2,
     this.onTap,
     super.key,
   });
@@ -25,44 +24,34 @@ class AppCard extends StatelessWidget {
   final VoidCallback? onTap;
 
   @override
-  Widget build(BuildContext context) {
-    final container = Container(
-      padding: padding,
-      margin: margin,
-      decoration: BoxDecoration(
-        color: backgroundColor,
+  Widget build(BuildContext context) => Padding(
+    padding: margin ?? EdgeInsets.zero,
+    child: Material(
+      color: backgroundColor,
+      elevation: elevation,
+      shadowColor: AppColors.primaryDark.withValues(alpha: 0.18),
+      surfaceTintColor: Colors.transparent,
+      shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(borderRadius),
-        border: Border.all(color: borderColor),
-        boxShadow: elevation > 0
-            ? [
-                BoxShadow(
-                  color: AppColors.shadowLight.withValues(alpha: 0.08),
-                  blurRadius: elevation,
-                  offset: const Offset(0, 4),
-                ),
-              ]
-            : null,
+        side: elevation > 0 && borderColor == AppColors.borderLight
+            ? BorderSide.none
+            : BorderSide(color: borderColor),
       ),
-      child: child,
-    );
-
-    if (onTap != null) {
-      return InkWell(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(borderRadius),
-        child: container,
-      );
-    }
-    return container;
-  }
+        child: Padding(padding: padding, child: child),
+      ),
+    ),
+  );
 }
 
-/// A styled card that matches Flutter's Card widget but with custom defaults.
 class AppMaterialCard extends StatelessWidget {
   const AppMaterialCard({
     required this.child,
     this.margin = const EdgeInsets.only(bottom: AppSpacing.listItemSpacing),
-    this.borderRadius = AppRadius.std,
+    this.borderRadius = AppRadius.card,
     this.onTap,
     super.key,
   });
@@ -76,6 +65,10 @@ class AppMaterialCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       margin: margin,
+      elevation: 2,
+      shadowColor: AppColors.primaryDark.withValues(alpha: 0.18),
+      surfaceTintColor: Colors.transparent,
+      color: AppColors.surfaceLight,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(borderRadius),
       ),
@@ -86,59 +79,6 @@ class AppMaterialCard extends StatelessWidget {
               child: child,
             )
           : child,
-    );
-  }
-}
-
-/// A card with an icon and title for section headers.
-class AppSectionCard extends StatelessWidget {
-  const AppSectionCard({
-    required this.icon,
-    required this.title,
-    this.subtitle,
-    this.trailing,
-    this.onTap,
-    this.backgroundColor = AppColors.surfaceLight,
-    super.key,
-  });
-
-  final IconData icon;
-  final String title;
-  final String? subtitle;
-  final Widget? trailing;
-  final VoidCallback? onTap;
-  final Color backgroundColor;
-
-  @override
-  Widget build(BuildContext context) {
-    return AppCard(
-      backgroundColor: backgroundColor,
-      onTap: onTap,
-      child: Row(
-        children: [
-          Icon(icon, color: AppColors.primary),
-          const SizedBox(width: AppSpacing.buttonIconSpacing),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  title,
-                  style: AppTextStyles.titleMedium(context),
-                ),
-                if (subtitle != null) ...[
-                  const SizedBox(height: AppSpacing.xs),
-                  Text(
-                    subtitle!,
-                    style: AppTextStyles.bodySmall(context),
-                  ),
-                ],
-              ],
-            ),
-          ),
-          if (trailing != null) trailing!,
-        ],
-      ),
     );
   }
 }

@@ -1,0 +1,2 @@
+-- Hosted create_study_planner was applied under this timestamp. The canonical
+-- schema migration is 20260430010000_create_study_planner.sql.

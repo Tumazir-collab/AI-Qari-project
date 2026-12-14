@@ -1,0 +1,18 @@
+{
+  "apk": "output/apk/AI-QARI-mint-tumazir-arm64-v8010.apk",
+  "sha256": "1c9ee518e95c1d53044c1b9a9bdf5ee725cc8e061fac2244b57fa29ffedbedba",
+  "bytes": 97158225,
+  "version_code": 8010,
+  "runtime_images_verified": 10,
+  "old_male_guide_assets_bundled": false,
+  "all_runtime_image_bytes_match": true,
+  "foreground_safe_area": true,
+  "flutter_tests_passed": 437,
+  "expected_test_skips": 3,
+  "final_visual_startup_audio_tests_passed": 22,
+  "flutter_analysis": "No issues found",
+  "guide_storage_id": "qari_guide_green",
+  "guide_display_name": "Qaria Tumazir",
+  "database_changes_required": false,
+  "physical_device_tested": false
+}

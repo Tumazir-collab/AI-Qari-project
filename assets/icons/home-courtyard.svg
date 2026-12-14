@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+  <!-- Open-arch variant of mascot-courtyard.svg for the emerald Home hero. -->
+  <defs>
+    <linearGradient id="arch" x1="35" y1="13" x2="205" y2="243" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5F5ED"/><stop offset="1" stop-color="#B9DECE"/>
+    </linearGradient>
+    <linearGradient id="terrace" x1="120" y1="225" x2="120" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8EBE7"/><stop offset="1" stop-color="#92C7B1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="110" y1="39" x2="130" y2="65" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD875"/><stop offset="1" stop-color="#D9A441"/>
+    </linearGradient>
+  </defs>
+  <path d="M35 243V112C35 73 67 42 120 13C173 42 205 73 205 112V243H191V113C191 81 164 55 120 29C76 55 49 81 49 113V243Z" fill="url(#arch)"/>
+  <path d="M120 31V39" stroke="#D9A441" stroke-width="2"/>
+  <path d="M115 39H125L129 44H111L115 39Z" fill="url(#gold)"/>
+  <path d="M110 44H130V62H110V44Z" fill="url(#gold)"/>
+  <path d="M113 59V49C113 45 118 45 118 49V59H113ZM122 59V49C122 45 127 45 127 49V59H122Z" fill="#FFF3C9"/>
+  <path d="M108 62H132L128 65H112L108 62Z" fill="#D9A441"/>
+  <path d="M117 66H123L120 69L117 66Z" fill="#D9A441"/>
+  <ellipse cx="120" cy="246" rx="115" ry="24" fill="url(#terrace)"/>
+  <ellipse cx="120" cy="240" rx="115" ry="18" fill="#D8EBE7"/>
+  <ellipse cx="120" cy="244" rx="45" ry="6" fill="#39745B" fill-opacity=".22"/>
+  <!-- Upright plants reuse the shared courtyard's leaf and stem paths. -->
+  <g transform="translate(10 86) scale(1 .65)">
+    <path d="M27 246V159M27 198L11 184M27 184L43 167" stroke="#80B178" stroke-width="3" stroke-linecap="round"/>
+    <path d="M27 185C10 185 4 174 5 163C20 165 26 174 27 185Z" fill="#77B782"/>
+    <path d="M27 170C26 151 34 141 43 137C47 152 41 164 27 170Z" fill="#98C99E"/>
+    <path d="M28 204C38 187 49 186 58 187C53 200 41 205 28 204Z" fill="#98C99E"/>
+    <path d="M27 214C10 211 5 201 7 191C22 194 28 203 27 214Z" fill="#77B782"/>
+  </g>
+  <g transform="translate(0 86) scale(1 .65)">
+    <path d="M214 246V159" stroke="#80B178" stroke-width="3" stroke-linecap="round"/>
+    <path d="M214 198C197 188 193 172 196 160C210 168 218 181 214 198Z" fill="#98C99E"/>
+    <path d="M214 179C216 160 224 148 234 144C236 159 230 173 214 179Z" fill="#77B782"/>
+    <path d="M214 217C220 199 231 190 238 191C238 206 229 216 214 217Z" fill="#77B782"/>
+    <path d="M209 221C195 214 188 203 187 194C202 197 211 207 209 221Z" fill="#98C99E"/>
+  </g>
+</svg>

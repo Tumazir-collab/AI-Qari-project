@@ -1,4 +1,9 @@
 abstract final class AppRoutes {
+  static const pronunciationCheck = '/practice/pronunciation-check';
+  static const learn = '/learn';
+  static const practice = '/practice';
+  static const takhtiPreview = '/learn/preview';
+  static const learningHistory = '/family/progress';
   static const login = '/login';
   static const signup = '/signup';
   static const home = '/home';
@@ -6,6 +11,11 @@ abstract final class AppRoutes {
   static const editChild = '/children/edit';
   static const familySettings = '/family/settings';
   static const studyPlanner = '/family/study-planner';
+  static const lessonPreparationSettings = '/parent/lesson-preparation';
   static const lessonPreparation = '/lessons/preparation';
   static const lessonContent = '/lessons/content';
+  static const focusedPractice = '/lessons/focused-practice';
+  static const takhtiCompletion = '/lessons/takhti-completion';
+  static const todayLessonCompleted = '/lessons/today-completed';
+  static const lessonAssessment = '/lessons/assessment';
 }

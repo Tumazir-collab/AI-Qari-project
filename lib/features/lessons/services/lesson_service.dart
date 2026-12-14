@@ -1,11 +1,18 @@
+import '../../../core/parent_session.dart';
+import '../../family/models/study_plan_item.dart';
+import '../../family/models/family_settings.dart';
+import '../data/practice_catalog.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../family/models/child_profile.dart';
+import '../../family/services/family_service.dart';
 import '../models/child_checklist_item.dart';
 import '../models/lesson_launch.dart';
 import '../models/lesson_preparation_state.dart';
 import '../models/qaida_lesson_item.dart';
 import '../models/qaida_takhti.dart';
 import '../models/study_session_checklist.dart';
+import 'lesson_session_service.dart';
 
 class LessonService {
   LessonService({SupabaseClient? client})
@@ -21,27 +28,113 @@ class LessonService {
     'Parent is nearby',
   ];
 
-  String get currentParentId {
-    final id = _client.auth.currentUser?.id;
-    if (id == null) {
-      throw const AuthException('Parent session is required.');
-    }
-    return id;
+  String get currentParentId => _client.requireParentId;
+
+  Future<LessonPreparationState> fetchPreparationSettings(
+    LessonLaunch launch,
+  ) async {
+    final child = await fetchChild(launch.childId);
+    final (takhti, checklist) = await (
+      fetchTakhti(child.currentTakhti),
+      fetchOrSeedChecklistItems(child.id),
+    ).wait;
+    return LessonPreparationState(
+      launch: launch,
+      child: child,
+      takhti: takhti,
+      lessonItems: const [],
+      checklistItems: checklist,
+      maxAttempts: 3,
+      sessionChecklist: null,
+    );
   }
 
   Future<LessonPreparationState> fetchPreparation(LessonLaunch launch) async {
-    final takhti = await fetchTakhti(launch.takhtiNumber);
-    final lessonItems = await fetchLessonItems(launch.takhtiNumber);
-    final checklistItems = await fetchOrSeedChecklistItems(launch.childId);
-    final sessionChecklist = await fetchSessionChecklist(launch);
+    final (
+      session: lessonSession,
+      preparation: snapshot,
+    ) = await LessonSessionService(
+      client: _client,
+    ).startWithPreparation(launch.studyPlanItemId);
+    if (snapshot != null) {
+      final resolved = LessonLaunch.fromPlanItem(
+        StudyPlanItem.fromJson(snapshot['plan']),
+      );
+      final checklist = snapshot['checklist_items'] as List?;
+      final family = snapshot['settings'] as Map<String, dynamic>?;
+      final takhti = snapshot['takhti'] as Map<String, dynamic>?;
+      final progress = snapshot['session_checklist'] as Map<String, dynamic>?;
+      final (items, settings) = await (
+        checklist == null
+            ? fetchOrSeedChecklistItems(resolved.childId)
+            : Future.value(
+                checklist
+                    .map((row) => ChildChecklistItem.fromJson(row))
+                    .toList(),
+              ),
+        family == null
+            ? FamilyService(client: _client).fetchOrCreateSettings()
+            : Future.value(FamilySettings.fromJson(family)),
+      ).wait;
+      return LessonPreparationState(
+        launch: resolved,
+        child: ChildProfile.fromJson(snapshot['child']),
+        takhti: takhti == null
+            ? QaidaTakhti.fallback(lessonSession.takhtiNumber)
+            : QaidaTakhti.fromJson(takhti),
+        lessonItems: await fetchLessonItems(lessonSession.takhtiNumber),
+        checklistItems: items,
+        maxAttempts: settings.repetitionsPerLetter,
+        sessionChecklist: progress == null
+            ? null
+            : StudySessionChecklist.fromJson(progress),
+        lessonSession: lessonSession,
+      );
+    }
+    // Backends predating the preparation snapshot return only the session.
+
+    final plan = await _client
+        .from('study_plan_items')
+        .select()
+        .eq('id', lessonSession.studyPlanItemId)
+        .single();
+    final resolved = LessonLaunch.fromPlanItem(StudyPlanItem.fromJson(plan));
+    final (
+      child,
+      takhti,
+      lessonItems,
+      checklistItems,
+      sessionChecklist,
+      settings,
+    ) = await (
+      fetchChild(resolved.childId),
+      fetchTakhti(lessonSession.takhtiNumber),
+      fetchLessonItems(lessonSession.takhtiNumber),
+      fetchOrSeedChecklistItems(resolved.childId),
+      fetchSessionChecklist(resolved),
+      FamilyService(client: _client).fetchOrCreateSettings(),
+    ).wait;
 
     return LessonPreparationState(
-      launch: launch,
+      launch: resolved,
+      child: child,
       takhti: takhti,
       lessonItems: lessonItems,
       checklistItems: checklistItems,
+      maxAttempts: settings.repetitionsPerLetter,
       sessionChecklist: sessionChecklist,
+      lessonSession: lessonSession,
     );
+  }
+
+  Future<ChildProfile> fetchChild(String childId) async {
+    final row = await _client
+        .from('children')
+        .select()
+        .eq('id', childId)
+        .eq('parent_id', currentParentId)
+        .single();
+    return ChildProfile.fromJson(Map<String, dynamic>.from(row));
   }
 
   Future<QaidaTakhti> fetchTakhti(int takhtiNumber) async {
@@ -59,39 +152,23 @@ class LessonService {
   }
 
   Future<List<QaidaLessonItem>> fetchLessonItems(int takhtiNumber) async {
-    final rows = await _client
-        .from('qaida_lesson_items')
-        .select()
-        .eq('takhti_number', takhtiNumber)
-        .eq('is_active', true)
-        .order('item_order', ascending: true);
-
-    return rows
-        .map((row) => QaidaLessonItem.fromJson(Map<String, dynamic>.from(row)))
-        .toList();
+    return catalogLessonItems(takhtiNumber);
   }
 
   Future<List<ChildChecklistItem>> fetchOrSeedChecklistItems(
     String childId,
   ) async {
-    final parentId = currentParentId;
-    final existing = await _fetchChecklistItems(parentId, childId);
-    if (existing.isNotEmpty) {
-      return existing;
-    }
-
-    final rows = <Map<String, dynamic>>[
-      for (var index = 0; index < defaultChecklistLabels.length; index += 1)
-        ChildChecklistItem.createJson(
-          parentId: parentId,
-          childId: childId,
-          label: defaultChecklistLabels[index],
-          sortOrder: index + 1,
-        ),
-    ];
-
-    await _client.from('child_checklist_items').insert(rows);
-    return _fetchChecklistItems(parentId, childId);
+    final rows =
+        await _client.rpc(
+              'lesson_checklist_items',
+              params: {'p_child_id': childId},
+            )
+            as List;
+    return rows
+        .map(
+          (row) => ChildChecklistItem.fromJson(Map<String, dynamic>.from(row)),
+        )
+        .toList();
   }
 
   Future<ChildChecklistItem> addChecklistItem({
@@ -120,6 +197,34 @@ class LessonService {
         .update({'is_active': false})
         .eq('id', itemId)
         .eq('parent_id', currentParentId);
+  }
+
+  Future<ChildProfile> updateChildQariGuide({
+    required String childId,
+    required String qariGuideId,
+  }) async {
+    final updated = await _client
+        .from('children')
+        .update({'qari_guide_id': qariGuideId})
+        .eq('id', childId)
+        .eq('parent_id', currentParentId)
+        .select()
+        .single();
+    return ChildProfile.fromJson(Map<String, dynamic>.from(updated));
+  }
+
+  Future<ChildChecklistItem> updateChecklistItemLabel({
+    required String itemId,
+    required String label,
+  }) async {
+    final updated = await _client
+        .from('child_checklist_items')
+        .update({'label': label.trim()})
+        .eq('id', itemId)
+        .eq('parent_id', currentParentId)
+        .select()
+        .single();
+    return ChildChecklistItem.fromJson(Map<String, dynamic>.from(updated));
   }
 
   Future<StudySessionChecklist?> fetchSessionChecklist(
@@ -156,25 +261,5 @@ class LessonService {
         .select()
         .single();
     return StudySessionChecklist.fromJson(Map<String, dynamic>.from(saved));
-  }
-
-  Future<List<ChildChecklistItem>> _fetchChecklistItems(
-    String parentId,
-    String childId,
-  ) async {
-    final rows = await _client
-        .from('child_checklist_items')
-        .select()
-        .eq('parent_id', parentId)
-        .eq('child_id', childId)
-        .eq('is_active', true)
-        .order('sort_order', ascending: true)
-        .order('created_at', ascending: true);
-
-    return rows
-        .map(
-          (row) => ChildChecklistItem.fromJson(Map<String, dynamic>.from(row)),
-        )
-        .toList();
   }
 }

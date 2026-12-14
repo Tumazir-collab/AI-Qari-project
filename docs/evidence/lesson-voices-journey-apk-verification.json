@@ -1,0 +1,18 @@
+{
+  "apk": "output/apk/AI-QARI-voices-journey-arm64-v8018-2026-10-13.apk",
+  "package": "com.example.ai_qari_project",
+  "version_code": 8018,
+  "abi": "arm64-v8a",
+  "sha256": "8169862d2ee8c753067f0aee56c7e9afd4380c46218f3496764eb5abf8bf1103",
+  "bytes": 98622490,
+  "signature_v2_verified": true,
+  "zip_alignment_verified": true,
+  "zip_integrity_verified": true,
+  "runtime_mascot_files_verified": 16,
+  "all_mascot_bytes_match_source": true,
+  "runtime_voice_files_verified": 7,
+  "all_voice_bytes_match_source": true,
+  "authoring_sources_bundled": false,
+  "env_file_bundled": false,
+  "physical_device_tested": false
+}

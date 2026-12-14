@@ -1,0 +1,144 @@
+{
+  "status": "deployed_runtime_verified",
+  "verified_at_utc": "2026-10-29T16:13:37.933101+00:00",
+  "project": "gfqzpfcxjkvfubaauzvx",
+  "endpoint": "https://tumazir--ai-qari-pronunciation-review-web.us-east.modal.run",
+  "app_id": "ap-YQ4LELx1q8UaSYM2usLCJK",
+  "deployment_version": 1,
+  "gpu_preference": [
+    [
+      "L4",
+      1
+    ],
+    [
+      "A10G",
+      1
+    ]
+  ],
+  "observed_allocated_gpu": "NVIDIA A10",
+  "autoscaler": {
+    "min_containers": 0,
+    "max_containers": 4,
+    "buffer_containers": 0,
+    "scaledown_window": 300
+  },
+  "gateway_configuration_digest_checks_passed": [
+    "MODAL_PRONUNCIATION_URL",
+    "MODAL_PROXY_KEY",
+    "MODAL_PROXY_SECRET",
+    "OPENAI_API_KEY"
+  ],
+  "edge_functions": [
+    {
+      "slug": "assess-recitation",
+      "version": 22,
+      "status": "ACTIVE",
+      "verify_jwt": true
+    },
+    {
+      "slug": "model-pronunciation",
+      "version": 10,
+      "status": "ACTIVE",
+      "verify_jwt": true
+    },
+    {
+      "slug": "admin-operation",
+      "version": 4,
+      "status": "ACTIVE",
+      "verify_jwt": true
+    }
+  ],
+  "edge_source_files_verified": [
+    "supabase/functions/_shared/openai_decision.ts",
+    "supabase/functions/_shared/recording_integrity.ts",
+    "supabase/functions/assess-recitation/assessment.ts",
+    "supabase/functions/assess-recitation/index.ts",
+    "supabase/functions/assess-recitation/runner.ts",
+    "supabase/functions/model-pronunciation/handler.ts",
+    "supabase/functions/model-pronunciation/index.ts"
+  ],
+  "anonymous_edge_gates": {
+    "assess-recitation": 401,
+    "model-pronunciation": 401
+  },
+  "worker_runtime": {
+    "started_at_utc": "2026-10-29T16:06:26.016727+00:00",
+    "learning_data_written": false,
+    "health": {
+      "ready": true,
+      "model": "obadx/muaalem-model-v3_2",
+      "service_version": "catalog-model-comparison-v11",
+      "browser_origins": [],
+      "retains_recordings": false,
+      "catalog_schema_version": 1,
+      "noise_method": "gemini-audio-v1",
+      "noise_model": "google/gemini-3.6-flash",
+      "model_revision": "01a1ef9fbe40d144ef845101e89ff924aed3fef5",
+      "policy_version": "takhti1-letter-names-v1",
+      "device": "cuda",
+      "item_count": 10,
+      "lesson_item_count": 782,
+      "lesson_takhtis": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zipformer": {
+        "ready": true,
+        "model": "Quran-Lab/zipformer_p-arabic-v3",
+        "model_revision": "3da514fc833b22c902ee466a7710cf399896f2f0",
+        "device": "cpu"
+      }
+    },
+    "health_seconds": 0.94,
+    "status": "verified",
+    "inference_seconds": 2.97,
+    "muaalem_status": "ok",
+    "zipformer_status": "ok",
+    "input": "supplied_Taa_reference_resampled_to_16kHz",
+    "anonymous_blocked": true,
+    "browser_origin_blocked": true
+  },
+  "scoring_check": {
+    "configured_scoring_path_completed": true,
+    "decision_status": "ok",
+    "passed": false,
+    "learning_data_written": false
+  },
+  "cold_worker_start_seconds_from_deployment_logs": 13.3,
+  "real_family_records_written": false,
+  "physical_device_tested": false,
+  "source_sha256": {
+    "services/pronunciation/modal_app.py": "b22c626cb969c9d58213fa007aa243f90d472828e14b822fc2e38b50fb649b94",
+    "services/pronunciation/server.py": "8234adc240dfdfa4ccf4b56e92665f0e3e29e31d14c59e8697192dfb22267fa0",
+    "services/pronunciation/evaluator.py": "73c74ea09e8537b42d64db5a408f01c20b4655f884b5a75bc80e911d6e7bb737",
+    "services/pronunciation/zipformer.py": "93bf97129df20e9285656460c1cff78205e786c425e038f26531c6b7f8d6a85a",
+    "scripts/configure_modal_gateway.ps1": "9aea575db70f9b3aef39118d326d4d07ce52323749fd859c814aac5bc6940056"
+  },
+  "cold_restart_after_natural_idle": {
+    "restart_after_natural_idle_verified": true,
+    "before_runners": 0,
+    "seconds": 14.95,
+    "device": "cuda",
+    "both_models_ready": true
+  },
+  "recognition_accuracy_verified": false,
+  "reference_recognizer_verdicts": {
+    "muaalem": "uncertain",
+    "zipformer": "uncertain"
+  },
+  "local_validation": {
+    "full_flutter_tests_passed": 921,
+    "final_achievements_tests_passed": 10,
+    "worker_tests_passed": 125,
+    "flutter_analysis_clean": true,
+    "powershell_url_validation_passed": true
+  }
+}
